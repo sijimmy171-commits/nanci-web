@@ -13,11 +13,12 @@ import Modal from './Modal';
 import QuoteDialog from './QuoteDialog';
 import TechnicalData from './TechnicalData';
 
-export default function CatalogProduct({ product, locale, simulate, requestedModel, manualUrl }: {
+export default function CatalogProduct({ product, locale, simulate, requestedModel: initialModel, manualUrl }: {
   product: CatalogDetail; locale: Locale; simulate: boolean; requestedModel?: string; manualUrl?: string;
 }) {
   const zh = locale === 'zh';
   const { series, selection: spec } = product;
+  const [requestedModel, setRequestedModel] = useState(initialModel);
   const model = requestedModel || spec.model;
   const description = requestedModel ? spec.modelDescriptions?.[requestedModel] : undefined;
   const [draft, setDraft] = useState(false);
@@ -25,6 +26,14 @@ export default function CatalogProduct({ product, locale, simulate, requestedMod
   const [query, setQuery] = useState('');
   const [share, setShare] = useState<'copied' | 'manual' | null>(null);
   const [url, setUrl] = useState('');
+
+  function chooseModel(value: string) {
+    setRequestedModel(value);
+    // Update language and share links without remounting the inquiry draft.
+    const current = new URL(window.location.href);
+    current.searchParams.set('model', value);
+    window.history.replaceState(null, '', current);
+  }
 
   async function copyLink() {
     try {
@@ -130,7 +139,7 @@ export default function CatalogProduct({ product, locale, simulate, requestedMod
         </Modal>
       )}
       {draft && <QuoteDialog simulate={simulate} product={product} zh={zh} active={panel === 'quote'}
-        initialModel={requestedModel} close={() => setPanel(null)}
+        chosen={requestedModel ?? ''} onChoose={chooseModel} close={() => setPanel(null)}
         done={() => { setDraft(false); setPanel(null); }} />}
     </div>
   );

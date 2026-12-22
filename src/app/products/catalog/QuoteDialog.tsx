@@ -23,14 +23,13 @@ function readRequest(form: HTMLFormElement, product: CatalogDetail) {
 
 type RequestPreview = ReturnType<typeof readRequest>;
 
-export default function QuoteDialog({ product, zh, close, simulate, active, done, initialModel }: {
+export default function QuoteDialog({ product, zh, close, simulate, active, done, chosen, onChoose }: {
   product: CatalogDetail; zh: boolean; simulate: boolean; close: () => void;
-  active: boolean; done: () => void; initialModel?: string;
+  active: boolean; done: () => void; chosen: string; onChoose: (model: string) => void;
 }) {
   // The native dialog can close without unmounting this draft or losing
   // its in-flight request. Only Done starts a new inquiry.
   const attempt = useRef<{ id: string; payload: string } | null>(null);
-  const [chosen, setChosen] = useState(initialModel ?? '');
   const [preview, setPreview] = useState<RequestPreview | null>(null);
   const [sending, setSending] = useState(false);
   const [failure, setFailure] = useState('');
@@ -127,7 +126,7 @@ export default function QuoteDialog({ product, zh, close, simulate, active, done
                     <label key={model} className="flex min-h-11 min-w-0 cursor-pointer wrap-anywhere items-center gap-2 border border-slate-300 p-2 has-checked:border-bmw-blue has-checked:bg-sky-50">
                       <input type="radio" required name="requestedModel" value={model} className="accent-bmw-blue"
                         checked={chosen === model}
-                        onChange={() => { setChosen(model); setErrors({ ...errors, requestedModel: '' }); }}
+                        onChange={() => { onChoose(model); setErrors({ ...errors, requestedModel: '' }); }}
                         aria-describedby={errors.requestedModel ? 'requestedModel-error' : undefined} />
                       <span>{model}{selection.modelDescriptions?.[model] &&
                         <span className="block text-pretty text-xs font-normal text-slate-600">

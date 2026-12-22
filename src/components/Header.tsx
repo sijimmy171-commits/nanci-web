@@ -12,6 +12,17 @@ function getBasePath(path: string) {
   return path.split(/[?#]/)[0] || '/';
 }
 
+function getLanguagePath(path: string, search: URLSearchParams) {
+  if (path === '/products' && search.has('category')) return path + '?' + search.toString();
+  if (/^\/products\/[^/]+\/[^/]+$/.test(path)) {
+    // As on the detail page, repeated model parameters mean no selection.
+    // The destination validates the single value against its specification.
+    const models = search.getAll('model');
+    if (models.length === 1 && models[0].trim()) return path + '?model=' + encodeURIComponent(models[0]);
+  }
+  return path;
+}
+
 export default function Header({ locale, dictionary }: { locale: Locale; dictionary: SiteDictionary }) {
   const pathname = usePathname();
   const [isScrolled, setIsScrolled] = useState(false);
@@ -27,9 +38,7 @@ export default function Header({ locale, dictionary }: { locale: Locale; diction
 
   const isTransparentWithWhiteText = !isScrolled;
   const currentPath = removeLocaleFromPath(pathname || '/');
-  const search = useSearchParams();
-  const languagePath = currentPath === '/products' && search.has('category')
-    ? currentPath + '?' + search.toString() : currentPath;
+  const languagePath = getLanguagePath(currentPath, useSearchParams());
   const productMenuItems = [
     ...getProductCategories(locale).map((category) => ({
       id: `/products?category=${category.key}`,

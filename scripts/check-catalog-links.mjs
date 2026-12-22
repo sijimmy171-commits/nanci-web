@@ -64,6 +64,20 @@ for (const url of locations) {
 
 for (const lang of locales) {
   const root = `/${lang}/products`;
+  const other = lang === 'en' ? 'zh' : 'en';
+  // Both types of shared rows must keep the selected order number, never a
+  // tracking parameter or an arbitrary first choice from an ambiguous URL.
+  for (const [id, query, expected] of [
+    ['disc-33-01', '?model=24942G&utm_source=test', '?model=24942G'],
+    ['disc-21-01', '?model=XWP9-70', '?model=XWP9-70'],
+    ['disc-33-01', '?model=24142G&model=24942G', ''],
+    ['disc-33-01', '', ''],
+  ]) {
+    const detail = `/products/suspension-disc-insulators/${id}`;
+    const links = await anchors(`/${lang}${detail}${query}`);
+    const target = links.find(url => url.pathname === `/${other}${detail}`);
+    assert.equal(target?.search, expected, `Wrong language link on ${lang}${detail}${query}`);
+  }
   const expected = new Set([root]);
   for (const { category, ids } of catalog) {
     expected.add(root + '?category=' + category);
