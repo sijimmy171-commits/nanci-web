@@ -1,6 +1,8 @@
 ﻿import React from 'react';
 import { Mail, Phone, MapPin } from 'lucide-react';
 import { notFound } from 'next/navigation';
+import Link from 'next/link';
+import { catalogRfqPreview } from '@/lib/catalog-preview';
 import ContactForm from '../../contact/ContactForm';
 import { getSiteConfig } from '@/lib/site-config';
 import { getResolvedDictionary } from '@/lib/site-content';
@@ -11,6 +13,16 @@ export default async function LocalizedContactPage({ params }: { params: Promise
   if (!hasLocale(lang)) notFound();
 
   const locale = lang as Locale;
+  if (catalogRfqPreview) {
+    return (
+      <div className="min-h-[60vh] bg-bmw-black px-5 pt-40 text-center text-white">
+        <h1 className="text-2xl">{locale === 'zh' ? '本地预览不会发送询价' : 'Local preview · No inquiries will be sent'}</h1>
+        <Link className="mt-8 inline-block bg-bmw-blue px-6 py-4" href={`/${locale}/products`}>
+          {locale === 'zh' ? '选择产品型号' : 'Select a model'}
+        </Link>
+      </div>
+    );
+  }
   const config = await getSiteConfig();
   const dictionary = await getResolvedDictionary(locale, config);
   const qrImageSrc = config?.wechatQrUrl || '/wechat-qr-placeholder.svg';

@@ -1,0 +1,2267 @@
+[
+  {
+    "id": "wall-integrated-40-5",
+    "en": "40.5 kV · Integrated Dry-Type Wall Bushing",
+    "zh": "40.5 kV · 干式一体化穿墙套管",
+    "standard": "FCRG-L",
+    "pdf": "/catalog/wall/SUCI_Composite_Dry-Type_Wall_Bushings_download.pdf",
+    "language": "en",
+    "note": {
+      "en": "Formerly STB-L-40.5.",
+      "zh": "原型号为 STB-L-40.5。"
+    },
+    "media": [
+      {
+        "src": "/catalog/wall/photo_p4.png",
+        "kind": "photo",
+        "en": "Series photograph",
+        "zh": "系列实物图"
+      },
+      {
+        "src": "/catalog/wall/drawing_p4_main.png",
+        "kind": "drawing",
+        "en": "Dimensional drawing",
+        "zh": "主尺寸图"
+      },
+      {
+        "src": "/catalog/wall/drawing_p4_round.png",
+        "kind": "drawing",
+        "en": "Round flange",
+        "zh": "圆法兰"
+      },
+      {
+        "src": "/catalog/wall/drawing_p4_square.png",
+        "kind": "drawing",
+        "en": "Square flange",
+        "zh": "方法兰"
+      },
+      {
+        "src": "/catalog/wall/drawing_p4_terminal.png",
+        "kind": "drawing",
+        "en": "Terminal",
+        "zh": "接线端子"
+      }
+    ],
+    "columns": [
+      {
+        "en": "Type",
+        "zh": "型号"
+      },
+      {
+        "en": "Rated voltage (kV)",
+        "zh": "额定电压 (kV)"
+      },
+      {
+        "en": "Rated current (A)",
+        "zh": "额定电流 (A)"
+      },
+      {
+        "en": "Total length L",
+        "zh": "总长 L"
+      },
+      {
+        "en": "Outdoor — Insulation distance L1",
+        "zh": "户外侧 — 绝缘距离 L1"
+      },
+      {
+        "en": "Outdoor — Maximum external diameter",
+        "zh": "户外侧 — 最大外径"
+      },
+      {
+        "en": "Indoor — Insulation distance L2",
+        "zh": "户内侧 — 绝缘距离 L2"
+      },
+      {
+        "en": "Indoor — Maximum external diameter",
+        "zh": "户内侧 — 最大外径"
+      },
+      {
+        "en": "Indoor — Total indoor length L3",
+        "zh": "户内侧 — 户内总长 L3"
+      },
+      {
+        "en": "Mounting flange / Square flange — Flange length L6",
+        "zh": "安装法兰 / 方盘法兰 — 法兰盘长 L6"
+      },
+      {
+        "en": "Mounting flange / Square flange — Hole center spacing L7",
+        "zh": "安装法兰 / 方盘法兰 — 孔中心距 L7"
+      },
+      {
+        "en": "Mounting flange / Round flange — Flange external diameter D1",
+        "zh": "安装法兰 / 圆盘法兰 — 法兰外径 D1"
+      },
+      {
+        "en": "Mounting flange / Round flange — Mounting-hole spacing D2",
+        "zh": "安装法兰 / 圆盘法兰 — 安装孔距 D2"
+      },
+      {
+        "en": "Connection terminal — Edge length L4",
+        "zh": "接线端子 — 边长 L4"
+      },
+      {
+        "en": "Connection terminal — Hole spacing L5",
+        "zh": "接线端子 — 孔距 L5"
+      },
+      {
+        "en": "Connection terminal — Mounting holes n1-φd1",
+        "zh": "接线端子 — 安装孔 n1-φd1"
+      },
+      {
+        "en": "Ground length — Indoor L8",
+        "zh": "地界长 — 户内 L8"
+      },
+      {
+        "en": "Ground length — Total length L9",
+        "zh": "地界长 — 总长 L9"
+      },
+      {
+        "en": "Creepage distance (mm)",
+        "zh": "爬电距离 (mm)"
+      },
+      {
+        "en": "Weight (excluding CT) (kg)",
+        "zh": "重量（不含CT） (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      8,
+      18
+    ],
+    "records": [
+      {
+        "id": "wall-p4-r1-fcrg-l-40-5-630",
+        "model": "FCRG-L-40.5/630",
+        "page": 5,
+        "values": [
+          "FCRG-L-40.5/630",
+          "40.5",
+          "630",
+          "1820",
+          "400",
+          "255",
+          "400",
+          "270",
+          "910",
+          "350",
+          "300",
+          "350",
+          "300",
+          "63",
+          "30",
+          "4×φ14",
+          "340",
+          "680",
+          "1015/1260",
+          "30"
+        ],
+        "aliases": [
+          "STB-L-40.5"
+        ]
+      },
+      {
+        "id": "wall-p4-r2-fcrg-l-40-5-800-1250",
+        "model": "FCRG-L-40.5/800~1250",
+        "page": 5,
+        "values": [
+          "FCRG-L-40.5/800~1250",
+          "40.5",
+          "800~1250",
+          "1860",
+          "400",
+          "255",
+          "400",
+          "270",
+          "930",
+          "350",
+          "300",
+          "350",
+          "300",
+          "80",
+          "40",
+          "4×φ14",
+          "340",
+          "680",
+          "1015/1260",
+          "35~40"
+        ],
+        "aliases": [
+          "STB-L-40.5"
+        ]
+      },
+      {
+        "id": "wall-p4-r3-fcrg-l-40-5-1600-2000",
+        "model": "FCRG-L-40.5/1600~2000",
+        "page": 5,
+        "values": [
+          "FCRG-L-40.5/1600~2000",
+          "40.5",
+          "1600~2000",
+          "1920",
+          "400",
+          "255",
+          "400",
+          "270",
+          "960",
+          "350",
+          "300",
+          "350",
+          "300",
+          "100",
+          "50",
+          "4×φ18",
+          "340",
+          "680",
+          "1015/1260",
+          "45"
+        ],
+        "aliases": [
+          "STB-L-40.5"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wall-integrated-72-5",
+    "en": "72.5 kV · Integrated Dry-Type Wall Bushing",
+    "zh": "72.5 kV · 干式一体化穿墙套管",
+    "standard": "FCRG-L",
+    "pdf": "/catalog/wall/SUCI_Composite_Dry-Type_Wall_Bushings_download.pdf",
+    "language": "en",
+    "note": {
+      "en": "Formerly STB-L-72.5. Please confirm terminal hole designations against the latest drawing. The table omits flange hole sizes.",
+      "zh": "原型号为 STB-L-72.5。接线端子孔代号请以最新确认图纸为准。表内未列法兰孔尺寸。"
+    },
+    "media": [
+      {
+        "src": "/catalog/wall/photo_p5.png",
+        "kind": "photo",
+        "en": "Series photograph",
+        "zh": "系列实物图"
+      },
+      {
+        "src": "/catalog/wall/drawing_p5_main.png",
+        "kind": "drawing",
+        "en": "Dimensional drawing",
+        "zh": "主尺寸图"
+      },
+      {
+        "src": "/catalog/wall/drawing_p5_round.png",
+        "kind": "drawing",
+        "en": "Round flange",
+        "zh": "圆法兰"
+      },
+      {
+        "src": "/catalog/wall/drawing_p5_square.png",
+        "kind": "drawing",
+        "en": "Square flange",
+        "zh": "方法兰"
+      },
+      {
+        "src": "/catalog/wall/drawing_p5_terminal.png",
+        "kind": "drawing",
+        "en": "Terminal",
+        "zh": "接线端子"
+      }
+    ],
+    "columns": [
+      {
+        "en": "Type",
+        "zh": "型号"
+      },
+      {
+        "en": "Rated voltage (kV)",
+        "zh": "额定电压 (kV)"
+      },
+      {
+        "en": "Rated current (A)",
+        "zh": "额定电流 (A)"
+      },
+      {
+        "en": "Total length L",
+        "zh": "总长 L"
+      },
+      {
+        "en": "Outdoor — Insulation distance L1",
+        "zh": "户外侧 — 绝缘距离 L1"
+      },
+      {
+        "en": "Outdoor — Maximum external diameter",
+        "zh": "户外侧 — 最大外径"
+      },
+      {
+        "en": "Indoor — Insulation distance L2",
+        "zh": "户内侧 — 绝缘距离 L2"
+      },
+      {
+        "en": "Indoor — Maximum external diameter",
+        "zh": "户内侧 — 最大外径"
+      },
+      {
+        "en": "Indoor — Total indoor length L3",
+        "zh": "户内侧 — 户内总长 L3"
+      },
+      {
+        "en": "Mounting flange / Square flange — Flange length L6",
+        "zh": "安装法兰 / 方盘法兰 — 法兰盘长 L6"
+      },
+      {
+        "en": "Mounting flange / Square flange — Hole center spacing L7",
+        "zh": "安装法兰 / 方盘法兰 — 孔中心距 L7"
+      },
+      {
+        "en": "Mounting flange / Round flange — Flange external diameter D1",
+        "zh": "安装法兰 / 圆盘法兰 — 法兰外径 D1"
+      },
+      {
+        "en": "Mounting flange / Round flange — Mounting-hole spacing D2",
+        "zh": "安装法兰 / 圆盘法兰 — 安装孔距 D2"
+      },
+      {
+        "en": "Connection terminal — Edge length L4",
+        "zh": "接线端子 — 边长 L4"
+      },
+      {
+        "en": "Connection terminal — Hole spacing L5",
+        "zh": "接线端子 — 孔距 L5"
+      },
+      {
+        "en": "Connection terminal — Mounting holes n2-φd2",
+        "zh": "接线端子 — 安装孔 n2-φd2"
+      },
+      {
+        "en": "Ground length — Indoor L8",
+        "zh": "地界长 — 户内 L8"
+      },
+      {
+        "en": "Ground length — Total length L9",
+        "zh": "地界长 — 总长 L9"
+      },
+      {
+        "en": "Creepage distance (mm)",
+        "zh": "爬电距离 (mm)"
+      },
+      {
+        "en": "Weight (excluding CT) (kg)",
+        "zh": "重量（不含CT） (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      8,
+      18
+    ],
+    "records": [
+      {
+        "id": "wall-p5-r1-fcrg-l-72-5-630",
+        "model": "FCRG-L-72.5/630",
+        "page": 6,
+        "values": [
+          "FCRG-L-72.5/630",
+          "72.5",
+          "630",
+          "2350",
+          "700",
+          "310",
+          "700",
+          "330",
+          "1175",
+          "400",
+          "350",
+          "400",
+          "350",
+          "63",
+          "30",
+          "4×φ14",
+          "400",
+          "800",
+          "1815/2250",
+          "55"
+        ],
+        "aliases": [
+          "STB-L-72.5"
+        ]
+      },
+      {
+        "id": "wall-p5-r2-fcrg-l-72-5-800-1250",
+        "model": "FCRG-L-72.5/800~1250",
+        "page": 6,
+        "values": [
+          "FCRG-L-72.5/800~1250",
+          "72.5",
+          "800~1250",
+          "2390",
+          "700",
+          "310",
+          "700",
+          "330",
+          "1195",
+          "400",
+          "350",
+          "400",
+          "350",
+          "80",
+          "40",
+          "4×φ14",
+          "400",
+          "800",
+          "1815/2250",
+          "60~65"
+        ],
+        "aliases": [
+          "STB-L-72.5"
+        ]
+      },
+      {
+        "id": "wall-p5-r3-fcrg-l-72-5-1600-2000",
+        "model": "FCRG-L-72.5/1600~2000",
+        "page": 6,
+        "values": [
+          "FCRG-L-72.5/1600~2000",
+          "72.5",
+          "1600~2000",
+          "2420",
+          "700",
+          "310",
+          "700",
+          "330",
+          "1230",
+          "400",
+          "350",
+          "400",
+          "350",
+          "100",
+          "50",
+          "4×φ18",
+          "400",
+          "800",
+          "1815/2250",
+          "70"
+        ],
+        "aliases": [
+          "STB-L-72.5"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wall-integrated-126",
+    "en": "126 kV · Integrated Dry-Type Wall Bushing",
+    "zh": "126 kV · 干式一体化穿墙套管",
+    "standard": "FCRG-L",
+    "pdf": "/catalog/wall/SUCI_Composite_Dry-Type_Wall_Bushings_download.pdf",
+    "language": "en",
+    "note": {
+      "en": "Formerly STB-L-126. The table omits flange hole sizes.",
+      "zh": "原型号为 STB-L-126。表内未列法兰孔尺寸。"
+    },
+    "media": [
+      {
+        "src": "/catalog/wall/photo_p6.png",
+        "kind": "photo",
+        "en": "Series photograph",
+        "zh": "系列实物图"
+      },
+      {
+        "src": "/catalog/wall/drawing_p6_main.png",
+        "kind": "drawing",
+        "en": "Dimensional drawing",
+        "zh": "主尺寸图"
+      },
+      {
+        "src": "/catalog/wall/drawing_p6_round.png",
+        "kind": "drawing",
+        "en": "Round flange",
+        "zh": "圆法兰"
+      },
+      {
+        "src": "/catalog/wall/drawing_p6_square.png",
+        "kind": "drawing",
+        "en": "Square flange",
+        "zh": "方法兰"
+      },
+      {
+        "src": "/catalog/wall/drawing_p6_terminal.png",
+        "kind": "drawing",
+        "en": "Terminal",
+        "zh": "接线端子"
+      }
+    ],
+    "columns": [
+      {
+        "en": "Type",
+        "zh": "型号"
+      },
+      {
+        "en": "Rated voltage (kV)",
+        "zh": "额定电压 (kV)"
+      },
+      {
+        "en": "Rated current (A)",
+        "zh": "额定电流 (A)"
+      },
+      {
+        "en": "Total length L",
+        "zh": "总长 L"
+      },
+      {
+        "en": "Outdoor — Insulation distance L1",
+        "zh": "户外侧 — 绝缘距离 L1"
+      },
+      {
+        "en": "Outdoor — Maximum external diameter",
+        "zh": "户外侧 — 最大外径"
+      },
+      {
+        "en": "Indoor — Insulation distance L2",
+        "zh": "户内侧 — 绝缘距离 L2"
+      },
+      {
+        "en": "Indoor — Maximum external diameter",
+        "zh": "户内侧 — 最大外径"
+      },
+      {
+        "en": "Indoor — Total indoor length L3",
+        "zh": "户内侧 — 户内总长 L3"
+      },
+      {
+        "en": "Mounting flange / Square flange — Flange length L6",
+        "zh": "安装法兰 / 方盘法兰 — 法兰盘长 L6"
+      },
+      {
+        "en": "Mounting flange / Square flange — Hole center spacing L7",
+        "zh": "安装法兰 / 方盘法兰 — 孔中心距 L7"
+      },
+      {
+        "en": "Mounting flange / Round flange — Flange external diameter D1",
+        "zh": "安装法兰 / 圆盘法兰 — 法兰外径 D1"
+      },
+      {
+        "en": "Mounting flange / Round flange — Mounting-hole spacing D2",
+        "zh": "安装法兰 / 圆盘法兰 — 安装孔距 D2"
+      },
+      {
+        "en": "Connection terminal — Edge length L4",
+        "zh": "接线端子 — 边长 L4"
+      },
+      {
+        "en": "Connection terminal — Hole spacing L5",
+        "zh": "接线端子 — 孔距 L5"
+      },
+      {
+        "en": "Connection terminal — Mounting holes n1-φd1",
+        "zh": "接线端子 — 安装孔 n1-φd1"
+      },
+      {
+        "en": "Ground length — Indoor L8",
+        "zh": "地界长 — 户内 L8"
+      },
+      {
+        "en": "Ground length — Total length L9",
+        "zh": "地界长 — 总长 L9"
+      },
+      {
+        "en": "Creepage distance (mm)",
+        "zh": "爬电距离 (mm)"
+      },
+      {
+        "en": "Weight (excluding CT) (kg)",
+        "zh": "重量（不含CT） (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      8,
+      18
+    ],
+    "records": [
+      {
+        "id": "wall-p6-r1-fcrg-l-126-630",
+        "model": "FCRG-L-126/630",
+        "page": 7,
+        "values": [
+          "FCRG-L-126/630",
+          "126",
+          "630",
+          "2960",
+          "1030",
+          "310",
+          "1030",
+          "330",
+          "1480",
+          "400",
+          "350",
+          "400",
+          "350",
+          "63",
+          "30",
+          "4×φ14",
+          "466",
+          "886",
+          "3150/3910",
+          "85"
+        ],
+        "aliases": [
+          "STB-L-126"
+        ]
+      },
+      {
+        "id": "wall-p6-r2-fcrg-l-126-800-1250",
+        "model": "FCRG-L-126/800~1250",
+        "page": 7,
+        "values": [
+          "FCRG-L-126/800~1250",
+          "126",
+          "800~1250",
+          "3000",
+          "1030",
+          "310",
+          "1030",
+          "330",
+          "1500",
+          "400",
+          "350",
+          "400",
+          "350",
+          "80",
+          "40",
+          "4×φ14",
+          "466",
+          "886",
+          "3150/3910",
+          "90~95"
+        ],
+        "aliases": [
+          "STB-L-126"
+        ]
+      },
+      {
+        "id": "wall-p6-r3-fcrg-l-126-1600-2000",
+        "model": "FCRG-L-126/1600~2000",
+        "page": 7,
+        "values": [
+          "FCRG-L-126/1600~2000",
+          "126",
+          "1600~2000",
+          "3070",
+          "1030",
+          "310",
+          "1030",
+          "330",
+          "1535",
+          "400",
+          "350",
+          "400",
+          "350",
+          "100",
+          "50",
+          "4×φ18",
+          "466",
+          "886",
+          "3150/3910",
+          "105~110"
+        ],
+        "aliases": [
+          "STB-L-126"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wall-through-40-5",
+    "en": "40.5 kV · Dry-Type Through-Wall Bushing",
+    "zh": "40.5 kV · 干式贯穿式穿墙套管",
+    "standard": "FCRG-L",
+    "pdf": "/catalog/wall/SUCI_Composite_Dry-Type_Wall_Bushings_download.pdf",
+    "language": "en",
+    "note": {
+      "en": "The source lists the former type as STB-L-40.5 in Chinese and STB-L-40.5~126 in English. Please confirm flange and CT mounting details when enquiring.",
+      "zh": "原稿中文旧型号为 STB-L-40.5，英文旧型号为 STB-L-40.5~126。询价时请确认法兰和电流互感器安装尺寸。"
+    },
+    "media": [
+      {
+        "src": "/catalog/wall/photo_p7.png",
+        "kind": "photo",
+        "en": "Series photograph",
+        "zh": "系列实物图"
+      },
+      {
+        "src": "/catalog/wall/drawing_p7_main.png",
+        "kind": "drawing",
+        "en": "Dimensional drawing",
+        "zh": "主尺寸图"
+      },
+      {
+        "src": "/catalog/wall/drawing_p7_round.png",
+        "kind": "drawing",
+        "en": "Round flange",
+        "zh": "圆法兰"
+      },
+      {
+        "src": "/catalog/wall/drawing_p7_square.png",
+        "kind": "drawing",
+        "en": "Square flange",
+        "zh": "方法兰"
+      },
+      {
+        "src": "/catalog/wall/drawing_p7_terminal.png",
+        "kind": "drawing",
+        "en": "Terminal",
+        "zh": "接线端子"
+      }
+    ],
+    "columns": [
+      {
+        "en": "Type",
+        "zh": "型号"
+      },
+      {
+        "en": "Rated voltage (kV)",
+        "zh": "额定电压 (kV)"
+      },
+      {
+        "en": "Rated current (A)",
+        "zh": "额定电流 (A)"
+      },
+      {
+        "en": "Total length L",
+        "zh": "总长 L"
+      },
+      {
+        "en": "Outdoor — Insulation distance L1",
+        "zh": "户外侧 — 绝缘距离 L1"
+      },
+      {
+        "en": "Outdoor — Maximum external diameter",
+        "zh": "户外侧 — 最大外径"
+      },
+      {
+        "en": "Indoor — Insulation distance L2",
+        "zh": "户内侧 — 绝缘距离 L2"
+      },
+      {
+        "en": "Indoor — Maximum external diameter",
+        "zh": "户内侧 — 最大外径"
+      },
+      {
+        "en": "Indoor — Total indoor length L3",
+        "zh": "户内侧 — 户内总长 L3"
+      },
+      {
+        "en": "Mounting flange / Square flange — Flange length L6",
+        "zh": "安装法兰 / 方盘法兰 — 法兰盘长 L6"
+      },
+      {
+        "en": "Mounting flange / Square flange — Hole center spacing L7",
+        "zh": "安装法兰 / 方盘法兰 — 孔中心距 L7"
+      },
+      {
+        "en": "Mounting flange / Round flange — Flange external diameter D1",
+        "zh": "安装法兰 / 圆盘法兰 — 法兰外径 D1"
+      },
+      {
+        "en": "Mounting flange / Round flange — Mounting-hole spacing D2",
+        "zh": "安装法兰 / 圆盘法兰 — 安装孔距 D2"
+      },
+      {
+        "en": "Connection terminal — Mounting holes n2-φd2",
+        "zh": "接线端子 — 安装孔 n2-φd2"
+      },
+      {
+        "en": "Connection terminal — Edge length L4",
+        "zh": "接线端子 — 边长 L4"
+      },
+      {
+        "en": "Connection terminal — Hole spacing L5",
+        "zh": "接线端子 — 孔距 L5"
+      },
+      {
+        "en": "Connection terminal — Mounting holes n1-φd1",
+        "zh": "接线端子 — 安装孔 n1-φd1"
+      },
+      {
+        "en": "Ground length — Indoor L8",
+        "zh": "地界长 — 户内 L8"
+      },
+      {
+        "en": "Ground length — Total length L9",
+        "zh": "地界长 — 总长 L9"
+      },
+      {
+        "en": "Creepage distance (mm)",
+        "zh": "爬电距离 (mm)"
+      },
+      {
+        "en": "Weight (excluding CT) (kg)",
+        "zh": "重量（不含CT） (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      8,
+      19
+    ],
+    "records": [
+      {
+        "id": "wall-p7-r1-fcrg-l-40-5-630",
+        "model": "FCRG-L-40.5/630",
+        "page": 8,
+        "values": [
+          "FCRG-L-40.5/630",
+          "40.5",
+          "630",
+          "1820",
+          "420",
+          "220",
+          "350",
+          "220",
+          "1060",
+          "250",
+          "200",
+          "/",
+          "/",
+          "4×φ14",
+          "63",
+          "30",
+          "4×φ14",
+          "490",
+          "680",
+          "1015/1260",
+          "30"
+        ],
+        "aliases": [
+          "STB-L-40.5",
+          "STB-L-40.5~126"
+        ]
+      },
+      {
+        "id": "wall-p7-r2-fcrg-l-40-5-800-1250",
+        "model": "FCRG-L-40.5/800~1250",
+        "page": 8,
+        "values": [
+          "FCRG-L-40.5/800~1250",
+          "40.5",
+          "800~1250",
+          "1860",
+          "420",
+          "220",
+          "350",
+          "220",
+          "1080",
+          "250",
+          "200",
+          "/",
+          "/",
+          "4×φ14",
+          "80",
+          "40",
+          "4×φ14",
+          "490",
+          "680",
+          "1015/1260",
+          "35~40"
+        ],
+        "aliases": [
+          "STB-L-40.5",
+          "STB-L-40.5~126"
+        ]
+      },
+      {
+        "id": "wall-p7-r3-fcrg-l-40-5-1600-2000",
+        "model": "FCRG-L-40.5/1600~2000",
+        "page": 8,
+        "values": [
+          "FCRG-L-40.5/1600~2000",
+          "40.5",
+          "1600~2000",
+          "1920",
+          "420",
+          "220",
+          "350",
+          "220",
+          "1110",
+          "250",
+          "200",
+          "/",
+          "/",
+          "4×φ14",
+          "100",
+          "50",
+          "4×φ18",
+          "490",
+          "680",
+          "1015/1260",
+          "45"
+        ],
+        "aliases": [
+          "STB-L-40.5",
+          "STB-L-40.5~126"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wall-through-72-5",
+    "en": "72.5 kV · Dry-Type Through-Wall Bushing",
+    "zh": "72.5 kV · 干式贯穿式穿墙套管",
+    "standard": "FCRG-L",
+    "pdf": "/catalog/wall/SUCI_Composite_Dry-Type_Wall_Bushings_download.pdf",
+    "language": "en",
+    "note": {
+      "en": "Formerly STB-L-72.5. Please confirm flange and CT mounting details when enquiring.",
+      "zh": "原型号为 STB-L-72.5。询价时请确认法兰和电流互感器安装尺寸。"
+    },
+    "media": [
+      {
+        "src": "/catalog/wall/photo_p8.png",
+        "kind": "photo",
+        "en": "Series photograph",
+        "zh": "系列实物图"
+      },
+      {
+        "src": "/catalog/wall/drawing_p8_main.png",
+        "kind": "drawing",
+        "en": "Dimensional drawing",
+        "zh": "主尺寸图"
+      },
+      {
+        "src": "/catalog/wall/drawing_p8_round.png",
+        "kind": "drawing",
+        "en": "Round flange",
+        "zh": "圆法兰"
+      },
+      {
+        "src": "/catalog/wall/drawing_p8_square.png",
+        "kind": "drawing",
+        "en": "Square flange",
+        "zh": "方法兰"
+      },
+      {
+        "src": "/catalog/wall/drawing_p8_terminal.png",
+        "kind": "drawing",
+        "en": "Terminal",
+        "zh": "接线端子"
+      }
+    ],
+    "columns": [
+      {
+        "en": "Type",
+        "zh": "型号"
+      },
+      {
+        "en": "Rated voltage (kV)",
+        "zh": "额定电压 (kV)"
+      },
+      {
+        "en": "Rated current (A)",
+        "zh": "额定电流 (A)"
+      },
+      {
+        "en": "Total length L",
+        "zh": "总长 L"
+      },
+      {
+        "en": "Outdoor — Insulation distance L1",
+        "zh": "户外侧 — 绝缘距离 L1"
+      },
+      {
+        "en": "Outdoor — Maximum external diameter",
+        "zh": "户外侧 — 最大外径"
+      },
+      {
+        "en": "Indoor — Insulation distance L2",
+        "zh": "户内侧 — 绝缘距离 L2"
+      },
+      {
+        "en": "Indoor — Maximum external diameter",
+        "zh": "户内侧 — 最大外径"
+      },
+      {
+        "en": "Indoor — Total indoor length L3",
+        "zh": "户内侧 — 户内总长 L3"
+      },
+      {
+        "en": "Mounting flange / Square flange — Flange length L6",
+        "zh": "安装法兰 / 方盘法兰 — 法兰盘长 L6"
+      },
+      {
+        "en": "Mounting flange / Square flange — Hole center spacing L7",
+        "zh": "安装法兰 / 方盘法兰 — 孔中心距 L7"
+      },
+      {
+        "en": "Mounting flange / Round flange — Flange external diameter D1",
+        "zh": "安装法兰 / 圆盘法兰 — 法兰外径 D1"
+      },
+      {
+        "en": "Mounting flange / Round flange — Mounting-hole spacing D2",
+        "zh": "安装法兰 / 圆盘法兰 — 安装孔距 D2"
+      },
+      {
+        "en": "Connection terminal — Mounting holes n2-φd2",
+        "zh": "接线端子 — 安装孔 n2-φd2"
+      },
+      {
+        "en": "Connection terminal — Edge length L4",
+        "zh": "接线端子 — 边长 L4"
+      },
+      {
+        "en": "Connection terminal — Hole spacing L5",
+        "zh": "接线端子 — 孔距 L5"
+      },
+      {
+        "en": "Connection terminal — Mounting holes n1-φd1",
+        "zh": "接线端子 — 安装孔 n1-φd1"
+      },
+      {
+        "en": "Ground length — Indoor L8",
+        "zh": "地界长 — 户内 L8"
+      },
+      {
+        "en": "Ground length — Total length L9",
+        "zh": "地界长 — 总长 L9"
+      },
+      {
+        "en": "Creepage distance (mm)",
+        "zh": "爬电距离 (mm)"
+      },
+      {
+        "en": "Weight (excluding CT) (kg)",
+        "zh": "重量（不含CT） (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      8,
+      19
+    ],
+    "records": [
+      {
+        "id": "wall-p8-r1-fcrg-l-72-5-630",
+        "model": "FCRG-L-72.5/630",
+        "page": 9,
+        "values": [
+          "FCRG-L-72.5/630",
+          "72.5",
+          "630",
+          "2730",
+          "700",
+          "260",
+          "700",
+          "260",
+          "1565",
+          "400",
+          "350",
+          "400",
+          "350",
+          "6×φ18",
+          "63",
+          "30",
+          "4×φ14",
+          "700",
+          "1000",
+          "1815/2250",
+          "55"
+        ],
+        "aliases": [
+          "STB-L-72.5"
+        ]
+      },
+      {
+        "id": "wall-p8-r2-fcrg-l-72-5-800-1250",
+        "model": "FCRG-L-72.5/800~1250",
+        "page": 9,
+        "values": [
+          "FCRG-L-72.5/800~1250",
+          "72.5",
+          "800~1250",
+          "2770",
+          "700",
+          "260",
+          "700",
+          "260",
+          "1585",
+          "400",
+          "350",
+          "400",
+          "350",
+          "6×φ18",
+          "80",
+          "40",
+          "4×φ14",
+          "700",
+          "1000",
+          "1815/2250",
+          "60~65"
+        ],
+        "aliases": [
+          "STB-L-72.5"
+        ]
+      },
+      {
+        "id": "wall-p8-r3-fcrg-l-72-5-1600-2000",
+        "model": "FCRG-L-72.5/1600~2000",
+        "page": 9,
+        "values": [
+          "FCRG-L-72.5/1600~2000",
+          "72.5",
+          "1600~2000",
+          "2830",
+          "700",
+          "260",
+          "700",
+          "260",
+          "1615",
+          "400",
+          "350",
+          "400",
+          "350",
+          "6×φ18",
+          "100",
+          "50",
+          "4×φ18",
+          "700",
+          "1000",
+          "1815/2250",
+          "70"
+        ],
+        "aliases": [
+          "STB-L-72.5"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wall-through-126",
+    "en": "126 kV · Dry-Type Through-Wall Bushing",
+    "zh": "126 kV · 干式贯穿式穿墙套管",
+    "standard": "FCRG-L",
+    "pdf": "/catalog/wall/SUCI_Composite_Dry-Type_Wall_Bushings_download.pdf",
+    "language": "en",
+    "note": {
+      "en": "Formerly STB-L-126. Please confirm flange and CT mounting details when enquiring.",
+      "zh": "原型号为 STB-L-126。询价时请确认法兰和电流互感器安装尺寸。"
+    },
+    "media": [
+      {
+        "src": "/catalog/wall/photo_p9.png",
+        "kind": "photo",
+        "en": "Series photograph",
+        "zh": "系列实物图"
+      },
+      {
+        "src": "/catalog/wall/drawing_p9_main.png",
+        "kind": "drawing",
+        "en": "Dimensional drawing",
+        "zh": "主尺寸图"
+      },
+      {
+        "src": "/catalog/wall/drawing_p9_round.png",
+        "kind": "drawing",
+        "en": "Round flange",
+        "zh": "圆法兰"
+      },
+      {
+        "src": "/catalog/wall/drawing_p9_square.png",
+        "kind": "drawing",
+        "en": "Square flange",
+        "zh": "方法兰"
+      },
+      {
+        "src": "/catalog/wall/drawing_p9_terminal.png",
+        "kind": "drawing",
+        "en": "Terminal",
+        "zh": "接线端子"
+      }
+    ],
+    "columns": [
+      {
+        "en": "Type",
+        "zh": "型号"
+      },
+      {
+        "en": "Rated voltage (kV)",
+        "zh": "额定电压 (kV)"
+      },
+      {
+        "en": "Rated current (A)",
+        "zh": "额定电流 (A)"
+      },
+      {
+        "en": "Total length L",
+        "zh": "总长 L"
+      },
+      {
+        "en": "Outdoor — Insulation distance L1",
+        "zh": "户外侧 — 绝缘距离 L1"
+      },
+      {
+        "en": "Outdoor — Maximum external diameter",
+        "zh": "户外侧 — 最大外径"
+      },
+      {
+        "en": "Indoor — Insulation distance L2",
+        "zh": "户内侧 — 绝缘距离 L2"
+      },
+      {
+        "en": "Indoor — Maximum external diameter",
+        "zh": "户内侧 — 最大外径"
+      },
+      {
+        "en": "Indoor — Total indoor length L3",
+        "zh": "户内侧 — 户内总长 L3"
+      },
+      {
+        "en": "Mounting flange / Square flange — Flange length L6",
+        "zh": "安装法兰 / 方盘法兰 — 法兰盘长 L6"
+      },
+      {
+        "en": "Mounting flange / Square flange — Hole center spacing L7",
+        "zh": "安装法兰 / 方盘法兰 — 孔中心距 L7"
+      },
+      {
+        "en": "Mounting flange / Round flange — Flange external diameter D1",
+        "zh": "安装法兰 / 圆盘法兰 — 法兰外径 D1"
+      },
+      {
+        "en": "Mounting flange / Round flange — Mounting-hole spacing D2",
+        "zh": "安装法兰 / 圆盘法兰 — 安装孔距 D2"
+      },
+      {
+        "en": "Connection terminal — Mounting holes n2-ød2",
+        "zh": "接线端子 — 安装孔 n2-ød2"
+      },
+      {
+        "en": "Connection terminal — Edge length L4",
+        "zh": "接线端子 — 边长 L4"
+      },
+      {
+        "en": "Connection terminal — Hole spacing L5",
+        "zh": "接线端子 — 孔距 L5"
+      },
+      {
+        "en": "Connection terminal — Mounting holes n1-ød1",
+        "zh": "接线端子 — 安装孔 n1-ød1"
+      },
+      {
+        "en": "Ground length — Indoor L8",
+        "zh": "地界长 — 户内 L8"
+      },
+      {
+        "en": "Ground length — Total length L9",
+        "zh": "地界长 — 总长 L9"
+      },
+      {
+        "en": "Creepage distance (mm)",
+        "zh": "爬电距离 (mm)"
+      },
+      {
+        "en": "Weight (without CT) (kg)",
+        "zh": "重量（不含CT） (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      8,
+      19
+    ],
+    "records": [
+      {
+        "id": "wall-p9-r1-fcrg-l-126-630",
+        "model": "FCRG-L-126/630",
+        "page": 10,
+        "values": [
+          "FCRG-L-126/630",
+          "126",
+          "630",
+          "3430",
+          "1000",
+          "260",
+          "1000",
+          "260",
+          "1865",
+          "400",
+          "350",
+          "400",
+          "350",
+          "6×ø18",
+          "63",
+          "30",
+          "4×ø14",
+          "700",
+          "1100",
+          "3150/3910",
+          "85"
+        ],
+        "aliases": [
+          "STB-L-126"
+        ]
+      },
+      {
+        "id": "wall-p9-r2-fcrg-l-126-800-1250",
+        "model": "FCRG-L-126/800~1250",
+        "page": 10,
+        "values": [
+          "FCRG-L-126/800~1250",
+          "126",
+          "800~1250",
+          "3470",
+          "1000",
+          "260",
+          "1000",
+          "260",
+          "1885",
+          "400",
+          "350",
+          "400",
+          "350",
+          "6×ø18",
+          "80",
+          "40",
+          "4×ø14",
+          "700",
+          "1100",
+          "3150/3910",
+          "90~95"
+        ],
+        "aliases": [
+          "STB-L-126"
+        ]
+      },
+      {
+        "id": "wall-p9-r3-fcrg-l-126-1600-2000",
+        "model": "FCRG-L-126/1600~2000",
+        "page": 10,
+        "values": [
+          "FCRG-L-126/1600~2000",
+          "126",
+          "1600~2000",
+          "3530",
+          "1000",
+          "260",
+          "1000",
+          "260",
+          "1915",
+          "400",
+          "350",
+          "400",
+          "350",
+          "6×ø18",
+          "100",
+          "50",
+          "4×ø18",
+          "700",
+          "1100",
+          "3150/3910",
+          "105~110"
+        ],
+        "aliases": [
+          "STB-L-126"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wall-dry-40-5",
+    "en": "40.5 kV · Dry-Type Wall Bushing",
+    "zh": "40.5 kV · 干式穿墙套管",
+    "standard": "FCRG",
+    "pdf": "/catalog/wall/SUCI_Composite_Dry-Type_Wall_Bushings_download.pdf",
+    "language": "en",
+    "note": {
+      "en": "Formerly STB-40.5. Please confirm terminal hole designations against the latest drawing.",
+      "zh": "原型号为 STB-40.5。接线端子孔代号请以最新确认图纸为准。"
+    },
+    "media": [
+      {
+        "src": "/catalog/wall/photo_p10.png",
+        "kind": "photo",
+        "en": "Series photograph",
+        "zh": "系列实物图"
+      },
+      {
+        "src": "/catalog/wall/drawing_p10_main.png",
+        "kind": "drawing",
+        "en": "Dimensional drawing",
+        "zh": "主尺寸图"
+      },
+      {
+        "src": "/catalog/wall/drawing_p10_a.png",
+        "kind": "drawing",
+        "en": "View A",
+        "zh": "A 向视图"
+      },
+      {
+        "src": "/catalog/wall/drawing_p10_b.png",
+        "kind": "drawing",
+        "en": "View B",
+        "zh": "B 向视图"
+      },
+      {
+        "src": "/catalog/wall/drawing_p10_wall.png",
+        "kind": "drawing",
+        "en": "Wall opening",
+        "zh": "墙孔"
+      }
+    ],
+    "columns": [
+      {
+        "en": "Type",
+        "zh": "型号"
+      },
+      {
+        "en": "Rated voltage (kV)",
+        "zh": "额定电压 (kV)"
+      },
+      {
+        "en": "Rated current (A)",
+        "zh": "额定电流 (A)"
+      },
+      {
+        "en": "Total length L",
+        "zh": "总长 L"
+      },
+      {
+        "en": "Outdoor — Insulation distance L1",
+        "zh": "户外侧 — 绝缘距离 L1"
+      },
+      {
+        "en": "Outdoor — Maximum external diameter",
+        "zh": "户外侧 — 最大外径"
+      },
+      {
+        "en": "Indoor — Insulation distance L2",
+        "zh": "户内侧 — 绝缘距离 L2"
+      },
+      {
+        "en": "Indoor — Maximum external diameter",
+        "zh": "户内侧 — 最大外径"
+      },
+      {
+        "en": "Indoor — Total indoor length L3",
+        "zh": "户内侧 — 户内总长 L3"
+      },
+      {
+        "en": "Mounting flange / Square flange — Flange length L6",
+        "zh": "安装法兰 / 方盘法兰 — 法兰盘长 L6"
+      },
+      {
+        "en": "Mounting flange / Square flange — Hole center spacing L7",
+        "zh": "安装法兰 / 方盘法兰 — 孔中心距 L7"
+      },
+      {
+        "en": "Mounting flange / Round flange — Flange external diameter D1",
+        "zh": "安装法兰 / 圆盘法兰 — 法兰外径 D1"
+      },
+      {
+        "en": "Mounting flange / Round flange — Mounting-hole spacing D2",
+        "zh": "安装法兰 / 圆盘法兰 — 安装孔距 D2"
+      },
+      {
+        "en": "Mounting flange — Mounting holes n2-ød2",
+        "zh": "安装法兰 — 安装孔 n2-ød2"
+      },
+      {
+        "en": "Connection terminal — Edge length L4",
+        "zh": "接线端子 — 边长 L4"
+      },
+      {
+        "en": "Connection terminal — Hole spacing L5",
+        "zh": "接线端子 — 孔距 L5"
+      },
+      {
+        "en": "Connection terminal — Mounting holes n2-ød2",
+        "zh": "接线端子 — 安装孔 n2-ød2"
+      },
+      {
+        "en": "Ground length — Indoor L8",
+        "zh": "地界长 — 户内 L8"
+      },
+      {
+        "en": "Ground length — Total length L9",
+        "zh": "地界长 — 总长 L9"
+      },
+      {
+        "en": "Creepage distance (mm)",
+        "zh": "爬电距离 (mm)"
+      },
+      {
+        "en": "Weight (kg)",
+        "zh": "重量 (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      8,
+      19
+    ],
+    "records": [
+      {
+        "id": "wall-p10-r1-fcrg-40-5-630",
+        "model": "FCRG-40.5/630",
+        "page": 11,
+        "values": [
+          "FCRG-40.5/630",
+          "40.5",
+          "630",
+          "1390",
+          "400",
+          "220",
+          "350",
+          "220",
+          "670",
+          "250",
+          "200",
+          "/",
+          "/",
+          "4×ø18",
+          "63",
+          "30",
+          "4×ø14",
+          "195",
+          "400",
+          "1015/1260",
+          "30"
+        ],
+        "aliases": [
+          "STB-40.5"
+        ]
+      },
+      {
+        "id": "wall-p10-r2-fcrg-40-5-800-1250",
+        "model": "FCRG-40.5/800~1250",
+        "page": 11,
+        "values": [
+          "FCRG-40.5/800~1250",
+          "40.5",
+          "800~1250",
+          "1430",
+          "400",
+          "220",
+          "350",
+          "220",
+          "690",
+          "250",
+          "200",
+          "/",
+          "/",
+          "4×ø18",
+          "80",
+          "40",
+          "4×ø14",
+          "195",
+          "400",
+          "1015/1260",
+          "35~40"
+        ],
+        "aliases": [
+          "STB-40.5"
+        ]
+      },
+      {
+        "id": "wall-p10-r3-fcrg-40-5-1600-2000",
+        "model": "FCRG-40.5/1600~2000",
+        "page": 11,
+        "values": [
+          "FCRG-40.5/1600~2000",
+          "40.5",
+          "1600~2000",
+          "1500",
+          "400",
+          "220",
+          "350",
+          "220",
+          "720",
+          "250",
+          "200",
+          "/",
+          "/",
+          "4×ø18",
+          "100",
+          "50",
+          "4×ø18",
+          "195",
+          "400",
+          "1015/1260",
+          "45"
+        ],
+        "aliases": [
+          "STB-40.5"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wall-dry-72-5",
+    "en": "72.5 kV · Dry-Type Wall Bushing",
+    "zh": "72.5 kV · 干式穿墙套管",
+    "standard": "FCRG",
+    "pdf": "/catalog/wall/SUCI_Composite_Dry-Type_Wall_Bushings_download.pdf",
+    "language": "en",
+    "note": {
+      "en": "Formerly STB-72.5. Please confirm terminal hole designations against the latest drawing.",
+      "zh": "原型号为 STB-72.5。接线端子孔代号请以最新确认图纸为准。"
+    },
+    "media": [
+      {
+        "src": "/catalog/wall/photo_p11.png",
+        "kind": "photo",
+        "en": "Series photograph",
+        "zh": "系列实物图"
+      },
+      {
+        "src": "/catalog/wall/drawing_p11_main.png",
+        "kind": "drawing",
+        "en": "Dimensional drawing",
+        "zh": "主尺寸图"
+      },
+      {
+        "src": "/catalog/wall/drawing_p11_round.png",
+        "kind": "drawing",
+        "en": "Round flange",
+        "zh": "圆法兰"
+      },
+      {
+        "src": "/catalog/wall/drawing_p11_square.png",
+        "kind": "drawing",
+        "en": "Square flange",
+        "zh": "方法兰"
+      },
+      {
+        "src": "/catalog/wall/drawing_p11_terminal.png",
+        "kind": "drawing",
+        "en": "Terminal",
+        "zh": "接线端子"
+      }
+    ],
+    "columns": [
+      {
+        "en": "Type",
+        "zh": "型号"
+      },
+      {
+        "en": "Rated voltage (kV)",
+        "zh": "额定电压 (kV)"
+      },
+      {
+        "en": "Rated current (A)",
+        "zh": "额定电流 (A)"
+      },
+      {
+        "en": "Total length L",
+        "zh": "总长 L"
+      },
+      {
+        "en": "Outdoor — Insulation distance L1",
+        "zh": "户外侧 — 绝缘距离 L1"
+      },
+      {
+        "en": "Outdoor — Maximum external diameter",
+        "zh": "户外侧 — 最大外径"
+      },
+      {
+        "en": "Indoor — Insulation distance L2",
+        "zh": "户内侧 — 绝缘距离 L2"
+      },
+      {
+        "en": "Indoor — Maximum external diameter",
+        "zh": "户内侧 — 最大外径"
+      },
+      {
+        "en": "Indoor — Total indoor length L3",
+        "zh": "户内侧 — 户内总长 L3"
+      },
+      {
+        "en": "Mounting flange / Square flange — Flange length L6",
+        "zh": "安装法兰 / 方盘法兰 — 法兰盘长 L6"
+      },
+      {
+        "en": "Mounting flange / Square flange — Hole center spacing L7",
+        "zh": "安装法兰 / 方盘法兰 — 孔中心距 L7"
+      },
+      {
+        "en": "Mounting flange / Round flange — Flange external diameter D1",
+        "zh": "安装法兰 / 圆盘法兰 — 法兰外径 D1"
+      },
+      {
+        "en": "Mounting flange / Round flange — Mounting-hole spacing D2",
+        "zh": "安装法兰 / 圆盘法兰 — 安装孔距 D2"
+      },
+      {
+        "en": "Mounting flange — Mounting holes n2-ød2",
+        "zh": "安装法兰 — 安装孔 n2-ød2"
+      },
+      {
+        "en": "Connection terminal — Edge length L4",
+        "zh": "接线端子 — 边长 L4"
+      },
+      {
+        "en": "Connection terminal — Hole spacing L5",
+        "zh": "接线端子 — 孔距 L5"
+      },
+      {
+        "en": "Connection terminal — Mounting holes n2-ød2",
+        "zh": "接线端子 — 安装孔 n2-ød2"
+      },
+      {
+        "en": "Ground length — Indoor L8",
+        "zh": "地界长 — 户内 L8"
+      },
+      {
+        "en": "Ground length — Total length L9",
+        "zh": "地界长 — 总长 L9"
+      },
+      {
+        "en": "Creepage distance (mm)",
+        "zh": "爬电距离 (mm)"
+      },
+      {
+        "en": "Weight (kg)",
+        "zh": "重量 (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      8,
+      19
+    ],
+    "records": [
+      {
+        "id": "wall-p11-r1-fcrg-72-5-630",
+        "model": "FCRG-72.5/630",
+        "page": 12,
+        "values": [
+          "FCRG-72.5/630",
+          "72.5",
+          "630",
+          "2350",
+          "700",
+          "260",
+          "700",
+          "260",
+          "1175",
+          "400",
+          "350",
+          "400",
+          "350",
+          "6×ø18",
+          "63",
+          "30",
+          "4×ø14",
+          "400",
+          "800",
+          "1815/2250",
+          "55"
+        ],
+        "aliases": [
+          "STB-72.5"
+        ]
+      },
+      {
+        "id": "wall-p11-r2-fcrg-72-5-800-1250",
+        "model": "FCRG-72.5/800~1250",
+        "page": 12,
+        "values": [
+          "FCRG-72.5/800~1250",
+          "72.5",
+          "800~1250",
+          "2390",
+          "700",
+          "260",
+          "700",
+          "260",
+          "1195",
+          "400",
+          "350",
+          "400",
+          "350",
+          "6×ø18",
+          "80",
+          "40",
+          "4×ø14",
+          "400",
+          "800",
+          "1815/2250",
+          "60~65"
+        ],
+        "aliases": [
+          "STB-72.5"
+        ]
+      },
+      {
+        "id": "wall-p11-r3-fcrg-72-5-1600-2000",
+        "model": "FCRG-72.5/1600~2000",
+        "page": 12,
+        "values": [
+          "FCRG-72.5/1600~2000",
+          "72.5",
+          "1600~2000",
+          "2460",
+          "700",
+          "260",
+          "700",
+          "260",
+          "1230",
+          "400",
+          "350",
+          "400",
+          "350",
+          "6×ø18",
+          "100",
+          "50",
+          "4×ø18",
+          "400",
+          "800",
+          "1815/2250",
+          "70"
+        ],
+        "aliases": [
+          "STB-72.5"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wall-dry-126",
+    "en": "126 kV · Dry-Type Wall Bushing",
+    "zh": "126 kV · 干式穿墙套管",
+    "standard": "FCRG",
+    "pdf": "/catalog/wall/SUCI_Composite_Dry-Type_Wall_Bushings_download.pdf",
+    "language": "en",
+    "note": {
+      "en": "Formerly STB-126. Please confirm terminal hole designations against the latest drawing.",
+      "zh": "原型号为 STB-126。接线端子孔代号请以最新确认图纸为准。"
+    },
+    "media": [
+      {
+        "src": "/catalog/wall/photo_p12.png",
+        "kind": "photo",
+        "en": "Series photograph",
+        "zh": "系列实物图"
+      },
+      {
+        "src": "/catalog/wall/drawing_p12_main.png",
+        "kind": "drawing",
+        "en": "Dimensional drawing",
+        "zh": "主尺寸图"
+      },
+      {
+        "src": "/catalog/wall/drawing_p12_round.png",
+        "kind": "drawing",
+        "en": "Round flange",
+        "zh": "圆法兰"
+      },
+      {
+        "src": "/catalog/wall/drawing_p12_square.png",
+        "kind": "drawing",
+        "en": "Square flange",
+        "zh": "方法兰"
+      },
+      {
+        "src": "/catalog/wall/drawing_p12_terminal.png",
+        "kind": "drawing",
+        "en": "Terminal",
+        "zh": "接线端子"
+      }
+    ],
+    "columns": [
+      {
+        "en": "Type",
+        "zh": "型号"
+      },
+      {
+        "en": "Rated voltage (kV)",
+        "zh": "额定电压 (kV)"
+      },
+      {
+        "en": "Rated current (A)",
+        "zh": "额定电流 (A)"
+      },
+      {
+        "en": "Total length L",
+        "zh": "总长 L"
+      },
+      {
+        "en": "Outdoor — Insulation distance L1",
+        "zh": "户外侧 — 绝缘距离 L1"
+      },
+      {
+        "en": "Outdoor — Maximum external diameter",
+        "zh": "户外侧 — 最大外径"
+      },
+      {
+        "en": "Indoor — Insulation distance L2",
+        "zh": "户内侧 — 绝缘距离 L2"
+      },
+      {
+        "en": "Indoor — Maximum external diameter",
+        "zh": "户内侧 — 最大外径"
+      },
+      {
+        "en": "Indoor — Total indoor length L3",
+        "zh": "户内侧 — 户内总长 L3"
+      },
+      {
+        "en": "Mounting flange / Square flange — Flange length L6",
+        "zh": "安装法兰 / 方盘法兰 — 法兰盘长 L6"
+      },
+      {
+        "en": "Mounting flange / Square flange — Hole center spacing L7",
+        "zh": "安装法兰 / 方盘法兰 — 孔中心距 L7"
+      },
+      {
+        "en": "Mounting flange / Round flange — Flange external diameter D1",
+        "zh": "安装法兰 / 圆盘法兰 — 法兰外径 D1"
+      },
+      {
+        "en": "Mounting flange / Round flange — Mounting-hole spacing D2",
+        "zh": "安装法兰 / 圆盘法兰 — 安装孔距 D2"
+      },
+      {
+        "en": "Mounting flange — Mounting holes n2-ød2",
+        "zh": "安装法兰 — 安装孔 n2-ød2"
+      },
+      {
+        "en": "Connection terminal — Edge length L4",
+        "zh": "接线端子 — 边长 L4"
+      },
+      {
+        "en": "Connection terminal — Hole spacing L5",
+        "zh": "接线端子 — 孔距 L5"
+      },
+      {
+        "en": "Connection terminal — Mounting holes n2-ød2",
+        "zh": "接线端子 — 安装孔 n2-ød2"
+      },
+      {
+        "en": "Ground length — Indoor L8",
+        "zh": "地界长 — 户内 L8"
+      },
+      {
+        "en": "Ground length — Total length L9",
+        "zh": "地界长 — 总长 L9"
+      },
+      {
+        "en": "Creepage distance (mm)",
+        "zh": "爬电距离 (mm)"
+      },
+      {
+        "en": "Weight (kg)",
+        "zh": "重量 (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      8,
+      19
+    ],
+    "records": [
+      {
+        "id": "wall-p12-r1-fcrg-126-630",
+        "model": "FCRG-126/630",
+        "page": 13,
+        "values": [
+          "FCRG-126/630",
+          "126",
+          "630",
+          "2960",
+          "1030",
+          "260",
+          "1030",
+          "260",
+          "1480",
+          "400",
+          "350",
+          "400",
+          "350",
+          "6×ø18",
+          "63",
+          "30",
+          "4×ø14",
+          "466",
+          "886",
+          "3150/3910",
+          "85"
+        ],
+        "aliases": [
+          "STB-126"
+        ]
+      },
+      {
+        "id": "wall-p12-r2-fcrg-126-800-1250",
+        "model": "FCRG-126/800~1250",
+        "page": 13,
+        "values": [
+          "FCRG-126/800~1250",
+          "126",
+          "800~1250",
+          "3000",
+          "1030",
+          "260",
+          "1030",
+          "260",
+          "1500",
+          "400",
+          "350",
+          "400",
+          "350",
+          "6×ø18",
+          "80",
+          "40",
+          "4×ø14",
+          "466",
+          "886",
+          "3150/3910",
+          "90~95"
+        ],
+        "aliases": [
+          "STB-126"
+        ]
+      },
+      {
+        "id": "wall-p12-r3-fcrg-126-1600-2000",
+        "model": "FCRG-126/1600~2000",
+        "page": 13,
+        "values": [
+          "FCRG-126/1600~2000",
+          "126",
+          "1600~2000",
+          "3070",
+          "1030",
+          "260",
+          "1030",
+          "260",
+          "1535",
+          "400",
+          "350",
+          "400",
+          "350",
+          "6×ø18",
+          "100",
+          "50",
+          "4×ø18",
+          "466",
+          "886",
+          "3150/3910",
+          "105~110"
+        ],
+        "aliases": [
+          "STB-126"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wall-dry-252",
+    "en": "252 kV · Dry-Type Wall Bushing",
+    "zh": "252 kV · 干式穿墙套管",
+    "standard": "FCRG",
+    "pdf": "/catalog/wall/SUCI_Composite_Dry-Type_Wall_Bushings_download.pdf",
+    "language": "en",
+    "note": {
+      "en": "Formerly STB-252. Linear dimensions are in mm. The extra “1250” in the source header is unassigned.",
+      "zh": "原型号为 STB-252。线性尺寸单位为 mm。原稿表头另有一个“1250”，归属未明。"
+    },
+    "media": [
+      {
+        "src": "/catalog/wall/photo_p13.png",
+        "kind": "photo",
+        "en": "Series photograph",
+        "zh": "系列实物图"
+      },
+      {
+        "src": "/catalog/wall/drawing_p13_main.png",
+        "kind": "drawing",
+        "en": "Dimensional drawing",
+        "zh": "主尺寸图"
+      },
+      {
+        "src": "/catalog/wall/drawing_p13_round.png",
+        "kind": "drawing",
+        "en": "Round flange",
+        "zh": "圆法兰"
+      },
+      {
+        "src": "/catalog/wall/drawing_p13_terminal.png",
+        "kind": "drawing",
+        "en": "Terminal",
+        "zh": "接线端子"
+      }
+    ],
+    "columns": [
+      {
+        "en": "Type",
+        "zh": "型号"
+      },
+      {
+        "en": "Rated voltage (kV)",
+        "zh": "额定电压 (kV)"
+      },
+      {
+        "en": "Rated current (A)",
+        "zh": "额定电流 (A)"
+      },
+      {
+        "en": "Total length L",
+        "zh": "总长 L"
+      },
+      {
+        "en": "Outdoor — Insulation distance L1",
+        "zh": "户外侧 — 绝缘距离 L1"
+      },
+      {
+        "en": "Outdoor — Maximum external diameter",
+        "zh": "户外侧 — 最大外径"
+      },
+      {
+        "en": "Indoor — Insulation distance L2",
+        "zh": "户内侧 — 绝缘距离 L2"
+      },
+      {
+        "en": "Indoor — Maximum external diameter",
+        "zh": "户内侧 — 最大外径"
+      },
+      {
+        "en": "Indoor — Total indoor length L3",
+        "zh": "户内侧 — 户内总长 L3"
+      },
+      {
+        "en": "Mounting flange / Round flange — Flange external diameter D1",
+        "zh": "安装法兰 / 圆盘法兰 — 法兰外径 D1"
+      },
+      {
+        "en": "Mounting flange / Round flange — Mounting-hole spacing D2",
+        "zh": "安装法兰 / 圆盘法兰 — 安装孔距 D2"
+      },
+      {
+        "en": "Connection terminal — Edge length L4",
+        "zh": "接线端子 — 边长 L4"
+      },
+      {
+        "en": "Connection terminal — Hole spacing L5",
+        "zh": "接线端子 — 孔距 L5"
+      },
+      {
+        "en": "Connection terminal — Mounting holes d1",
+        "zh": "接线端子 — 安装孔 d1"
+      },
+      {
+        "en": "Ground length — Indoor L6",
+        "zh": "地界长 — 户内 L6"
+      },
+      {
+        "en": "Ground length — Total length L7",
+        "zh": "地界长 — 总长 L7"
+      },
+      {
+        "en": "Creepage distance (mm)",
+        "zh": "爬电距离 (mm)"
+      },
+      {
+        "en": "Weight (kg)",
+        "zh": "重量 (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      8,
+      16
+    ],
+    "records": [
+      {
+        "id": "wall-p13-r1-fcrg-252-630",
+        "model": "FCRG-252/630",
+        "page": 14,
+        "values": [
+          "FCRG-252/630",
+          "252",
+          "630",
+          "5500",
+          "2200",
+          "450",
+          "1950",
+          "450",
+          "2565",
+          "700",
+          "600",
+          "63",
+          "30",
+          "14",
+          "525",
+          "1300",
+          "6300/7815",
+          "450"
+        ],
+        "aliases": [
+          "STB-252"
+        ]
+      },
+      {
+        "id": "wall-p13-r2-fcrg-252-1250",
+        "model": "FCRG-252/1250",
+        "page": 14,
+        "values": [
+          "FCRG-252/1250",
+          "252",
+          "1250",
+          "5540",
+          "2200",
+          "450",
+          "1950",
+          "450",
+          "2585",
+          "700",
+          "600",
+          "80",
+          "40",
+          "14",
+          "525",
+          "1300",
+          "6300/7815",
+          "450"
+        ],
+        "aliases": [
+          "STB-252"
+        ]
+      },
+      {
+        "id": "wall-p13-r3-fcrg-252-2000",
+        "model": "FCRG-252/2000",
+        "page": 14,
+        "values": [
+          "FCRG-252/2000",
+          "252",
+          "2000",
+          "5610",
+          "2200",
+          "450",
+          "1950",
+          "450",
+          "2620",
+          "700",
+          "600",
+          "100",
+          "50",
+          "18",
+          "525",
+          "1300",
+          "6300/7815",
+          "500"
+        ],
+        "aliases": [
+          "STB-252"
+        ]
+      }
+    ]
+  }
+]

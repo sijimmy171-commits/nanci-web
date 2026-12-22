@@ -1,5 +1,6 @@
 'use server';
 
+import { editions } from '@/app/products/catalog/documents';
 import { revalidatePath } from 'next/cache';
 import { redirect } from 'next/navigation';
 import { publishedLocales } from '@/lib/i18n';
@@ -29,6 +30,7 @@ export type ProductDocumentUploadInput = {
 function buildTranslations(formData: FormData, existing?: Awaited<ReturnType<typeof getProductDocumentById>>) {
   const defaults = createEmptyProductDocumentTranslations();
   return normalizeProductDocumentTranslations({
+    englishAttachment: formData.get('englishAttachment') === 'on' && !formData.get('edition'),
     title: {
       ...(existing?.translations.title ?? defaults.title),
       zh: formData.get('titleZh'),
@@ -54,6 +56,7 @@ async function maybeTranslate(translations: ReturnType<typeof normalizeProductDo
     if (!result.translations) return translations;
 
     return normalizeProductDocumentTranslations({
+      englishAttachment: translations.englishAttachment,
       title: { ...translations.title, ...result.translations.title },
       summary: { ...translations.summary, ...result.translations.summary },
     });
@@ -63,7 +66,19 @@ async function maybeTranslate(translations: ReturnType<typeof normalizeProductDo
   }
 }
 
+function selectedFile(form: FormData) {
+  const id = form.get('edition');
+  if (id) {
+    const edition = editions.find(item => item.id === id);
+    if (!edition) throw new Error('请选择有效的英文手册。');
+    return edition.pdf;
+  }
+  const file = form.get('fileUrl');
+  return typeof file === 'string' ? file : '';
+}
+
 function revalidateDocumentPages() {
+  revalidatePath('/[lang]/products/[id]/[spec]', 'page');
   revalidatePath('/admin/product-documents');
   for (const locale of publishedLocales) {
     revalidatePath(`/${locale}/products`);
@@ -80,8 +95,7 @@ function getActionErrorMessage(error: unknown) {
 async function createProductDocumentMutation(formData: FormData) {
   await requireAdminSession();
 
-  const providedFileUrl = formData.get('fileUrl');
-  let fileUrl = typeof providedFileUrl === 'string' ? providedFileUrl : '';
+  let fileUrl = selectedFile(formData);
 
   if (!fileUrl) {
     const file = formData.get('file');
@@ -140,8 +154,7 @@ async function updateProductDocumentMutation(documentId: string, formData: FormD
     throw new Error('Product document does not exist.');
   }
 
-  const providedFileUrl = formData.get('fileUrl');
-  let fileUrl = typeof providedFileUrl === 'string' ? providedFileUrl : '';
+  let fileUrl = selectedFile(formData);
 
   if (!fileUrl) {
     const file = formData.get('file');

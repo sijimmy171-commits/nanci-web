@@ -1,4 +1,5 @@
 import nodemailer from 'nodemailer';
+import { catalogRfqPreview } from '@/lib/catalog-preview';
 import { resolveMailConfig, sanitizeMailHeader } from '@/lib/mail-config';
 
 function escapeHtml(text: string): string {
@@ -89,36 +90,32 @@ async function sendEmailJsNotification(
     signal: AbortSignal.timeout(15_000),
   });
 
-  if (!response.ok) {
-    const detail = (await response.text()).slice(0, 500);
-    throw new Error(`EmailJS delivery failed (${response.status}): ${detail || response.statusText}`);
-  }
+  return response.ok
+    ? { success: true as const }
+    : { success: false as const, error: `EmailJS delivery failed (HTTP ${response.status}).` };
+}
+
+// The admin panel stores the result. Never persist raw transport errors or request bodies.
+function deliveryFailure(provider: 'emailjs' | 'smtp', error: unknown) {
+  const code = error instanceof Error && 'code' in error ? String(error.code) : '';
+  const suffix = /^[A-Z0-9_]{1,30}$/.test(code) ? ` (${code})` : '';
+  return { success: false as const, error: `${provider} delivery failed${suffix}` };
 }
 
 export async function sendInquiryNotification(data: InquiryNotification) {
-  const resolved = resolveMailConfig(process.env);
+  if (catalogRfqPreview) return { success: false as const, error: 'Mail is disabled in preview.' };
 
-  if (!resolved.configured) {
-    console.warn(resolved.error);
-    return { success: false as const, error: resolved.error };
-  }
+  const resolved = resolveMailConfig(process.env);
+  if (!resolved.configured) return { success: false as const, error: resolved.error };
 
   const { config } = resolved;
-
   if (config.provider === 'emailjs') {
     try {
-      await sendEmailJsNotification(config, data);
-      return { success: true as const };
+      return await sendEmailJsNotification(config, data);
     } catch (error) {
-      console.error('EmailJS Send Error:', error);
-      return {
-        success: false as const,
-        error: error instanceof Error ? error.message : 'Unknown EmailJS delivery error',
-      };
+      return deliveryFailure('emailjs', error);
     }
   }
-
-  const transporter = getSmtpTransporter(config);
 
   const safeName = escapeHtml(data.name);
   const safeEmail = escapeHtml(data.email);
@@ -152,13 +149,9 @@ export async function sendInquiryNotification(data: InquiryNotification) {
   };
 
   try {
-    await transporter.sendMail(mailOptions);
+    await getSmtpTransporter(config).sendMail(mailOptions);
     return { success: true as const };
   } catch (error) {
-    console.error('Mail Send Error:', error);
-    return {
-      success: false as const,
-      error: error instanceof Error ? error.message : 'Unknown SMTP delivery error',
-    };
+    return deliveryFailure('smtp', error);
   }
 }

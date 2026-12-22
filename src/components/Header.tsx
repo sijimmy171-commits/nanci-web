@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { usePathname } from 'next/navigation';
+import { usePathname, useSearchParams } from 'next/navigation';
 import { ChevronDown, Globe, Menu, X } from 'lucide-react';
 import { getLocalizedPath, localeLabels, publishedLocales, removeLocaleFromPath, type Locale } from '@/lib/i18n';
 import type { SiteDictionary } from '@/lib/site-content';
@@ -20,12 +20,16 @@ export default function Header({ locale, dictionary }: { locale: Locale; diction
 
   useEffect(() => {
     const handleScroll = () => setIsScrolled(window.scrollY > 20);
+    handleScroll();
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
   const isTransparentWithWhiteText = !isScrolled;
   const currentPath = removeLocaleFromPath(pathname || '/');
+  const search = useSearchParams();
+  const languagePath = currentPath === '/products' && search.has('category')
+    ? currentPath + '?' + search.toString() : currentPath;
   const productMenuItems = [
     ...getProductCategories(locale).map((category) => ({
       id: `/products?category=${category.key}`,
@@ -105,7 +109,7 @@ export default function Header({ locale, dictionary }: { locale: Locale; diction
                 {publishedLocales.map((targetLocale) => (
                   <Link
                     key={targetLocale}
-                    href={getLocalizedPath(targetLocale, currentPath)}
+                    href={getLocalizedPath(targetLocale, languagePath)}
                     className={`block px-4 py-3 text-sm transition-colors ${targetLocale === locale ? 'text-bmw-blue bg-gray-50' : 'text-gray-700 hover:bg-gray-50 hover:text-bmw-blue'}`}
                   >
                     {localeLabels[targetLocale]}
@@ -116,7 +120,7 @@ export default function Header({ locale, dictionary }: { locale: Locale; diction
           </div>
 
           <div className="lg:hidden flex items-center">
-            <button onClick={() => setMobileMenuOpen(!mobileMenuOpen)} className={isTransparentWithWhiteText ? 'text-white' : 'text-bmw-black'}>
+            <button aria-label={locale === 'zh' ? '菜单' : 'Menu'} aria-expanded={mobileMenuOpen} onClick={() => setMobileMenuOpen(!mobileMenuOpen)} className={isTransparentWithWhiteText ? 'text-white' : 'text-bmw-black'}>
               {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
             </button>
           </div>
@@ -124,7 +128,7 @@ export default function Header({ locale, dictionary }: { locale: Locale; diction
       </div>
 
       {mobileMenuOpen && (
-        <div className="lg:hidden bg-white border-b border-gray-200 absolute top-20 left-0 right-0 shadow-2xl">
+        <div className="lg:hidden max-h-[calc(100dvh-5rem)] overflow-auto bg-white border-b border-gray-200 absolute top-20 left-0 right-0 shadow-2xl">
           <div className="px-4 pt-2 pb-6 space-y-1">
             {dictionary.header.links.map((link) => {
               const children = link.id === '/products' ? productMenuItems : link.children;
@@ -181,7 +185,7 @@ export default function Header({ locale, dictionary }: { locale: Locale; diction
               {publishedLocales.map((targetLocale) => (
                 <Link
                   key={targetLocale}
-                  href={getLocalizedPath(targetLocale, currentPath)}
+                  href={getLocalizedPath(targetLocale, languagePath)}
                   onClick={() => setMobileMenuOpen(false)}
                   className="block px-3 py-3 text-sm text-gray-600 hover:text-bmw-blue"
                 >

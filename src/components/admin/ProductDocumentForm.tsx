@@ -5,6 +5,8 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { ArrowLeft, FileText, Save } from 'lucide-react';
 import { createProductDocumentUploadTargetAction, type ProductDocumentFormState } from '@/app/admin/product-documents/actions';
+import { editions, resolveEdition } from '@/app/products/catalog/documents';
+import { manualName } from '@/app/products/catalog/selection';
 import type { LocalizedProductDocumentRecord } from '@/lib/product-documents';
 
 type Props = {
@@ -83,6 +85,10 @@ function SubmitButton({ mode, pending }: { mode: 'create' | 'edit'; pending: boo
 
 export default function ProductDocumentForm({ mode, action, initial, translationReady }: Props) {
   const router = useRouter();
+  const originalEdition = resolveEdition(initial?.fileUrl ?? '');
+  const [edition, setEdition] = useState(originalEdition?.id ?? '');
+  const [englishAttachment, setEnglishAttachment] = useState(initial?.translations.englishAttachment ?? false);
+  const needsUpload = !edition && (mode === 'create' || !!originalEdition);
   const [error, setError] = useState<string | null>(null);
   const [pending, setPending] = useState(false);
 
@@ -132,7 +138,7 @@ export default function ProductDocumentForm({ mode, action, initial, translation
         const fileUrl = await uploadFileDirectly(file);
         formData.delete('file');
         formData.set('fileUrl', fileUrl);
-      } else if (mode === 'create') {
+      } else if (needsUpload) {
         throw new Error('请上传 PDF 文件。');
       }
 
@@ -159,7 +165,7 @@ export default function ProductDocumentForm({ mode, action, initial, translation
         </Link>
         <div>
           <h1 className="text-3xl font-bold text-bmw-black tracking-tight">{mode === 'create' ? '新建产品资料' : '编辑产品资料'}</h1>
-          <p className="text-gray-500 mt-2 font-light">维护产品中心底部弹窗中的 PDF 文档列表。</p>
+          <p className="text-gray-500 mt-2 font-light">英文手册的发布状态同时控制产品总览、分类和规格详情的下载入口。</p>
         </div>
       </div>
 
@@ -187,16 +193,30 @@ export default function ProductDocumentForm({ mode, action, initial, translation
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <div className="space-y-3">
-              <label className="text-xs font-bold text-bmw-black uppercase">PDF 文件</label>
-              <input
-                type="file"
-                name="file"
-                accept=".pdf,application/pdf"
-                required={mode === 'create'}
-                className="w-full bg-bmw-lightgray border border-gray-200 p-4 text-sm focus:outline-none focus:border-bmw-blue transition-all file:mr-4 file:border-0 file:bg-bmw-black file:px-4 file:py-2 file:text-xs file:font-bold file:uppercase file:tracking-widest file:text-white"
-              />
+              <label className="block text-xs font-bold text-bmw-black">英文手册版本
+                <select name="edition" value={edition} onChange={e => setEdition(e.target.value)}
+                  className="mt-2 block w-full border border-gray-200 bg-bmw-lightgray p-4 text-sm font-normal">
+                  <option value="">其他英文资料（上传 PDF）</option>
+                  {editions.map(item => <option key={item.id} value={item.id}>{manualName(item.pdf, true)} · {item.id}</option>)}
+                </select>
+              </label>
+              {!edition && <>
+                <input
+                  type="file"
+                  name="file"
+                  accept=".pdf,application/pdf"
+                  onChange={() => setEnglishAttachment(false)}
+                  required={needsUpload}
+                  className="w-full bg-bmw-lightgray border border-gray-200 p-4 text-sm focus:outline-none focus:border-bmw-blue transition-all file:mr-4 file:border-0 file:bg-bmw-black file:px-4 file:py-2 file:text-xs file:font-bold file:uppercase file:tracking-widest file:text-white"
+                />
+                <label className="flex gap-2 text-sm">
+                  <input type="checkbox" name="englishAttachment" checked={englishAttachment}
+                    onChange={e => setEnglishAttachment(e.target.checked)} />
+                  已核对上传文件为英文资料。未核对的文件不会显示在前台。
+                </label>
+              </>}
               {initial?.fileUrl && (
-                <Link href={initial.fileUrl} target="_blank" className="inline-flex items-center text-xs font-bold uppercase tracking-widest text-bmw-blue hover:text-bmw-black transition-colors">
+                <Link href={originalEdition?.pdf ?? initial.fileUrl} target="_blank" className="inline-flex items-center text-xs font-bold uppercase tracking-widest text-bmw-blue hover:text-bmw-black transition-colors">
                   查看当前 PDF
                 </Link>
               )}
@@ -206,7 +226,7 @@ export default function ProductDocumentForm({ mode, action, initial, translation
               <TextField label="排序值" name="sortOrder" type="number" defaultValue={initial?.sortOrder ?? 0} />
               <label className="flex items-start gap-3">
                 <input type="checkbox" name="published" defaultChecked={initial?.published ?? true} className="mt-1 h-4 w-4 accent-bmw-blue" />
-                <span className="text-sm text-gray-700 leading-relaxed">发布后会出现在产品中心底部的资料列表弹窗里。</span>
+                <span className="text-sm text-gray-700 leading-relaxed">发布这份英文资料</span>
               </label>
             </div>
           </div>

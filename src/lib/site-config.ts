@@ -1,4 +1,5 @@
 import 'server-only';
+import { catalogPreview } from '@/lib/catalog-preview';
 
 import { withDatabaseRetry } from '@/lib/db-retry';
 import { prisma } from '@/lib/prisma';
@@ -48,6 +49,7 @@ function ensureSiteConfigColumns() {
 }
 
 export async function getSiteConfig(): Promise<SiteConfigRecord | null> {
+  if (catalogPreview) return null;
   await ensureSiteConfigColumns();
 
   const rows = await withDatabaseRetry(() =>

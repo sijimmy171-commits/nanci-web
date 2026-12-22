@@ -1,0 +1,64 @@
+[
+  {
+    "id": "epoxy-zw",
+    "en": "Circuit breaker insulation components",
+    "zh": "断路器复合绝缘件",
+    "standard": "ZW",
+    "pdf": "/catalog/epoxy/SUCI_Epoxy_Resin_Insulators_download.pdf",
+    "language": "en",
+    "media": [
+      {
+        "src": "/catalog/porcelain/zw.png",
+        "kind": "photo"
+      }
+    ],
+    "columns": [
+      {
+        "en": "Model",
+        "zh": "型号"
+      },
+      {
+        "en": "Application",
+        "zh": "适用设备"
+      },
+      {
+        "en": "Installation",
+        "zh": "安装场所"
+      },
+      {
+        "en": "Supply",
+        "zh": "电流类型"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      3
+    ],
+    "records": [
+      {
+        "id": "epoxy-zw-12-630-20",
+        "model": "ZW-12/630-20",
+        "page": 72,
+        "media": [
+          {
+            "src": "/catalog/porcelain/zw.png",
+            "kind": "photo"
+          }
+        ],
+        "values": [
+          "ZW-12/630-20",
+          "高压断路器",
+          "户外",
+          "交流"
+        ],
+        "enValues": [
+          "ZW-12/630-20",
+          "HV circuit breaker",
+          "Outdoor",
+          "AC"
+        ]
+      }
+    ]
+  }
+]

@@ -86,12 +86,15 @@ export async function createInquiryRecord(input: {
   companyName?: string | null;
   productType: string;
   message: string;
+  requestId?: string;
 }) {
   await ensureInquiryColumns();
 
-  const id = randomUUID();
+  // Use the existing primary key for atomic retries across processes. Keep
+  // browser tokens in a separate namespace from historical, server-issued IDs.
+  const id = input.requestId ? 'request-' + input.requestId : randomUUID();
 
-  await prisma.$executeRawUnsafe(
+  const inserted = await prisma.$executeRawUnsafe(
     `
       INSERT INTO "Inquiry" (
         id,
@@ -105,6 +108,7 @@ export async function createInquiryRecord(input: {
         "createdAt"
       )
       VALUES ($1, $2, $3, $4, $5, $6, $7, 'PENDING', NOW())
+      ON CONFLICT (id) DO NOTHING
     `,
     id,
     input.clientName,
@@ -115,7 +119,15 @@ export async function createInquiryRecord(input: {
     input.message
   );
 
-  return id;
+  if (!inserted) {
+    const saved = await getInquiryById(id);
+    if (!saved || saved.clientName !== input.clientName || saved.clientEmail !== input.clientEmail ||
+        saved.phone !== (input.phone || null) || saved.companyName !== (input.companyName || null) ||
+        saved.productType !== input.productType || saved.message !== input.message) {
+      throw new Error('Inquiry request ID was already used for another submission.');
+    }
+  }
+  return { id, created: inserted === 1 };
 }
 
 export async function listInquiries(): Promise<InquiryRecord[]> {

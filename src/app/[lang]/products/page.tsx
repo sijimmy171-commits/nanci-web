@@ -2,8 +2,12 @@ import React from 'react';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { getLocalizedProducts } from '@/lib/product-content';
-import { listProductDocuments, localizeProductDocument } from '@/lib/product-documents';
+import { productCards } from '@/lib/product-cards';
+import { sampleProducts } from '@/lib/product-card-samples';
+import { getCatalogDownloads } from '@/lib/catalog-downloads';
 import { getSiteConfig } from '@/lib/site-config';
+import CategoryCatalog from '../../products/catalog/CategoryCatalog';
+import { getCatalogIndex, getCatalogSeries } from '@/lib/catalog';
 import ProductList from '../../products/ProductList';
 import ProductDocumentsSection from '../../products/ProductDocumentsSection';
 import { getResolvedDictionary } from '@/lib/site-content';
@@ -29,34 +33,40 @@ export default async function LocalizedProductsPage({
   const category = Array.isArray(query.category) ? query.category[0] : query.category;
   const initialCategory: ProductCategoryKey | null = isProductCategoryKey(category) ? category : null;
 
+  const showSamples = process.env.GLASS_PREVIEW === '1' && process.env.CATALOG_PREVIEW_PRODUCTS === '1';
+  const [products, downloads] = await Promise.all([
+    showSamples ? sampleProducts(locale) : getLocalizedProducts(locale),
+    getCatalogDownloads(locale),
+  ]);
+  const cards = productCards(locale, products, initialCategory);
+  if (initialCategory) {
+    return <CategoryCatalog locale={locale} series={getCatalogSeries(locale, initialCategory)} products={cards} downloads={downloads} />;
+  }
+
+  const index = getCatalogIndex(locale);
   const config = await getSiteConfig();
   const dictionary = await getResolvedDictionary(locale, config);
-  const [products, documents] = await Promise.all([
-    getLocalizedProducts(locale),
-    listProductDocuments(true),
-  ]);
-  const localizedDocuments = documents.map((document) => localizeProductDocument(document, locale));
 
   return (
     <div className="w-full bg-white text-gray-900 min-h-screen">
-      <div className="bg-bmw-black text-white pt-28 pb-20 px-4">
-        <div className="max-w-7xl mx-auto">
-          <h1 className="text-sm font-bold text-bmw-blue tracking-[0.3em] uppercase mb-4">{dictionary.products.eyebrow}</h1>
-          <h2 className="text-4xl md:text-6xl font-light tracking-wide mb-6 text-white">{dictionary.products.title}</h2>
-          <p className="text-bmw-silver font-light max-w-2xl text-lg">{dictionary.products.description}</p>
+      <div className="bg-bmw-black text-white pt-[88px] pb-5 sm:pt-28 sm:pb-8 px-4">
+        <div className="max-w-7xl mx-auto sm:px-2 lg:px-4">
+          <p className="mb-3 hidden text-xs font-bold text-bmw-blue tracking-[0.3em] uppercase sm:block">{dictionary.products.eyebrow}</p>
+          <h1 className="text-[26px] font-light tracking-tight text-white sm:mb-3 sm:text-4xl md:text-5xl">{dictionary.products.title}</h1>
+          <p className="hidden max-w-3xl font-light text-gray-300 sm:block sm:text-base">{dictionary.products.description}</p>
         </div>
       </div>
 
       <div id="product-categories" className="scroll-mt-32">
         <ProductList
-          initialProducts={products}
+          categories={index}
+          initialProducts={cards}
           locale={locale}
           dictionary={dictionary}
-          initialCategory={initialCategory}
         />
       </div>
 
-      <ProductDocumentsSection documents={localizedDocuments} copy={dictionary.products.documents} />
+      <ProductDocumentsSection documents={downloads} copy={dictionary.products.documents} />
 
       <div className="max-w-7xl mx-auto px-4 pb-20">
         <div className="rounded-3xl bg-bmw-black text-white p-10 md:p-14 flex flex-col md:flex-row md:items-center md:justify-between gap-6">

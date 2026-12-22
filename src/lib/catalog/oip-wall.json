@@ -1,0 +1,548 @@
+[
+  {
+    "id": "transformer-p42-1",
+    "zh": "126 kV 无油箱油纸电容式穿墙套管",
+    "en": "126 kV Tankless OIP condenser wall bushings",
+    "standard": "OIP",
+    "pdf": "/catalog/transformer/SUCI_Transformer_and_Wall_Bushings_download.pdf",
+    "language": "en",
+    "media": [
+      {
+        "src": "/catalog/transformer/transformer-p42-1.webp",
+        "kind": "drawing"
+      }
+    ],
+    "columns": [
+      {
+        "zh": "型号",
+        "en": "Model"
+      },
+      {
+        "zh": "产品代号",
+        "en": "Product code"
+      },
+      {
+        "zh": "额定电压 (kV)",
+        "en": "Rated voltage (kV)"
+      },
+      {
+        "zh": "额定电流 (A)",
+        "en": "Rated current (A)"
+      },
+      {
+        "zh": "总长 L (mm)",
+        "en": "Total length L (mm)"
+      },
+      {
+        "zh": "绝缘距离 L1 (mm)",
+        "en": "Insulation distance L1 (mm)"
+      },
+      {
+        "zh": "户外瓷件公称爬距 (mm)",
+        "en": "Outdoor creepage distance (mm)"
+      },
+      {
+        "zh": "瓷件 D (mm)",
+        "en": "Porcelain D (mm)"
+      },
+      {
+        "zh": "户内瓷件绝缘距离 L2 (mm)",
+        "en": "Indoor insulation distance L2 (mm)"
+      },
+      {
+        "zh": "户内瓷件公称爬距 (mm)",
+        "en": "Indoor creepage distance (mm)"
+      },
+      {
+        "zh": "户内端总长 L3 (mm)",
+        "en": "Indoor end length L3 (mm)"
+      },
+      {
+        "zh": "户内端最大直径 d (mm)",
+        "en": "Max. indoor end diameter d (mm)"
+      },
+      {
+        "zh": "安装法兰厚度 H (mm)",
+        "en": "Flange thickness H (mm)"
+      },
+      {
+        "zh": "户内接地部分长度 L4 (mm)",
+        "en": "Indoor grounded length L4 (mm)"
+      },
+      {
+        "zh": "油枕直径 d3 (mm)",
+        "en": "Conservator diameter d3 (mm)"
+      },
+      {
+        "zh": "安装法兰 a1 (mm)",
+        "en": "Mounting flange a1 (mm)"
+      },
+      {
+        "zh": "安装法兰 n1×d1 (mm)",
+        "en": "Mounting flange n1×d1 (mm)"
+      },
+      {
+        "zh": "接线端子 a2 (mm)",
+        "en": "Terminal a2 (mm)"
+      },
+      {
+        "zh": "接线端子 n2×d2 (mm)",
+        "en": "Terminal n2×d2 (mm)"
+      },
+      {
+        "zh": "重量 (kg)",
+        "en": "Weight (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "records": [
+      {
+        "id": "transformer-64406",
+        "model": "CRW3-126/630-4",
+        "page": 42,
+        "values": [
+          "CRW3-126/630-4",
+          "64406",
+          "126",
+          "630",
+          "3185",
+          "1140",
+          "3906",
+          "335",
+          "940",
+          "/",
+          "1375",
+          "210",
+          "18",
+          "200",
+          "250",
+          "350",
+          "6×Φ24",
+          "40",
+          "4×Φ14",
+          "251"
+        ],
+        "aliases": [
+          "64406"
+        ]
+      },
+      {
+        "id": "transformer-64408",
+        "model": "CRLW3-126/630-4",
+        "page": 42,
+        "values": [
+          "CRLW3-126/630-4",
+          "64408",
+          "126",
+          "630",
+          "3485",
+          "1140",
+          "3906",
+          "335",
+          "940",
+          "/",
+          "1675",
+          "210",
+          "18",
+          "500",
+          "250",
+          "350",
+          "6×Φ24",
+          "40",
+          "4×Φ14",
+          "266"
+        ],
+        "aliases": [
+          "64408"
+        ]
+      },
+      {
+        "id": "transformer-64410",
+        "model": "CRL1W1-126/630-4",
+        "page": 42,
+        "values": [
+          "CRL1W1-126/630-4",
+          "64410",
+          "126",
+          "630",
+          "3715",
+          "1140",
+          "3906",
+          "335",
+          "940",
+          "/",
+          "1905",
+          "210",
+          "18",
+          "730",
+          "250",
+          "350",
+          "6×Φ24",
+          "40",
+          "4×Φ14",
+          "271"
+        ],
+        "aliases": [
+          "64410"
+        ]
+      },
+      {
+        "id": "transformer-64412",
+        "model": "CRW2-126/1250-4",
+        "page": 42,
+        "values": [
+          "CRW2-126/1250-4",
+          "64412",
+          "126",
+          "1250",
+          "3225",
+          "1140",
+          "3906",
+          "335",
+          "940",
+          "/",
+          "1395",
+          "210",
+          "18",
+          "200",
+          "250",
+          "350",
+          "6×Φ24",
+          "50",
+          "4×Φ18",
+          "235"
+        ],
+        "aliases": [
+          "64412"
+        ]
+      },
+      {
+        "id": "transformer-64414",
+        "model": "CRLW2-126/1250-4",
+        "page": 42,
+        "values": [
+          "CRLW2-126/1250-4",
+          "64414",
+          "126",
+          "1250",
+          "3525",
+          "1140",
+          "3906",
+          "335",
+          "940",
+          "/",
+          "1695",
+          "210",
+          "18",
+          "500",
+          "250",
+          "350",
+          "6×Φ24",
+          "50",
+          "4×Φ18",
+          "243"
+        ],
+        "aliases": [
+          "64414"
+        ]
+      },
+      {
+        "id": "transformer-64416",
+        "model": "CRL1W1-126/1250-4",
+        "page": 42,
+        "values": [
+          "CRL1W1-126/1250-4",
+          "64416",
+          "126",
+          "1250",
+          "3755",
+          "1140",
+          "3906",
+          "335",
+          "940",
+          "/",
+          "1925",
+          "210",
+          "18",
+          "730",
+          "250",
+          "350",
+          "6×Φ24",
+          "50",
+          "4×Φ18",
+          "247"
+        ],
+        "aliases": [
+          "64416"
+        ]
+      }
+    ],
+    "note": {
+      "zh": "如有爬电距离、互感器安装高度或端子镀层要求，请在询价时注明。",
+      "en": "Include any requirements for creepage distance, current transformer mounting height or terminal plating."
+    }
+  },
+  {
+    "id": "transformer-p43-1",
+    "zh": "252 kV 无油箱油纸电容式穿墙套管",
+    "en": "252 kV Tankless OIP condenser wall bushings",
+    "standard": "OIP",
+    "pdf": "/catalog/transformer/SUCI_Transformer_and_Wall_Bushings_download.pdf",
+    "language": "en",
+    "media": [
+      {
+        "src": "/catalog/transformer/transformer-p43-1.webp",
+        "kind": "drawing"
+      }
+    ],
+    "columns": [
+      {
+        "zh": "型号",
+        "en": "Model"
+      },
+      {
+        "zh": "产品代号",
+        "en": "Product code"
+      },
+      {
+        "zh": "额定电压 (kV)",
+        "en": "Rated voltage (kV)"
+      },
+      {
+        "zh": "额定电流 (A)",
+        "en": "Rated current (A)"
+      },
+      {
+        "zh": "总长 L (mm)",
+        "en": "Total length L (mm)"
+      },
+      {
+        "zh": "绝缘距离 L1 (mm)",
+        "en": "Insulation distance L1 (mm)"
+      },
+      {
+        "zh": "户外瓷件公称爬距 (mm)",
+        "en": "Outdoor creepage distance (mm)"
+      },
+      {
+        "zh": "瓷件 D (mm)",
+        "en": "Porcelain D (mm)"
+      },
+      {
+        "zh": "户内瓷件绝缘距离 L2 (mm)",
+        "en": "Indoor insulation distance L2 (mm)"
+      },
+      {
+        "zh": "户内瓷件公称爬距 (mm)",
+        "en": "Indoor creepage distance (mm)"
+      },
+      {
+        "zh": "户内端总长 L3 (mm)",
+        "en": "Indoor end length L3 (mm)"
+      },
+      {
+        "zh": "户内端最大直径 d (mm)",
+        "en": "Max. indoor end diameter d (mm)"
+      },
+      {
+        "zh": "安装法兰厚度 H (mm)",
+        "en": "Flange thickness H (mm)"
+      },
+      {
+        "zh": "户内接地部分长度 L4 (mm)",
+        "en": "Indoor grounded length L4 (mm)"
+      },
+      {
+        "zh": "油枕直径 d3 (mm)",
+        "en": "Conservator diameter d3 (mm)"
+      },
+      {
+        "zh": "安装法兰 a1 (mm)",
+        "en": "Mounting flange a1 (mm)"
+      },
+      {
+        "zh": "安装法兰 n1×d1 (mm)",
+        "en": "Mounting flange n1×d1 (mm)"
+      },
+      {
+        "zh": "接线端子 a2 (mm)",
+        "en": "Terminal a2 (mm)"
+      },
+      {
+        "zh": "接线端子 n2×d2 (mm)",
+        "en": "Terminal n2×d2 (mm)"
+      },
+      {
+        "zh": "重量 (kg)",
+        "en": "Weight (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "records": [
+      {
+        "id": "transformer-64607",
+        "model": "CRW2-252/1250-4",
+        "page": 43,
+        "values": [
+          "CRW2-252/1250-4",
+          "64607",
+          "252",
+          "1250",
+          "5740",
+          "2170",
+          "8593",
+          "440",
+          "1920",
+          "5544",
+          "2700",
+          "420",
+          "25",
+          "335",
+          "320",
+          "500",
+          "16×Φ22",
+          "50",
+          "4×Φ18",
+          "883"
+        ],
+        "aliases": [
+          "64607"
+        ]
+      },
+      {
+        "id": "transformer-64607-1",
+        "model": "CRW2-252/630-4",
+        "page": 43,
+        "values": [
+          "CRW2-252/630-4",
+          "64607.1",
+          "252",
+          "630",
+          "5740",
+          "2170",
+          "8593",
+          "440",
+          "1920",
+          "5544",
+          "2700",
+          "420",
+          "25",
+          "335",
+          "320",
+          "500",
+          "16×Φ22",
+          "50",
+          "4×Φ18",
+          "883"
+        ],
+        "aliases": [
+          "64607.1"
+        ]
+      },
+      {
+        "id": "transformer-64607-2",
+        "model": "CRW2-252/1600-4",
+        "page": 43,
+        "values": [
+          "CRW2-252/1600-4",
+          "64607.2",
+          "252",
+          "1600",
+          "5740",
+          "2170",
+          "8593",
+          "440",
+          "1920",
+          "5544",
+          "2700",
+          "420",
+          "25",
+          "335",
+          "320",
+          "500",
+          "16×Φ22",
+          "50",
+          "4×Φ18",
+          "883"
+        ],
+        "aliases": [
+          "64607.2"
+        ]
+      },
+      {
+        "id": "transformer-64611",
+        "model": "CRW3-252/2500-4",
+        "page": 43,
+        "values": [
+          "CRW3-252/2500-4",
+          "64611",
+          "252",
+          "2500",
+          "6030",
+          "2170",
+          "8593",
+          "440",
+          "2170",
+          "6930",
+          "2970",
+          "420",
+          "25",
+          "335",
+          "320",
+          "500",
+          "16×Φ22",
+          "60",
+          "4×Φ18",
+          "964"
+        ],
+        "aliases": [
+          "64611"
+        ]
+      },
+      {
+        "id": "transformer-64613",
+        "model": "CRW3-252/2500-4",
+        "page": 43,
+        "values": [
+          "CRW3-252/2500-4",
+          "64613",
+          "252",
+          "2500",
+          "5780",
+          "2170",
+          "8593",
+          "440",
+          "1920",
+          "5544",
+          "2740",
+          "420",
+          "25",
+          "335",
+          "320",
+          "500",
+          "16×Φ22",
+          "60",
+          "4×Φ18",
+          "902"
+        ],
+        "aliases": [
+          "64613"
+        ]
+      }
+    ],
+    "note": {
+      "zh": "如有爬电距离、互感器安装高度或端子镀层要求，请在询价时注明。",
+      "en": "Include any requirements for creepage distance, current transformer mounting height or terminal plating."
+    }
+  }
+]

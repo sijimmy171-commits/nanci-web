@@ -1,8 +1,9 @@
+import { catalogPreview } from '@/lib/catalog-preview';
 import React from 'react';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { Download } from 'lucide-react';
-import { getAboutContent, resolveAboutContent } from '@/lib/about-content';
+import { defaultAboutContent, getAboutContent, resolveAboutContent } from '@/lib/about-content';
 import { getResolvedDictionary } from '@/lib/site-content';
 import { getSiteConfig } from '@/lib/site-config';
 import { hasLocale, type Locale } from '@/lib/i18n';
@@ -12,7 +13,7 @@ export default async function LocalizedAboutPage({ params }: { params: Promise<{
   if (!hasLocale(lang)) notFound();
 
   const locale = lang as Locale;
-  const [aboutContent, config] = await Promise.all([getAboutContent(), getSiteConfig()]);
+  const [aboutContent, config] = await Promise.all([catalogPreview ? defaultAboutContent : getAboutContent(), getSiteConfig()]);
   const about = resolveAboutContent(aboutContent, locale);
   const dictionary = await getResolvedDictionary(locale, config);
 

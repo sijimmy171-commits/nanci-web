@@ -1,4 +1,5 @@
 import 'server-only';
+import { catalogPreview } from '@/lib/catalog-preview';
 
 import { Prisma } from '@prisma/client';
 import { prisma } from '@/lib/prisma';
@@ -216,6 +217,7 @@ export function localizeProduct(product: ProductRecord, translations: ProductTra
 }
 
 export async function getLocalizedProducts(locale: Locale): Promise<LocalizedProductRecord[]> {
+  if (catalogPreview) return [];
   const rows = await listProductRows();
   return rows.map((row) => localizeProduct(
     normalizeProductRow(row),

@@ -1,0 +1,8103 @@
+[
+  {
+    "id": "transformer-p8-1",
+    "zh": "40.5 kV 油纸电容式变压器套管 · 直接载流",
+    "en": "40.5 kV OIP condenser transformer bushings · Bottom connected",
+    "standard": "OIP",
+    "pdf": "/catalog/transformer/SUCI_Transformer_and_Wall_Bushings_download.pdf",
+    "language": "en",
+    "media": [
+      {
+        "src": "/catalog/transformer/transformer-p8-1.webp",
+        "kind": "drawing"
+      }
+    ],
+    "columns": [
+      {
+        "zh": "型号",
+        "en": "Model"
+      },
+      {
+        "zh": "产品代号",
+        "en": "Product code"
+      },
+      {
+        "zh": "额定电压 (kV)",
+        "en": "Rated voltage (kV)"
+      },
+      {
+        "zh": "额定电流 (A)",
+        "en": "Rated current (A)"
+      },
+      {
+        "zh": "总长 L (mm)",
+        "en": "Total length L (mm)"
+      },
+      {
+        "zh": "公称爬距 (mm)",
+        "en": "Nominal creepage distance (mm)"
+      },
+      {
+        "zh": "瓷件 L1 (mm)",
+        "en": "Porcelain L1 (mm)"
+      },
+      {
+        "zh": "瓷件 D (mm)",
+        "en": "Porcelain D (mm)"
+      },
+      {
+        "zh": "浸油长度 L2 (mm)",
+        "en": "Length in oil L2 (mm)"
+      },
+      {
+        "zh": "CT 长度 L3 (mm)",
+        "en": "CT length L3 (mm)"
+      },
+      {
+        "zh": "安装法兰 L4 (mm)",
+        "en": "Mounting flange L4 (mm)"
+      },
+      {
+        "zh": "安装法兰 d (mm)",
+        "en": "Mounting flange d (mm)"
+      },
+      {
+        "zh": "安装法兰 a1 (mm)",
+        "en": "Mounting flange a1 (mm)"
+      },
+      {
+        "zh": "安装法兰 n1×d1 (mm)",
+        "en": "Mounting flange n1×d1 (mm)"
+      },
+      {
+        "zh": "安装法兰 H (mm)",
+        "en": "Mounting flange H (mm)"
+      },
+      {
+        "zh": "户外接线端子 a2 (mm)",
+        "en": "Outdoor terminal a2 (mm)"
+      },
+      {
+        "zh": "户外接线端子 n2×d2 (mm)",
+        "en": "Outdoor terminal n2×d2 (mm)"
+      },
+      {
+        "zh": "油中接线端子 a3 (mm)",
+        "en": "Oil-side terminal a3 (mm)"
+      },
+      {
+        "zh": "油中接线端子 n3×d3 (mm)",
+        "en": "Oil-side terminal n3×d3 (mm)"
+      },
+      {
+        "zh": "油中最大直径 d4 (mm)",
+        "en": "Max. oil-side diameter d4 (mm)"
+      },
+      {
+        "zh": "油枕 d5 (mm)",
+        "en": "Conservator d5 (mm)"
+      },
+      {
+        "zh": "重量 (kg)",
+        "en": "Weight (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "records": [
+      {
+        "id": "transformer-60318",
+        "model": "BRDLW-40.5/1600-4",
+        "page": 8,
+        "values": [
+          "BRDLW-40.5/1600-4",
+          "60318",
+          "40.5",
+          "1600",
+          "1680",
+          "1256",
+          "500",
+          "240",
+          "715",
+          "400",
+          "70",
+          "238",
+          "210",
+          "8×Φ14",
+          "20",
+          "40",
+          "4×Φ14",
+          "45",
+          "4×Φ14",
+          "124",
+          "145",
+          "66"
+        ],
+        "aliases": [
+          "60318"
+        ]
+      },
+      {
+        "id": "transformer-60339",
+        "model": "BRDLW1-40.5/1600-4",
+        "page": 8,
+        "values": [
+          "BRDLW1-40.5/1600-4",
+          "60339",
+          "40.5",
+          "1600",
+          "1805",
+          "1418",
+          "625",
+          "230",
+          "715",
+          "400",
+          "70",
+          "238",
+          "210",
+          "8×Φ14",
+          "20",
+          "40",
+          "4×Φ14",
+          "45",
+          "4×Φ14",
+          "124",
+          "145",
+          "72"
+        ],
+        "aliases": [
+          "60339"
+        ]
+      },
+      {
+        "id": "transformer-202",
+        "model": "BRDLW1-40.5/2000-4",
+        "page": 8,
+        "values": [
+          "BRDLW1-40.5/2000-4",
+          "202",
+          "40.5",
+          "2000",
+          "1775",
+          "1256",
+          "500",
+          "265",
+          "715",
+          "300",
+          "100",
+          "255",
+          "225",
+          "8×Φ14",
+          "20",
+          "50",
+          "4×Φ18",
+          "40",
+          "4×Φ14",
+          "144",
+          "145",
+          "102"
+        ],
+        "aliases": [
+          "202"
+        ]
+      },
+      {
+        "id": "transformer-204",
+        "model": "BRDW1-40.5/2000-4",
+        "page": 8,
+        "values": [
+          "BRDW1-40.5/2000-4",
+          "204",
+          "40.5",
+          "2000",
+          "1466",
+          "1256",
+          "500",
+          "265",
+          "435",
+          "20",
+          "100",
+          "255",
+          "225",
+          "8×Φ14",
+          "20",
+          "50",
+          "4×Φ18",
+          "40",
+          "4×Φ14",
+          "144",
+          "145",
+          "85"
+        ],
+        "aliases": [
+          "204"
+        ]
+      },
+      {
+        "id": "transformer-206",
+        "model": "BRDW1-40.5/3150-4",
+        "page": 8,
+        "values": [
+          "BRDW1-40.5/3150-4",
+          "206",
+          "40.5",
+          "3150",
+          "1516",
+          "1256",
+          "500",
+          "265",
+          "450",
+          "20",
+          "100",
+          "255",
+          "225",
+          "8×Φ14",
+          "20",
+          "60",
+          "4×Φ18",
+          "50",
+          "4×Φ18",
+          "144",
+          "145",
+          "90"
+        ],
+        "aliases": [
+          "206"
+        ]
+      },
+      {
+        "id": "transformer-60316",
+        "model": "BRDLW-40.5/3150-4",
+        "page": 8,
+        "values": [
+          "BRDLW-40.5/3150-4",
+          "60316",
+          "40.5",
+          "3150",
+          "1645",
+          "1256",
+          "500",
+          "265",
+          "580",
+          "150",
+          "100",
+          "255",
+          "225",
+          "8×Φ14",
+          "20",
+          "60",
+          "4×Φ18",
+          "50",
+          "4×Φ18",
+          "144",
+          "145",
+          "107"
+        ],
+        "aliases": [
+          "60316"
+        ]
+      },
+      {
+        "id": "transformer-60323-1",
+        "model": "BRDLW-40.5/4000-4",
+        "page": 8,
+        "values": [
+          "BRDLW-40.5/4000-4",
+          "60323.1",
+          "40.5",
+          "4000",
+          "1825",
+          "1256",
+          "500",
+          "265",
+          "760",
+          "300",
+          "100",
+          "255",
+          "225",
+          "8×Φ14",
+          "20",
+          "60",
+          "4×Φ18",
+          "60",
+          "4×Φ18",
+          "144",
+          "145",
+          "120"
+        ],
+        "aliases": [
+          "60323.1"
+        ]
+      }
+    ],
+    "note": {
+      "zh": "如有爬电距离、互感器安装高度或端子镀层要求，请在询价时注明。",
+      "en": "Include any requirements for creepage distance, current transformer mounting height or terminal plating."
+    }
+  },
+  {
+    "id": "transformer-p9-1",
+    "zh": "72.5 kV 油纸电容式变压器套管 · 穿缆式",
+    "en": "72.5 kV OIP condenser transformer bushings · Draw lead",
+    "standard": "OIP",
+    "pdf": "/catalog/transformer/SUCI_Transformer_and_Wall_Bushings_download.pdf",
+    "language": "en",
+    "media": [
+      {
+        "src": "/catalog/transformer/transformer-p9-1.webp",
+        "kind": "drawing"
+      }
+    ],
+    "columns": [
+      {
+        "zh": "型号",
+        "en": "Model"
+      },
+      {
+        "zh": "产品代号",
+        "en": "Product code"
+      },
+      {
+        "zh": "额定电压 (kV)",
+        "en": "Rated voltage (kV)"
+      },
+      {
+        "zh": "额定电流 (A)",
+        "en": "Rated current (A)"
+      },
+      {
+        "zh": "总长 L (mm)",
+        "en": "Total length L (mm)"
+      },
+      {
+        "zh": "引线 L1 (mm)",
+        "en": "Draw lead L1 (mm)"
+      },
+      {
+        "zh": "公称爬距 (mm)",
+        "en": "Nominal creepage distance (mm)"
+      },
+      {
+        "zh": "瓷件 L1 (mm)",
+        "en": "Porcelain L1 (mm)"
+      },
+      {
+        "zh": "瓷件 D (mm)",
+        "en": "Porcelain D (mm)"
+      },
+      {
+        "zh": "浸油长度 L3 (mm)",
+        "en": "Length in oil L3 (mm)"
+      },
+      {
+        "zh": "CT 长度 L4 (mm)",
+        "en": "CT length L4 (mm)"
+      },
+      {
+        "zh": "安装法兰 L5 (mm)",
+        "en": "Mounting flange L5 (mm)"
+      },
+      {
+        "zh": "安装法兰 d (mm)",
+        "en": "Mounting flange d (mm)"
+      },
+      {
+        "zh": "安装法兰 a1 (mm)",
+        "en": "Mounting flange a1 (mm)"
+      },
+      {
+        "zh": "安装法兰 n1×d1 (mm)",
+        "en": "Mounting flange n1×d1 (mm)"
+      },
+      {
+        "zh": "安装法兰 H (mm)",
+        "en": "Mounting flange H (mm)"
+      },
+      {
+        "zh": "安装法兰 R (mm)",
+        "en": "Mounting flange R (mm)"
+      },
+      {
+        "zh": "接线端子 a2 (mm)",
+        "en": "Terminal a2 (mm)"
+      },
+      {
+        "zh": "接线端子 n2×d2 (mm)",
+        "en": "Terminal n2×d2 (mm)"
+      },
+      {
+        "zh": "均压球 L6 (mm)",
+        "en": "End shield L6 (mm)"
+      },
+      {
+        "zh": "均压球 d3 (mm)",
+        "en": "End shield d3 (mm)"
+      },
+      {
+        "zh": "均压球 d4 (mm)",
+        "en": "End shield d4 (mm)"
+      },
+      {
+        "zh": "导管 d5 (mm)",
+        "en": "Tube d5 (mm)"
+      },
+      {
+        "zh": "油中最大直径 d4 (mm)",
+        "en": "Max. oil-side diameter d4 (mm)"
+      },
+      {
+        "zh": "油枕 d5 (mm)",
+        "en": "Conservator d5 (mm)"
+      },
+      {
+        "zh": "引线接头 d8 (mm)",
+        "en": "Lead connector d8 (mm)"
+      },
+      {
+        "zh": "重量 (kg)",
+        "en": "Weight (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "records": [
+      {
+        "id": "transformer-129-41",
+        "model": "BRDLW-72.5/630-4",
+        "page": 9,
+        "values": [
+          "BRDLW-72.5/630-4",
+          "129.41",
+          "72.5",
+          "630",
+          "2015",
+          "1790",
+          "2248",
+          "700",
+          "285",
+          "685",
+          "400",
+          "140",
+          "320",
+          "280",
+          "6×φ18",
+          "18",
+          "80",
+          "40",
+          "4×φ14",
+          "60",
+          "120",
+          "60",
+          "36",
+          "126",
+          "210",
+          "28",
+          "98"
+        ],
+        "aliases": [
+          "129.41"
+        ]
+      },
+      {
+        "id": "transformer-60373-9",
+        "model": "BRDL2W2-72.5/630-4",
+        "page": 9,
+        "values": [
+          "BRDL2W2-72.5/630-4",
+          "60373.9",
+          "72.5",
+          "630",
+          "2215",
+          "1990",
+          "2970",
+          "900",
+          "295",
+          "685",
+          "400",
+          "140",
+          "320",
+          "280",
+          "6×φ18",
+          "18",
+          "80",
+          "40",
+          "4×φ14",
+          "60",
+          "120",
+          "60",
+          "36",
+          "126",
+          "210",
+          "28",
+          "110"
+        ],
+        "aliases": [
+          "60373.9"
+        ]
+      },
+      {
+        "id": "transformer-60334",
+        "model": "BRDW-72.5/1250-4",
+        "page": 9,
+        "values": [
+          "BRDW-72.5/1250-4",
+          "60334",
+          "72.5",
+          "1250",
+          "1625",
+          "1320",
+          "2248",
+          "700",
+          "340",
+          "325",
+          "40",
+          "140",
+          "320",
+          "280",
+          "6×φ18",
+          "18",
+          "95",
+          "50",
+          "4×φ18",
+          "60",
+          "145",
+          "90",
+          "55",
+          "166",
+          "245",
+          "46",
+          "120"
+        ],
+        "aliases": [
+          "60334"
+        ]
+      },
+      {
+        "id": "transformer-60336-25",
+        "model": "BRDL2W-72.5/1250-4",
+        "page": 9,
+        "values": [
+          "BRDL2W-72.5/1250-4",
+          "60336.25",
+          "72.5",
+          "1250",
+          "1985",
+          "1680",
+          "2248",
+          "700",
+          "340",
+          "685",
+          "400",
+          "140",
+          "320",
+          "280",
+          "6×φ18",
+          "18",
+          "95",
+          "50",
+          "4×φ18",
+          "60",
+          "145",
+          "90",
+          "55",
+          "166",
+          "245",
+          "46",
+          "132"
+        ],
+        "aliases": [
+          "60336.25"
+        ]
+      },
+      {
+        "id": "transformer-60391",
+        "model": "BRDL2W-72.5/1250-4",
+        "page": 9,
+        "values": [
+          "BRDL2W-72.5/1250-4",
+          "60391",
+          "72.5",
+          "1250",
+          "2040",
+          "1880",
+          "2698",
+          "900",
+          "340",
+          "685",
+          "400",
+          "140",
+          "320",
+          "280",
+          "6×Φ18",
+          "18",
+          "95",
+          "50",
+          "4×φ18",
+          "60",
+          "145",
+          "90",
+          "55",
+          "166",
+          "245",
+          "46",
+          "132"
+        ],
+        "aliases": [
+          "60391"
+        ]
+      }
+    ],
+    "note": {
+      "zh": "如有爬电距离、互感器安装高度或端子镀层要求，请在询价时注明。",
+      "en": "Include any requirements for creepage distance, current transformer mounting height or terminal plating."
+    }
+  },
+  {
+    "id": "transformer-p10-1",
+    "zh": "72.5 kV 油纸电容式变压器套管",
+    "en": "72.5 kV OIP condenser transformer bushings",
+    "standard": "OIP",
+    "pdf": "/catalog/transformer/SUCI_Transformer_and_Wall_Bushings_download.pdf",
+    "language": "en",
+    "media": [
+      {
+        "src": "/catalog/transformer/transformer-p10-1.webp",
+        "kind": "drawing"
+      }
+    ],
+    "columns": [
+      {
+        "zh": "型号",
+        "en": "Model"
+      },
+      {
+        "zh": "产品代号",
+        "en": "Product code"
+      },
+      {
+        "zh": "额定电压 (kV)",
+        "en": "Rated voltage (kV)"
+      },
+      {
+        "zh": "额定电流 (A)",
+        "en": "Rated current (A)"
+      },
+      {
+        "zh": "总长 L (mm)",
+        "en": "Total length L (mm)"
+      },
+      {
+        "zh": "公称爬距 (mm)",
+        "en": "Nominal creepage distance (mm)"
+      },
+      {
+        "zh": "瓷件 L1 (mm)",
+        "en": "Porcelain L1 (mm)"
+      },
+      {
+        "zh": "瓷件 D (mm)",
+        "en": "Porcelain D (mm)"
+      },
+      {
+        "zh": "浸油长度 L2 (mm)",
+        "en": "Length in oil L2 (mm)"
+      },
+      {
+        "zh": "CT 长度 L3 (mm)",
+        "en": "CT length L3 (mm)"
+      },
+      {
+        "zh": "安装法兰 L4 (mm)",
+        "en": "Mounting flange L4 (mm)"
+      },
+      {
+        "zh": "安装法兰 d (mm)",
+        "en": "Mounting flange d (mm)"
+      },
+      {
+        "zh": "安装法兰 a1 (mm)",
+        "en": "Mounting flange a1 (mm)"
+      },
+      {
+        "zh": "安装法兰 n1×d1 (mm)",
+        "en": "Mounting flange n1×d1 (mm)"
+      },
+      {
+        "zh": "安装法兰 H (mm)",
+        "en": "Mounting flange H (mm)"
+      },
+      {
+        "zh": "户外接线端子 A21 (mm)",
+        "en": "Outdoor terminal A21 (mm)"
+      },
+      {
+        "zh": "户外接线端子 A22 (mm)",
+        "en": "Outdoor terminal A22 (mm)"
+      },
+      {
+        "zh": "户外接线端子 a2 (mm)",
+        "en": "Outdoor terminal a2 (mm)"
+      },
+      {
+        "zh": "户外接线端子 n2×d2 (mm)",
+        "en": "Outdoor terminal n2×d2 (mm)"
+      },
+      {
+        "zh": "油中接线端子 A31 (mm)",
+        "en": "Oil-side terminal A31 (mm)"
+      },
+      {
+        "zh": "油中接线端子 A32 (mm)",
+        "en": "Oil-side terminal A32 (mm)"
+      },
+      {
+        "zh": "油中接线端子 a3 (mm)",
+        "en": "Oil-side terminal a3 (mm)"
+      },
+      {
+        "zh": "油中接线端子 n3×d3 (mm)",
+        "en": "Oil-side terminal n3×d3 (mm)"
+      },
+      {
+        "zh": "均压球 L5 (mm)",
+        "en": "End shield L5 (mm)"
+      },
+      {
+        "zh": "均压球 d4 (mm)",
+        "en": "End shield d4 (mm)"
+      },
+      {
+        "zh": "均压球 d5 (mm)",
+        "en": "End shield d5 (mm)"
+      },
+      {
+        "zh": "油中最大直径 d6 (mm)",
+        "en": "Max. oil-side diameter d6 (mm)"
+      },
+      {
+        "zh": "油枕 d7 (mm)",
+        "en": "Conservator d7 (mm)"
+      },
+      {
+        "zh": "重量 (kg)",
+        "en": "Weight (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "records": [
+      {
+        "id": "transformer-60366-1",
+        "model": "BRDLW-72.5/6000-4",
+        "page": 10,
+        "values": [
+          "BRDLW-72.5/6000-4",
+          "60366.1",
+          "72.5",
+          "6000",
+          "2880",
+          "3906",
+          "1140",
+          "405",
+          "953",
+          "400",
+          "150",
+          "450",
+          "400",
+          "8×Φ24",
+          "18",
+          "180",
+          "125",
+          "60",
+          "6×Φ18",
+          "130",
+          "85",
+          "—",
+          "4×Φ14",
+          "350",
+          "300",
+          "235",
+          "272",
+          "285",
+          "358"
+        ],
+        "aliases": [
+          "60366.1"
+        ]
+      },
+      {
+        "id": "transformer-60340",
+        "model": "BRDLW-72.5/4000-4",
+        "page": 10,
+        "values": [
+          "BRDLW-72.5/4000-4",
+          "60340",
+          "72.5",
+          "4000",
+          "2200",
+          "2248",
+          "700",
+          "340",
+          "765",
+          "300",
+          "140",
+          "320",
+          "280",
+          "6×Φ18",
+          "18",
+          "180",
+          "125",
+          "60",
+          "6×Φ18",
+          "130",
+          "120",
+          "60",
+          "4×Φ18",
+          "—",
+          "—",
+          "—",
+          "185",
+          "265",
+          "194"
+        ],
+        "aliases": [
+          "60340"
+        ]
+      },
+      {
+        "id": "transformer-60347",
+        "model": "BRDL1W-72.5/4000-4",
+        "page": 10,
+        "values": [
+          "BRDL1W-72.5/4000-4",
+          "60347",
+          "72.5",
+          "4000",
+          "2530",
+          "2248",
+          "700",
+          "340",
+          "1095",
+          "550",
+          "140",
+          "320",
+          "280",
+          "6×Φ18",
+          "18",
+          "180",
+          "125",
+          "60",
+          "6×Φ18",
+          "130",
+          "120",
+          "60",
+          "4×Φ18",
+          "320",
+          "200",
+          "160",
+          "185",
+          "265",
+          "200"
+        ],
+        "aliases": [
+          "60347"
+        ]
+      }
+    ],
+    "note": {
+      "zh": "如有爬电距离、互感器安装高度或端子镀层要求，请在询价时注明。",
+      "en": "Include any requirements for creepage distance, current transformer mounting height or terminal plating."
+    }
+  },
+  {
+    "id": "transformer-p11-1",
+    "zh": "126 kV 油纸电容式变压器套管 · 穿缆式 · 630 A",
+    "en": "126 kV OIP condenser transformer bushings · Draw lead · 630 A",
+    "standard": "OIP",
+    "pdf": "/catalog/transformer/SUCI_Transformer_and_Wall_Bushings_download.pdf",
+    "language": "en",
+    "media": [
+      {
+        "src": "/catalog/transformer/transformer-p11-1.webp",
+        "kind": "drawing"
+      }
+    ],
+    "columns": [
+      {
+        "zh": "型号",
+        "en": "Model"
+      },
+      {
+        "zh": "产品代号",
+        "en": "Product code"
+      },
+      {
+        "zh": "额定电压 (kV)",
+        "en": "Rated voltage (kV)"
+      },
+      {
+        "zh": "额定电流 (A)",
+        "en": "Rated current (A)"
+      },
+      {
+        "zh": "总长 L (mm)",
+        "en": "Total length L (mm)"
+      },
+      {
+        "zh": "引线 L1 (mm)",
+        "en": "Draw lead L1 (mm)"
+      },
+      {
+        "zh": "公称爬距 (mm)",
+        "en": "Nominal creepage distance (mm)"
+      },
+      {
+        "zh": "瓷件 L2 (mm)",
+        "en": "Porcelain L2 (mm)"
+      },
+      {
+        "zh": "瓷件 D (mm)",
+        "en": "Porcelain D (mm)"
+      },
+      {
+        "zh": "浸油长度 L3 (mm)",
+        "en": "Length in oil L3 (mm)"
+      },
+      {
+        "zh": "CT 长度 L4 (mm)",
+        "en": "CT length L4 (mm)"
+      },
+      {
+        "zh": "安装法兰 L5 (mm)",
+        "en": "Mounting flange L5 (mm)"
+      },
+      {
+        "zh": "安装法兰 d (mm)",
+        "en": "Mounting flange d (mm)"
+      },
+      {
+        "zh": "安装法兰 a1 (mm)",
+        "en": "Mounting flange a1 (mm)"
+      },
+      {
+        "zh": "安装法兰 n1×d1 (mm)",
+        "en": "Mounting flange n1×d1 (mm)"
+      },
+      {
+        "zh": "安装法兰 R (mm)",
+        "en": "Mounting flange R (mm)"
+      },
+      {
+        "zh": "安装法兰 H (mm)",
+        "en": "Mounting flange H (mm)"
+      },
+      {
+        "zh": "接线端子 a2 (mm)",
+        "en": "Terminal a2 (mm)"
+      },
+      {
+        "zh": "接线端子 n2×d2 (mm)",
+        "en": "Terminal n2×d2 (mm)"
+      },
+      {
+        "zh": "均压球 L6 (mm)",
+        "en": "End shield L6 (mm)"
+      },
+      {
+        "zh": "均压球 d3 (mm)",
+        "en": "End shield d3 (mm)"
+      },
+      {
+        "zh": "均压球 d4 (mm)",
+        "en": "End shield d4 (mm)"
+      },
+      {
+        "zh": "导管 d5 (mm)",
+        "en": "Tube d5 (mm)"
+      },
+      {
+        "zh": "油中最大直径 d4 (mm)",
+        "en": "Max. oil-side diameter d4 (mm)"
+      },
+      {
+        "zh": "油枕 d5 (mm)",
+        "en": "Conservator d5 (mm)"
+      },
+      {
+        "zh": "引线接头 d8 (mm)",
+        "en": "Lead connector d8 (mm)"
+      },
+      {
+        "zh": "重量 (kg)",
+        "en": "Weight (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "records": [
+      {
+        "id": "transformer-223",
+        "model": "BRDL1W-126/630-4",
+        "page": 11,
+        "values": [
+          "BRDL1W-126/630-4",
+          "223",
+          "126",
+          "630",
+          "2660",
+          "2505",
+          "3906",
+          "1140",
+          "313",
+          "935",
+          "530",
+          "150",
+          "400",
+          "350",
+          "6×φ24",
+          "110",
+          "18",
+          "40",
+          "4×φ14",
+          "60",
+          "120",
+          "60",
+          "36",
+          "166",
+          "210",
+          "28",
+          "174"
+        ],
+        "aliases": [
+          "223"
+        ]
+      },
+      {
+        "id": "transformer-226",
+        "model": "BRDW1-126/630-4",
+        "page": 11,
+        "values": [
+          "BRDW1-126/630-4",
+          "226",
+          "126",
+          "630",
+          "2170",
+          "2015",
+          "3906",
+          "1140",
+          "313",
+          "445",
+          "40",
+          "150",
+          "400",
+          "350",
+          "6×φ24",
+          "110",
+          "18",
+          "40",
+          "4×φ14",
+          "60",
+          "120",
+          "60",
+          "36",
+          "166",
+          "210",
+          "28",
+          "161"
+        ],
+        "aliases": [
+          "226"
+        ]
+      },
+      {
+        "id": "transformer-229",
+        "model": "BRDLW1-126/630-4",
+        "page": 11,
+        "values": [
+          "BRDLW1-126/630-4",
+          "229",
+          "126",
+          "630",
+          "2580",
+          "2375",
+          "3906",
+          "1140",
+          "313",
+          "805",
+          "400",
+          "150",
+          "400",
+          "350",
+          "6×φ24",
+          "110",
+          "18",
+          "40",
+          "4×φ14",
+          "60",
+          "120",
+          "60",
+          "36",
+          "166",
+          "210",
+          "28",
+          "167"
+        ],
+        "aliases": [
+          "229"
+        ]
+      }
+    ],
+    "note": {
+      "zh": "如有爬电距离、互感器安装高度或端子镀层要求，请在询价时注明。",
+      "en": "Include any requirements for creepage distance, current transformer mounting height or terminal plating."
+    }
+  },
+  {
+    "id": "transformer-p11-2",
+    "zh": "126 kV 油纸电容式变压器套管 · 穿缆式 · 1250 A",
+    "en": "126 kV OIP condenser transformer bushings · Draw lead · 1250 A",
+    "standard": "OIP",
+    "pdf": "/catalog/transformer/SUCI_Transformer_and_Wall_Bushings_download.pdf",
+    "language": "en",
+    "media": [
+      {
+        "src": "/catalog/transformer/transformer-p11-2.webp",
+        "kind": "drawing"
+      }
+    ],
+    "columns": [
+      {
+        "zh": "型号",
+        "en": "Model"
+      },
+      {
+        "zh": "产品代号",
+        "en": "Product code"
+      },
+      {
+        "zh": "额定电压 (kV)",
+        "en": "Rated voltage (kV)"
+      },
+      {
+        "zh": "额定电流 (A)",
+        "en": "Rated current (A)"
+      },
+      {
+        "zh": "总长 L (mm)",
+        "en": "Total length L (mm)"
+      },
+      {
+        "zh": "引线 L1 (mm)",
+        "en": "Draw lead L1 (mm)"
+      },
+      {
+        "zh": "公称爬距 (mm)",
+        "en": "Nominal creepage distance (mm)"
+      },
+      {
+        "zh": "瓷件 L2 (mm)",
+        "en": "Porcelain L2 (mm)"
+      },
+      {
+        "zh": "瓷件 D (mm)",
+        "en": "Porcelain D (mm)"
+      },
+      {
+        "zh": "浸油长度 L3 (mm)",
+        "en": "Length in oil L3 (mm)"
+      },
+      {
+        "zh": "CT 长度 L4 (mm)",
+        "en": "CT length L4 (mm)"
+      },
+      {
+        "zh": "安装法兰 L5 (mm)",
+        "en": "Mounting flange L5 (mm)"
+      },
+      {
+        "zh": "安装法兰 d (mm)",
+        "en": "Mounting flange d (mm)"
+      },
+      {
+        "zh": "安装法兰 a1 (mm)",
+        "en": "Mounting flange a1 (mm)"
+      },
+      {
+        "zh": "安装法兰 n1×d1 (mm)",
+        "en": "Mounting flange n1×d1 (mm)"
+      },
+      {
+        "zh": "安装法兰 R (mm)",
+        "en": "Mounting flange R (mm)"
+      },
+      {
+        "zh": "安装法兰 H (mm)",
+        "en": "Mounting flange H (mm)"
+      },
+      {
+        "zh": "接线端子 a2 (mm)",
+        "en": "Terminal a2 (mm)"
+      },
+      {
+        "zh": "接线端子 n2×d2 (mm)",
+        "en": "Terminal n2×d2 (mm)"
+      },
+      {
+        "zh": "均压球 L6 (mm)",
+        "en": "End shield L6 (mm)"
+      },
+      {
+        "zh": "均压球 d3 (mm)",
+        "en": "End shield d3 (mm)"
+      },
+      {
+        "zh": "均压球 d4 (mm)",
+        "en": "End shield d4 (mm)"
+      },
+      {
+        "zh": "导管 d5 (mm)",
+        "en": "Tube d5 (mm)"
+      },
+      {
+        "zh": "油中最大直径 d6 (mm)",
+        "en": "Max. oil-side diameter d6 (mm)"
+      },
+      {
+        "zh": "油枕 d7 (mm)",
+        "en": "Conservator d7 (mm)"
+      },
+      {
+        "zh": "引线接头 d8 (mm)",
+        "en": "Lead connector d8 (mm)"
+      },
+      {
+        "zh": "重量 (kg)",
+        "en": "Weight (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "records": [
+      {
+        "id": "transformer-60407",
+        "model": "BRDLW-126/1250-4",
+        "page": 11,
+        "values": [
+          "BRDLW-126/1250-4",
+          "60407",
+          "126",
+          "1250",
+          "2645",
+          "2280",
+          "3906",
+          "1140",
+          "346",
+          "840",
+          "415",
+          "150",
+          "450",
+          "400",
+          "8×φ24",
+          "110",
+          "18",
+          "50",
+          "4×φ18",
+          "85",
+          "140",
+          "90",
+          "55",
+          "195",
+          "245",
+          "46",
+          "193"
+        ],
+        "aliases": [
+          "60407"
+        ]
+      },
+      {
+        "id": "transformer-60459",
+        "model": "BRDLW3-126/1250-4",
+        "page": 11,
+        "values": [
+          "BRDLW3-126/1250-4",
+          "60459",
+          "126",
+          "1250",
+          "2985",
+          "2590",
+          "5270",
+          "1450",
+          "375",
+          "840",
+          "415",
+          "150",
+          "450",
+          "400",
+          "8×φ24",
+          "110",
+          "18",
+          "50",
+          "4×φ18",
+          "85",
+          "140",
+          "90",
+          "55",
+          "195",
+          "270",
+          "46",
+          "193"
+        ],
+        "aliases": [
+          "60459"
+        ]
+      }
+    ],
+    "note": {
+      "zh": "如有爬电距离、互感器安装高度或端子镀层要求，请在询价时注明。",
+      "en": "Include any requirements for creepage distance, current transformer mounting height or terminal plating."
+    }
+  },
+  {
+    "id": "transformer-p12-1",
+    "zh": "126 kV 油纸电容式变压器套管 · 胶装法兰",
+    "en": "126 kV OIP condenser transformer bushings · Cemented flange",
+    "standard": "OIP",
+    "pdf": "/catalog/transformer/SUCI_Transformer_and_Wall_Bushings_download.pdf",
+    "language": "en",
+    "media": [
+      {
+        "src": "/catalog/transformer/transformer-p12-1.webp",
+        "kind": "drawing"
+      }
+    ],
+    "columns": [
+      {
+        "zh": "型号",
+        "en": "Model"
+      },
+      {
+        "zh": "产品代号",
+        "en": "Product code"
+      },
+      {
+        "zh": "额定电压 (kV)",
+        "en": "Rated voltage (kV)"
+      },
+      {
+        "zh": "额定电流 (A)",
+        "en": "Rated current (A)"
+      },
+      {
+        "zh": "总长 L (mm)",
+        "en": "Total length L (mm)"
+      },
+      {
+        "zh": "引线 L1 (mm)",
+        "en": "Draw lead L1 (mm)"
+      },
+      {
+        "zh": "公称爬距 (mm)",
+        "en": "Nominal creepage distance (mm)"
+      },
+      {
+        "zh": "瓷件 L2 (mm)",
+        "en": "Porcelain L2 (mm)"
+      },
+      {
+        "zh": "瓷件 D (mm)",
+        "en": "Porcelain D (mm)"
+      },
+      {
+        "zh": "浸油长度 L3 (mm)",
+        "en": "Length in oil L3 (mm)"
+      },
+      {
+        "zh": "CT 长度 L4 (mm)",
+        "en": "CT length L4 (mm)"
+      },
+      {
+        "zh": "安装法兰 L5 (mm)",
+        "en": "Mounting flange L5 (mm)"
+      },
+      {
+        "zh": "安装法兰 d (mm)",
+        "en": "Mounting flange d (mm)"
+      },
+      {
+        "zh": "安装法兰 a1 (mm)",
+        "en": "Mounting flange a1 (mm)"
+      },
+      {
+        "zh": "安装法兰 n1×d1 (mm)",
+        "en": "Mounting flange n1×d1 (mm)"
+      },
+      {
+        "zh": "安装法兰 H (mm)",
+        "en": "Mounting flange H (mm)"
+      },
+      {
+        "zh": "安装法兰 R (mm)",
+        "en": "Mounting flange R (mm)"
+      },
+      {
+        "zh": "接线端子 a2 (mm)",
+        "en": "Terminal a2 (mm)"
+      },
+      {
+        "zh": "接线端子 n2×d2 (mm)",
+        "en": "Terminal n2×d2 (mm)"
+      },
+      {
+        "zh": "均压球 L6 (mm)",
+        "en": "End shield L6 (mm)"
+      },
+      {
+        "zh": "均压球 d3 (mm)",
+        "en": "End shield d3 (mm)"
+      },
+      {
+        "zh": "均压球 d4 (mm)",
+        "en": "End shield d4 (mm)"
+      },
+      {
+        "zh": "导管 d5 (mm)",
+        "en": "Tube d5 (mm)"
+      },
+      {
+        "zh": "油中最大直径 d6 (mm)",
+        "en": "Max. oil-side diameter d6 (mm)"
+      },
+      {
+        "zh": "油枕 d7 (mm)",
+        "en": "Conservator d7 (mm)"
+      },
+      {
+        "zh": "引线接头 d8 (mm)",
+        "en": "Lead connector d8 (mm)"
+      },
+      {
+        "zh": "重量 (kg)",
+        "en": "Weight (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "records": [
+      {
+        "id": "transformer-60440",
+        "model": "BRDLW2-126/630-4",
+        "page": 12,
+        "values": [
+          "BRDLW2-126/630-4",
+          "60440",
+          "126",
+          "630",
+          "2810",
+          "2600",
+          "3906",
+          "1325",
+          "315",
+          "805",
+          "400",
+          "200",
+          "400",
+          "350",
+          "6×φ24",
+          "18",
+          "105",
+          "40",
+          "4×φ14",
+          "60",
+          "120",
+          "60",
+          "36",
+          "166",
+          "210",
+          "28",
+          "210"
+        ],
+        "aliases": [
+          "60440"
+        ]
+      },
+      {
+        "id": "transformer-60405",
+        "model": "BRDLW2-126/630-4",
+        "page": 12,
+        "values": [
+          "BRDLW2-126/630-4",
+          "60405",
+          "126",
+          "630",
+          "3185",
+          "2975",
+          "4410",
+          "1700",
+          "315",
+          "805",
+          "400",
+          "200",
+          "400",
+          "350",
+          "6×φ24",
+          "18",
+          "105",
+          "40",
+          "4×φ14",
+          "60",
+          "120",
+          "60",
+          "36",
+          "166",
+          "210",
+          "28",
+          "230"
+        ],
+        "aliases": [
+          "60405"
+        ]
+      }
+    ],
+    "note": {
+      "zh": "如有爬电距离、互感器安装高度或端子镀层要求，请在询价时注明。",
+      "en": "Include any requirements for creepage distance, current transformer mounting height or terminal plating."
+    }
+  },
+  {
+    "id": "transformer-p13-1",
+    "zh": "126 kV 油纸电容式变压器套管 · 直接载流 · 2500 A",
+    "en": "126 kV OIP condenser transformer bushings · Bottom connected · 2500 A",
+    "standard": "OIP",
+    "pdf": "/catalog/transformer/SUCI_Transformer_and_Wall_Bushings_download.pdf",
+    "language": "en",
+    "media": [
+      {
+        "src": "/catalog/transformer/transformer-p13-1.webp",
+        "kind": "drawing"
+      }
+    ],
+    "columns": [
+      {
+        "zh": "型号",
+        "en": "Model"
+      },
+      {
+        "zh": "产品代号",
+        "en": "Product code"
+      },
+      {
+        "zh": "额定电压 (kV)",
+        "en": "Rated voltage (kV)"
+      },
+      {
+        "zh": "额定电流 (A)",
+        "en": "Rated current (A)"
+      },
+      {
+        "zh": "总长 L (mm)",
+        "en": "Total length L (mm)"
+      },
+      {
+        "zh": "公称爬距 (mm)",
+        "en": "Nominal creepage distance (mm)"
+      },
+      {
+        "zh": "瓷件 L1 (mm)",
+        "en": "Porcelain L1 (mm)"
+      },
+      {
+        "zh": "瓷件 D (mm)",
+        "en": "Porcelain D (mm)"
+      },
+      {
+        "zh": "浸油长度 L2 (mm)",
+        "en": "Length in oil L2 (mm)"
+      },
+      {
+        "zh": "CT 长度 L3 (mm)",
+        "en": "CT length L3 (mm)"
+      },
+      {
+        "zh": "安装法兰 L4 (mm)",
+        "en": "Mounting flange L4 (mm)"
+      },
+      {
+        "zh": "安装法兰 d (mm)",
+        "en": "Mounting flange d (mm)"
+      },
+      {
+        "zh": "安装法兰 a1 (mm)",
+        "en": "Mounting flange a1 (mm)"
+      },
+      {
+        "zh": "安装法兰 n1×d1 (mm)",
+        "en": "Mounting flange n1×d1 (mm)"
+      },
+      {
+        "zh": "安装法兰 R (mm)",
+        "en": "Mounting flange R (mm)"
+      },
+      {
+        "zh": "安装法兰 H (mm)",
+        "en": "Mounting flange H (mm)"
+      },
+      {
+        "zh": "接线端子 a2 (mm)",
+        "en": "Terminal a2 (mm)"
+      },
+      {
+        "zh": "接线端子 A21 (mm)",
+        "en": "Terminal A21 (mm)"
+      },
+      {
+        "zh": "接线端子 A22 (mm)",
+        "en": "Terminal A22 (mm)"
+      },
+      {
+        "zh": "接线端子 n2×d2 (mm)",
+        "en": "Terminal n2×d2 (mm)"
+      },
+      {
+        "zh": "均压球 L5 (mm)",
+        "en": "End shield L5 (mm)"
+      },
+      {
+        "zh": "均压球 d3 (mm)",
+        "en": "End shield d3 (mm)"
+      },
+      {
+        "zh": "均压球 d4 (mm)",
+        "en": "End shield d4 (mm)"
+      },
+      {
+        "zh": "均压球 L7 (mm)",
+        "en": "End shield L7 (mm)"
+      },
+      {
+        "zh": "均压球 h1 (mm)",
+        "en": "End shield h1 (mm)"
+      },
+      {
+        "zh": "均压球 h2 (mm)",
+        "en": "End shield h2 (mm)"
+      },
+      {
+        "zh": "均压球 h3 (mm)",
+        "en": "End shield h3 (mm)"
+      },
+      {
+        "zh": "均压球 b1 (mm)",
+        "en": "End shield b1 (mm)"
+      },
+      {
+        "zh": "均压球 b2 (mm)",
+        "en": "End shield b2 (mm)"
+      },
+      {
+        "zh": "油中最大直径 d6 (mm)",
+        "en": "Max. oil-side diameter d6 (mm)"
+      },
+      {
+        "zh": "油枕 d7 (mm)",
+        "en": "Conservator d7 (mm)"
+      },
+      {
+        "zh": "重量 (kg)",
+        "en": "Weight (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "records": [
+      {
+        "id": "transformer-60491",
+        "model": "BRDLW-126/2500-4",
+        "page": 13,
+        "values": [
+          "BRDLW-126/2500-4",
+          "60491",
+          "126",
+          "2500",
+          "2920",
+          "3906",
+          "1140",
+          "346",
+          "1000",
+          "415",
+          "150",
+          "400",
+          "350",
+          "6×φ24",
+          "110",
+          "18",
+          "50",
+          "110",
+          "180",
+          "6×φ18",
+          "245",
+          "160",
+          "110",
+          "70",
+          "85",
+          "40",
+          "20",
+          "68",
+          "—",
+          "195",
+          "245",
+          "350"
+        ],
+        "aliases": [
+          "60491"
+        ]
+      }
+    ],
+    "note": {
+      "zh": "如有爬电距离、互感器安装高度或端子镀层要求，请在询价时注明。",
+      "en": "Include any requirements for creepage distance, current transformer mounting height or terminal plating."
+    }
+  },
+  {
+    "id": "transformer-p14-1",
+    "zh": "126 kV 油纸电容式变压器套管 · 直接载流 · 5000 A",
+    "en": "126 kV OIP condenser transformer bushings · Bottom connected · 5000 A",
+    "standard": "OIP",
+    "pdf": "/catalog/transformer/SUCI_Transformer_and_Wall_Bushings_download.pdf",
+    "language": "en",
+    "media": [
+      {
+        "src": "/catalog/transformer/transformer-p14-1.webp",
+        "kind": "drawing"
+      }
+    ],
+    "columns": [
+      {
+        "zh": "型号",
+        "en": "Model"
+      },
+      {
+        "zh": "产品代号",
+        "en": "Product code"
+      },
+      {
+        "zh": "额定电压 (kV)",
+        "en": "Rated voltage (kV)"
+      },
+      {
+        "zh": "额定电流 (A)",
+        "en": "Rated current (A)"
+      },
+      {
+        "zh": "总长 L (mm)",
+        "en": "Total length L (mm)"
+      },
+      {
+        "zh": "公称爬距 (mm)",
+        "en": "Nominal creepage distance (mm)"
+      },
+      {
+        "zh": "瓷件 L1 (mm)",
+        "en": "Porcelain L1 (mm)"
+      },
+      {
+        "zh": "瓷件 D (mm)",
+        "en": "Porcelain D (mm)"
+      },
+      {
+        "zh": "浸油长度 L2 (mm)",
+        "en": "Length in oil L2 (mm)"
+      },
+      {
+        "zh": "CT 长度 L3 (mm)",
+        "en": "CT length L3 (mm)"
+      },
+      {
+        "zh": "安装法兰 L4 (mm)",
+        "en": "Mounting flange L4 (mm)"
+      },
+      {
+        "zh": "安装法兰 d (mm)",
+        "en": "Mounting flange d (mm)"
+      },
+      {
+        "zh": "安装法兰 a1 (mm)",
+        "en": "Mounting flange a1 (mm)"
+      },
+      {
+        "zh": "安装法兰 n1×d1 (mm)",
+        "en": "Mounting flange n1×d1 (mm)"
+      },
+      {
+        "zh": "安装法兰 R (mm)",
+        "en": "Mounting flange R (mm)"
+      },
+      {
+        "zh": "安装法兰 H (mm)",
+        "en": "Mounting flange H (mm)"
+      },
+      {
+        "zh": "接线端子 a2 (mm)",
+        "en": "Terminal a2 (mm)"
+      },
+      {
+        "zh": "接线端子 A21 (mm)",
+        "en": "Terminal A21 (mm)"
+      },
+      {
+        "zh": "接线端子 A22 (mm)",
+        "en": "Terminal A22 (mm)"
+      },
+      {
+        "zh": "接线端子 n2×d2 (mm)",
+        "en": "Terminal n2×d2 (mm)"
+      },
+      {
+        "zh": "均压球 L5 (mm)",
+        "en": "End shield L5 (mm)"
+      },
+      {
+        "zh": "均压球 d3 (mm)",
+        "en": "End shield d3 (mm)"
+      },
+      {
+        "zh": "均压球 d4 (mm)",
+        "en": "End shield d4 (mm)"
+      },
+      {
+        "zh": "均压球 L7 (mm)",
+        "en": "End shield L7 (mm)"
+      },
+      {
+        "zh": "均压球 h1 (mm)",
+        "en": "End shield h1 (mm)"
+      },
+      {
+        "zh": "均压球 h2 (mm)",
+        "en": "End shield h2 (mm)"
+      },
+      {
+        "zh": "均压球 h3 (mm)",
+        "en": "End shield h3 (mm)"
+      },
+      {
+        "zh": "均压球 b1 (mm)",
+        "en": "End shield b1 (mm)"
+      },
+      {
+        "zh": "均压球 b2 (mm)",
+        "en": "End shield b2 (mm)"
+      },
+      {
+        "zh": "油中最大直径 d6 (mm)",
+        "en": "Max. oil-side diameter d6 (mm)"
+      },
+      {
+        "zh": "油枕 d7 (mm)",
+        "en": "Conservator d7 (mm)"
+      },
+      {
+        "zh": "重量 (kg)",
+        "en": "Weight (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "records": [
+      {
+        "id": "transformer-60487",
+        "model": "BRDL1W-126/5000-4",
+        "page": 14,
+        "values": [
+          "BRDL1W-126/5000-4",
+          "60487",
+          "126",
+          "5000",
+          "3290",
+          "3906",
+          "1140",
+          "405",
+          "1095",
+          "510",
+          "150",
+          "450",
+          "400",
+          "6×φ24",
+          "140",
+          "18",
+          "60",
+          "125",
+          "125",
+          "4×φ18",
+          "250",
+          "260",
+          "180",
+          "75",
+          "85",
+          "40",
+          "20",
+          "95",
+          "45",
+          "252",
+          "265",
+          "372"
+        ],
+        "aliases": [
+          "60487"
+        ]
+      }
+    ],
+    "note": {
+      "zh": "如有爬电距离、互感器安装高度或端子镀层要求，请在询价时注明。",
+      "en": "Include any requirements for creepage distance, current transformer mounting height or terminal plating."
+    }
+  },
+  {
+    "id": "transformer-p15-1",
+    "zh": "145 / 170 kV 油纸电容式变压器套管",
+    "en": "145 / 170 kV OIP condenser transformer bushings",
+    "standard": "OIP",
+    "pdf": "/catalog/transformer/SUCI_Transformer_and_Wall_Bushings_download.pdf",
+    "language": "en",
+    "media": [
+      {
+        "src": "/catalog/transformer/transformer-p15-1.webp",
+        "kind": "drawing"
+      }
+    ],
+    "columns": [
+      {
+        "zh": "型号",
+        "en": "Model"
+      },
+      {
+        "zh": "产品代号",
+        "en": "Product code"
+      },
+      {
+        "zh": "额定电压 (kV)",
+        "en": "Rated voltage (kV)"
+      },
+      {
+        "zh": "额定电流 (A)",
+        "en": "Rated current (A)"
+      },
+      {
+        "zh": "总长 L (mm)",
+        "en": "Total length L (mm)"
+      },
+      {
+        "zh": "引线 L1 (mm)",
+        "en": "Draw lead L1 (mm)"
+      },
+      {
+        "zh": "公称爬距 (mm)",
+        "en": "Nominal creepage distance (mm)"
+      },
+      {
+        "zh": "瓷件 L1 (mm)",
+        "en": "Porcelain L1 (mm)"
+      },
+      {
+        "zh": "瓷件 D (mm)",
+        "en": "Porcelain D (mm)"
+      },
+      {
+        "zh": "浸油长度 L3 (mm)",
+        "en": "Length in oil L3 (mm)"
+      },
+      {
+        "zh": "CT 长度 L4 (mm)",
+        "en": "CT length L4 (mm)"
+      },
+      {
+        "zh": "安装法兰 L5 (mm)",
+        "en": "Mounting flange L5 (mm)"
+      },
+      {
+        "zh": "安装法兰 d (mm)",
+        "en": "Mounting flange d (mm)"
+      },
+      {
+        "zh": "安装法兰 a1 (mm)",
+        "en": "Mounting flange a1 (mm)"
+      },
+      {
+        "zh": "安装法兰 n1×d1 (mm)",
+        "en": "Mounting flange n1×d1 (mm)"
+      },
+      {
+        "zh": "安装法兰 R (mm)",
+        "en": "Mounting flange R (mm)"
+      },
+      {
+        "zh": "安装法兰 H (mm)",
+        "en": "Mounting flange H (mm)"
+      },
+      {
+        "zh": "接线端子 a2 (mm)",
+        "en": "Terminal a2 (mm)"
+      },
+      {
+        "zh": "接线端子 n2×d2 (mm)",
+        "en": "Terminal n2×d2 (mm)"
+      },
+      {
+        "zh": "均压球 L6 (mm)",
+        "en": "End shield L6 (mm)"
+      },
+      {
+        "zh": "均压球 d3 (mm)",
+        "en": "End shield d3 (mm)"
+      },
+      {
+        "zh": "均压球 d4 (mm)",
+        "en": "End shield d4 (mm)"
+      },
+      {
+        "zh": "导管 d5 (mm)",
+        "en": "Tube d5 (mm)"
+      },
+      {
+        "zh": "油中最大直径 d4 (mm)",
+        "en": "Max. oil-side diameter d4 (mm)"
+      },
+      {
+        "zh": "油枕 d5 (mm)",
+        "en": "Conservator d5 (mm)"
+      },
+      {
+        "zh": "引线接头 d8 (mm)",
+        "en": "Lead connector d8 (mm)"
+      },
+      {
+        "zh": "重量 (kg)",
+        "en": "Weight (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "records": [
+      {
+        "id": "transformer-60531-11",
+        "model": "BRDL1W-145/630-4",
+        "page": 15,
+        "values": [
+          "BRDL1W-145/630-4",
+          "60531.11",
+          "145",
+          "630",
+          "3035",
+          "2810",
+          "4495",
+          "1240",
+          "355",
+          "1070",
+          "520",
+          "150",
+          "340",
+          "290",
+          "12×φ18",
+          "110",
+          "18",
+          "40",
+          "4×φ14",
+          "60",
+          "120",
+          "60",
+          "36",
+          "195",
+          "245",
+          "28",
+          "310"
+        ],
+        "aliases": [
+          "60531.11"
+        ]
+      },
+      {
+        "id": "transformer-60516-8",
+        "model": "BRDLW-145/1250-4",
+        "page": 15,
+        "values": [
+          "BRDLW-145/1250-4",
+          "60516.8",
+          "145",
+          "1250",
+          "3340",
+          "2970",
+          "5075",
+          "1450",
+          "395",
+          "1145",
+          "550",
+          "150",
+          "400",
+          "350",
+          "6×φ24",
+          "120",
+          "20",
+          "50",
+          "4×φ18",
+          "100",
+          "140",
+          "70",
+          "55",
+          "232",
+          "245",
+          "46",
+          "305"
+        ],
+        "aliases": [
+          "60516.8"
+        ]
+      },
+      {
+        "id": "transformer-60518-6",
+        "model": "BRDL3W-170/630-4",
+        "page": 15,
+        "values": [
+          "BRDL3W-170/630-4",
+          "60518.6",
+          "170",
+          "630",
+          "3250",
+          "2795",
+          "5270",
+          "1450",
+          "375",
+          "1075",
+          "530",
+          "150",
+          "400",
+          "350",
+          "6×φ24",
+          "110",
+          "18",
+          "40",
+          "4×φ14",
+          "120",
+          "160",
+          "100",
+          "36",
+          "195",
+          "245",
+          "28",
+          "275"
+        ],
+        "aliases": [
+          "60518.6"
+        ]
+      },
+      {
+        "id": "transformer-60519-9",
+        "model": "BRDLW-170/800-4",
+        "page": 15,
+        "values": [
+          "BRDLW-170/800-4",
+          "60519.9",
+          "170",
+          "800",
+          "3050",
+          "2595",
+          "5270",
+          "1450",
+          "375",
+          "875",
+          "330",
+          "150",
+          "400",
+          "350",
+          "6×φ24",
+          "110",
+          "18",
+          "40",
+          "4×φ14",
+          "120",
+          "160",
+          "100",
+          "36",
+          "195",
+          "245",
+          "28",
+          "267"
+        ],
+        "aliases": [
+          "60519.9"
+        ]
+      },
+      {
+        "id": "transformer-60559y-4",
+        "model": "BRDLW-170/1250-4",
+        "page": 15,
+        "values": [
+          "BRDLW-170/1250-4",
+          "60559Y.4",
+          "170",
+          "1250",
+          "3610",
+          "3240",
+          "6300",
+          "1850",
+          "345",
+          "975",
+          "430",
+          "150",
+          "400",
+          "350",
+          "6×φ24",
+          "110",
+          "18",
+          "50",
+          "4×φ18",
+          "120",
+          "160",
+          "100",
+          "36",
+          "195",
+          "245",
+          "28",
+          "270"
+        ],
+        "aliases": [
+          "60559Y.4"
+        ]
+      },
+      {
+        "id": "transformer-60527-6",
+        "model": "BRDL1W1-170/800-4",
+        "page": 15,
+        "values": [
+          "BRDL1W1-170/800-4",
+          "60527.6",
+          "170",
+          "800",
+          "3150",
+          "2695",
+          "5270",
+          "1450",
+          "375",
+          "975",
+          "430",
+          "150",
+          "400",
+          "350",
+          "6×φ24",
+          "110",
+          "18",
+          "40",
+          "4×φ14",
+          "120",
+          "160",
+          "100",
+          "36",
+          "195",
+          "245",
+          "28",
+          "281"
+        ],
+        "aliases": [
+          "60527.6"
+        ]
+      },
+      {
+        "id": "transformer-60518-5",
+        "model": "BRDL3W-170/1250-4",
+        "page": 15,
+        "values": [
+          "BRDL3W-170/1250-4",
+          "60518.5",
+          "170",
+          "1250",
+          "3295",
+          "2940",
+          "5270",
+          "1450",
+          "375",
+          "1075",
+          "530",
+          "150",
+          "400",
+          "350",
+          "6×φ24",
+          "110",
+          "18",
+          "50",
+          "4×φ18",
+          "120",
+          "160",
+          "100",
+          "36",
+          "195",
+          "245",
+          "28",
+          "280"
+        ],
+        "aliases": [
+          "60518.5"
+        ]
+      },
+      {
+        "id": "transformer-60525-3",
+        "model": "BRDLW-170/1600-4",
+        "page": 15,
+        "values": [
+          "BRDLW-170/1600-4",
+          "60525.3",
+          "170",
+          "1600",
+          "3355",
+          "2990",
+          "5797",
+          "1640",
+          "405",
+          "1020",
+          "430",
+          "150",
+          "400",
+          "350",
+          "6×φ24",
+          "140",
+          "20",
+          "50",
+          "4×φ18",
+          "120",
+          "160",
+          "110",
+          "55",
+          "232",
+          "270",
+          "46",
+          "320"
+        ],
+        "aliases": [
+          "60525.3"
+        ]
+      }
+    ],
+    "note": {
+      "zh": "如有爬电距离、互感器安装高度或端子镀层要求，请在询价时注明。",
+      "en": "Include any requirements for creepage distance, current transformer mounting height or terminal plating."
+    }
+  },
+  {
+    "id": "transformer-p16-1",
+    "zh": "145 / 170 kV 油纸电容式变压器套管 · 直接载流",
+    "en": "145 / 170 kV OIP condenser transformer bushings · Bottom connected",
+    "standard": "OIP",
+    "pdf": "/catalog/transformer/SUCI_Transformer_and_Wall_Bushings_download.pdf",
+    "language": "en",
+    "media": [
+      {
+        "src": "/catalog/transformer/transformer-p16-1.webp",
+        "kind": "drawing"
+      }
+    ],
+    "columns": [
+      {
+        "zh": "型号",
+        "en": "Model"
+      },
+      {
+        "zh": "产品代号",
+        "en": "Product code"
+      },
+      {
+        "zh": "额定电压 (kV)",
+        "en": "Rated voltage (kV)"
+      },
+      {
+        "zh": "额定电流 (A)",
+        "en": "Rated current (A)"
+      },
+      {
+        "zh": "总长 L (mm)",
+        "en": "Total length L (mm)"
+      },
+      {
+        "zh": "公称爬距 (mm)",
+        "en": "Nominal creepage distance (mm)"
+      },
+      {
+        "zh": "瓷件 L1 (mm)",
+        "en": "Porcelain L1 (mm)"
+      },
+      {
+        "zh": "瓷件 D (mm)",
+        "en": "Porcelain D (mm)"
+      },
+      {
+        "zh": "浸油长度 L2 (mm)",
+        "en": "Length in oil L2 (mm)"
+      },
+      {
+        "zh": "CT 长度 L3 (mm)",
+        "en": "CT length L3 (mm)"
+      },
+      {
+        "zh": "安装法兰 L4 (mm)",
+        "en": "Mounting flange L4 (mm)"
+      },
+      {
+        "zh": "安装法兰 d (mm)",
+        "en": "Mounting flange d (mm)"
+      },
+      {
+        "zh": "安装法兰 a1 (mm)",
+        "en": "Mounting flange a1 (mm)"
+      },
+      {
+        "zh": "安装法兰 n1×d1 (mm)",
+        "en": "Mounting flange n1×d1 (mm)"
+      },
+      {
+        "zh": "安装法兰 R (mm)",
+        "en": "Mounting flange R (mm)"
+      },
+      {
+        "zh": "安装法兰 H (mm)",
+        "en": "Mounting flange H (mm)"
+      },
+      {
+        "zh": "接线端子 a2 (mm)",
+        "en": "Terminal a2 (mm)"
+      },
+      {
+        "zh": "接线端子 n2×d2 (mm)",
+        "en": "Terminal n2×d2 (mm)"
+      },
+      {
+        "zh": "接线端子 a3 (mm)",
+        "en": "Terminal a3 (mm)"
+      },
+      {
+        "zh": "接线端子 a4 (mm)",
+        "en": "Terminal a4 (mm)"
+      },
+      {
+        "zh": "油中最大直径 d4 (mm)",
+        "en": "Max. oil-side diameter d4 (mm)"
+      },
+      {
+        "zh": "均压球 L6 (mm)",
+        "en": "End shield L6 (mm)"
+      },
+      {
+        "zh": "均压球 d3 (mm)",
+        "en": "End shield d3 (mm)"
+      },
+      {
+        "zh": "均压球 d4 (mm)",
+        "en": "End shield d4 (mm)"
+      },
+      {
+        "zh": "油中端子厚度 (mm)",
+        "en": "Oil-side terminal thickness (mm)"
+      },
+      {
+        "zh": "油中接线端子 b1 (mm)",
+        "en": "Oil-side terminal b1 (mm)"
+      },
+      {
+        "zh": "油中接线端子 b2 (mm)",
+        "en": "Oil-side terminal b2 (mm)"
+      },
+      {
+        "zh": "油中接线端子 h1 (mm)",
+        "en": "Oil-side terminal h1 (mm)"
+      },
+      {
+        "zh": "油中接线端子 h2 (mm)",
+        "en": "Oil-side terminal h2 (mm)"
+      },
+      {
+        "zh": "油中接线端子 L7 (mm)",
+        "en": "Oil-side terminal L7 (mm)"
+      },
+      {
+        "zh": "油中接线端子 n3×d3 (mm)",
+        "en": "Oil-side terminal n3×d3 (mm)"
+      },
+      {
+        "zh": "油枕 d7 (mm)",
+        "en": "Conservator d7 (mm)"
+      },
+      {
+        "zh": "重量 (kg)",
+        "en": "Weight (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "records": [
+      {
+        "id": "transformer-60528-1",
+        "model": "BRDLW-170/4000-3",
+        "page": 16,
+        "values": [
+          "BRDLW-170/4000-3",
+          "60528.1",
+          "170",
+          "4000",
+          "3570",
+          "4675",
+          "1450",
+          "410",
+          "1270",
+          "450",
+          "150",
+          "500",
+          "450",
+          "6×φ24",
+          "140",
+          "18",
+          "60",
+          "6×φ18",
+          "125",
+          "180",
+          "252",
+          "350",
+          "300",
+          "200",
+          "t30",
+          "110",
+          "60",
+          "100",
+          "50",
+          "113",
+          "4×φ16",
+          "320",
+          "315"
+        ],
+        "aliases": [
+          "60528.1"
+        ]
+      },
+      {
+        "id": "transformer-60555",
+        "model": "RDLW-145/2500-4",
+        "page": 16,
+        "values": [
+          "RDLW-145/2500-4",
+          "60555",
+          "145",
+          "2500",
+          "3545",
+          "4675",
+          "1450",
+          "410",
+          "1270",
+          "550",
+          "150",
+          "450",
+          "400",
+          "8×φ24",
+          "140",
+          "18",
+          "60",
+          "4×φ18",
+          "120",
+          "120",
+          "252",
+          "250",
+          "260",
+          "185",
+          "t20",
+          "65",
+          "-",
+          "85",
+          "45",
+          "50",
+          "2×φ14",
+          "320",
+          "376"
+        ],
+        "aliases": [
+          "60555"
+        ]
+      }
+    ],
+    "note": {
+      "zh": "手册本页标题为 170 kV，代号 60555 的型号及电压栏为 145 kV。",
+      "en": "The page heading says 170 kV. Code 60555 is listed at 145 kV."
+    }
+  },
+  {
+    "id": "transformer-p17-1",
+    "zh": "252 kV 油纸电容式变压器套管 · 穿缆式",
+    "en": "252 kV OIP condenser transformer bushings · Draw lead",
+    "standard": "OIP",
+    "pdf": "/catalog/transformer/SUCI_Transformer_and_Wall_Bushings_download.pdf",
+    "language": "en",
+    "media": [
+      {
+        "src": "/catalog/transformer/transformer-p17-1.webp",
+        "kind": "drawing"
+      }
+    ],
+    "columns": [
+      {
+        "zh": "型号",
+        "en": "Model"
+      },
+      {
+        "zh": "产品代号",
+        "en": "Product code"
+      },
+      {
+        "zh": "额定电压 (kV)",
+        "en": "Rated voltage (kV)"
+      },
+      {
+        "zh": "额定电流 (A)",
+        "en": "Rated current (A)"
+      },
+      {
+        "zh": "总长 L (mm)",
+        "en": "Total length L (mm)"
+      },
+      {
+        "zh": "引线 L1 (mm)",
+        "en": "Draw lead L1 (mm)"
+      },
+      {
+        "zh": "公称爬距 (mm)",
+        "en": "Nominal creepage distance (mm)"
+      },
+      {
+        "zh": "瓷件 L2 (mm)",
+        "en": "Porcelain L2 (mm)"
+      },
+      {
+        "zh": "瓷件 D (mm)",
+        "en": "Porcelain D (mm)"
+      },
+      {
+        "zh": "浸油长度 L3 (mm)",
+        "en": "Length in oil L3 (mm)"
+      },
+      {
+        "zh": "CT 长度 L4 (mm)",
+        "en": "CT length L4 (mm)"
+      },
+      {
+        "zh": "安装法兰 L5 (mm)",
+        "en": "Mounting flange L5 (mm)"
+      },
+      {
+        "zh": "安装法兰 d (mm)",
+        "en": "Mounting flange d (mm)"
+      },
+      {
+        "zh": "安装法兰 a1 (mm)",
+        "en": "Mounting flange a1 (mm)"
+      },
+      {
+        "zh": "安装法兰 n1×d1 (mm)",
+        "en": "Mounting flange n1×d1 (mm)"
+      },
+      {
+        "zh": "安装法兰 R (mm)",
+        "en": "Mounting flange R (mm)"
+      },
+      {
+        "zh": "安装法兰 H (mm)",
+        "en": "Mounting flange H (mm)"
+      },
+      {
+        "zh": "接线端子 a2 (mm)",
+        "en": "Terminal a2 (mm)"
+      },
+      {
+        "zh": "接线端子 n2×d2 (mm)",
+        "en": "Terminal n2×d2 (mm)"
+      },
+      {
+        "zh": "接线端子 A21 (mm)",
+        "en": "Terminal A21 (mm)"
+      },
+      {
+        "zh": "接线端子 A22 (mm)",
+        "en": "Terminal A22 (mm)"
+      },
+      {
+        "zh": "均压球 L6 (mm)",
+        "en": "End shield L6 (mm)"
+      },
+      {
+        "zh": "均压球 d3 (mm)",
+        "en": "End shield d3 (mm)"
+      },
+      {
+        "zh": "均压球 d4 (mm)",
+        "en": "End shield d4 (mm)"
+      },
+      {
+        "zh": "导管 d5 (mm)",
+        "en": "Tube d5 (mm)"
+      },
+      {
+        "zh": "油中最大直径 d6 (mm)",
+        "en": "Max. oil-side diameter d6 (mm)"
+      },
+      {
+        "zh": "油枕 d7 (mm)",
+        "en": "Conservator d7 (mm)"
+      },
+      {
+        "zh": "引线接头 d8 (mm)",
+        "en": "Lead connector d8 (mm)"
+      },
+      {
+        "zh": "重量 (kg)",
+        "en": "Weight (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "records": [
+      {
+        "id": "transformer-60649l-3",
+        "model": "BRDL1W6-252/630-4",
+        "page": 17,
+        "values": [
+          "BRDL1W6-252/630-4",
+          "60649L.3",
+          "252",
+          "630",
+          "4510",
+          "4320",
+          "8593",
+          "2490",
+          "440",
+          "1220",
+          "430",
+          "260",
+          "550",
+          "500",
+          "12×φ24",
+          "165",
+          "25",
+          "40",
+          "4×φ14",
+          "80",
+          "80",
+          "250",
+          "260",
+          "173",
+          "55",
+          "265",
+          "320",
+          "32",
+          "578"
+        ],
+        "aliases": [
+          "60649L.3"
+        ]
+      },
+      {
+        "id": "transformer-60632l-3",
+        "model": "BRDL1W1-252/1250-4",
+        "page": 17,
+        "values": [
+          "BRDL1W1-252/1250-4",
+          "60632L.3",
+          "252",
+          "1250",
+          "4125",
+          "3885",
+          "8593",
+          "2170",
+          "440",
+          "1100",
+          "430",
+          "260",
+          "550",
+          "500",
+          "12×φ24",
+          "165",
+          "25",
+          "50",
+          "4×φ18",
+          "110",
+          "130",
+          "130",
+          "245",
+          "160",
+          "55",
+          "265",
+          "320",
+          "32",
+          "545"
+        ],
+        "aliases": [
+          "60632L.3"
+        ]
+      },
+      {
+        "id": "transformer-60618l-11",
+        "model": "BRDL2W1-252/630-4",
+        "page": 17,
+        "values": [
+          "BRDL2W1-252/630-4",
+          "60618L.11",
+          "252",
+          "630",
+          "4240",
+          "4000",
+          "8593",
+          "2170",
+          "440",
+          "1220",
+          "550",
+          "260",
+          "550",
+          "500",
+          "12×φ24",
+          "165",
+          "25",
+          "50",
+          "4×φ18",
+          "110",
+          "130",
+          "130",
+          "245",
+          "160",
+          "55",
+          "265",
+          "320",
+          "32",
+          "559"
+        ],
+        "aliases": [
+          "60618L.11"
+        ]
+      }
+    ],
+    "note": {
+      "zh": "如有爬电距离、互感器安装高度或端子镀层要求，请在询价时注明。",
+      "en": "Include any requirements for creepage distance, current transformer mounting height or terminal plating."
+    }
+  },
+  {
+    "id": "transformer-p18-1",
+    "zh": "252 kV 油纸电容式变压器套管 · 直接载流",
+    "en": "252 kV OIP condenser transformer bushings · Bottom connected",
+    "standard": "OIP",
+    "pdf": "/catalog/transformer/SUCI_Transformer_and_Wall_Bushings_download.pdf",
+    "language": "en",
+    "media": [
+      {
+        "src": "/catalog/transformer/transformer-p18-1.webp",
+        "kind": "drawing"
+      }
+    ],
+    "columns": [
+      {
+        "zh": "型号",
+        "en": "Model"
+      },
+      {
+        "zh": "产品代号",
+        "en": "Product code"
+      },
+      {
+        "zh": "额定电压 (kV)",
+        "en": "Rated voltage (kV)"
+      },
+      {
+        "zh": "额定电流 (A)",
+        "en": "Rated current (A)"
+      },
+      {
+        "zh": "总长 L (mm)",
+        "en": "Total length L (mm)"
+      },
+      {
+        "zh": "公称爬距 (mm)",
+        "en": "Nominal creepage distance (mm)"
+      },
+      {
+        "zh": "瓷件 L2 (mm)",
+        "en": "Porcelain L2 (mm)"
+      },
+      {
+        "zh": "瓷件 D (mm)",
+        "en": "Porcelain D (mm)"
+      },
+      {
+        "zh": "浸油长度 L3 (mm)",
+        "en": "Length in oil L3 (mm)"
+      },
+      {
+        "zh": "CT 长度 L4 (mm)",
+        "en": "CT length L4 (mm)"
+      },
+      {
+        "zh": "安装法兰 L5 (mm)",
+        "en": "Mounting flange L5 (mm)"
+      },
+      {
+        "zh": "安装法兰 d (mm)",
+        "en": "Mounting flange d (mm)"
+      },
+      {
+        "zh": "安装法兰 a1 (mm)",
+        "en": "Mounting flange a1 (mm)"
+      },
+      {
+        "zh": "安装法兰 n1×d1 (mm)",
+        "en": "Mounting flange n1×d1 (mm)"
+      },
+      {
+        "zh": "安装法兰 R (mm)",
+        "en": "Mounting flange R (mm)"
+      },
+      {
+        "zh": "安装法兰 H (mm)",
+        "en": "Mounting flange H (mm)"
+      },
+      {
+        "zh": "接线端子 a2 (mm)",
+        "en": "Terminal a2 (mm)"
+      },
+      {
+        "zh": "接线端子 n2×d2 (mm)",
+        "en": "Terminal n2×d2 (mm)"
+      },
+      {
+        "zh": "接线端子 A21 (mm)",
+        "en": "Terminal A21 (mm)"
+      },
+      {
+        "zh": "接线端子 A22 (mm)",
+        "en": "Terminal A22 (mm)"
+      },
+      {
+        "zh": "均压球 d3 (mm)",
+        "en": "End shield d3 (mm)"
+      },
+      {
+        "zh": "均压球 L6 (mm)",
+        "en": "End shield L6 (mm)"
+      },
+      {
+        "zh": "均压球 d7 (mm)",
+        "en": "End shield d7 (mm)"
+      },
+      {
+        "zh": "油中最大直径 d4 (mm)",
+        "en": "Max. oil-side diameter d4 (mm)"
+      },
+      {
+        "zh": "油中端子形式",
+        "en": "Oil-side terminal shape"
+      },
+      {
+        "zh": "厚度或对边 (mm)",
+        "en": "Thickness or width across flats (mm)"
+      },
+      {
+        "zh": "油中接线端子 b1 (mm)",
+        "en": "Oil-side terminal b1 (mm)"
+      },
+      {
+        "zh": "油中接线端子 b2 (mm)",
+        "en": "Oil-side terminal b2 (mm)"
+      },
+      {
+        "zh": "油中接线端子 h1 (mm)",
+        "en": "Oil-side terminal h1 (mm)"
+      },
+      {
+        "zh": "油中接线端子 L7 (mm)",
+        "en": "Oil-side terminal L7 (mm)"
+      },
+      {
+        "zh": "油中接线端子 h2 (mm)",
+        "en": "Oil-side terminal h2 (mm)"
+      },
+      {
+        "zh": "油中接线端子 n3×d3 (mm)",
+        "en": "Oil-side terminal n3×d3 (mm)"
+      },
+      {
+        "zh": "重量 (kg)",
+        "en": "Weight (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "records": [
+      {
+        "id": "transformer-60618h",
+        "model": "BRDLW-252/2500-4",
+        "page": 18,
+        "values": [
+          "BRDLW-252/2500-4",
+          "60618H",
+          "252",
+          "2500",
+          "4595",
+          "8593",
+          "2170",
+          "440",
+          "1380",
+          "550",
+          "260",
+          "550",
+          "500",
+          "12×φ24",
+          "165",
+          "25",
+          "50",
+          "6×φ18",
+          "110",
+          "180",
+          "260",
+          "270",
+          "173",
+          "265",
+          "Ⅰ",
+          "20",
+          "65",
+          "40",
+          "85",
+          "70",
+          "20",
+          "2×φ14",
+          "626"
+        ],
+        "aliases": [
+          "60618H"
+        ]
+      },
+      {
+        "id": "transformer-61620",
+        "model": "BRL2W-252/2500-4",
+        "page": 18,
+        "values": [
+          "BRL2W-252/2500-4",
+          "61620",
+          "252",
+          "2500",
+          "5030",
+          "8593",
+          "2320",
+          "440",
+          "1715",
+          "800",
+          "260",
+          "550",
+          "500",
+          "12×φ24",
+          "165",
+          "25",
+          "60",
+          "4×φ18",
+          "120",
+          "120",
+          "260",
+          "250",
+          "185",
+          "265",
+          "Ⅲ",
+          "78",
+          "-",
+          "-",
+          "60",
+          "95",
+          "20",
+          "6×M16",
+          "570"
+        ],
+        "aliases": [
+          "61620"
+        ]
+      }
+    ],
+    "note": {
+      "zh": "如有爬电距离、互感器安装高度或端子镀层要求，请在询价时注明。",
+      "en": "Include any requirements for creepage distance, current transformer mounting height or terminal plating."
+    }
+  },
+  {
+    "id": "transformer-p19-1",
+    "zh": "363 kV 油纸电容式变压器套管",
+    "en": "363 kV OIP condenser transformer bushings",
+    "standard": "OIP",
+    "pdf": "/catalog/transformer/SUCI_Transformer_and_Wall_Bushings_download.pdf",
+    "language": "en",
+    "media": [
+      {
+        "src": "/catalog/transformer/transformer-p19-1.webp",
+        "kind": "drawing"
+      }
+    ],
+    "columns": [
+      {
+        "zh": "型号",
+        "en": "Model"
+      },
+      {
+        "zh": "产品代号",
+        "en": "Product code"
+      },
+      {
+        "zh": "额定电压 (kV)",
+        "en": "Rated voltage (kV)"
+      },
+      {
+        "zh": "额定电流 (A)",
+        "en": "Rated current (A)"
+      },
+      {
+        "zh": "总长 L (mm)",
+        "en": "Total length L (mm)"
+      },
+      {
+        "zh": "引线 L1 (mm)",
+        "en": "Draw lead L1 (mm)"
+      },
+      {
+        "zh": "公称爬距 (mm)",
+        "en": "Nominal creepage distance (mm)"
+      },
+      {
+        "zh": "瓷件 L1 (mm)",
+        "en": "Porcelain L1 (mm)"
+      },
+      {
+        "zh": "瓷件 D (mm)",
+        "en": "Porcelain D (mm)"
+      },
+      {
+        "zh": "浸油长度 L3 (mm)",
+        "en": "Length in oil L3 (mm)"
+      },
+      {
+        "zh": "CT 长度 L4 (mm)",
+        "en": "CT length L4 (mm)"
+      },
+      {
+        "zh": "安装法兰 L5 (mm)",
+        "en": "Mounting flange L5 (mm)"
+      },
+      {
+        "zh": "安装法兰 d (mm)",
+        "en": "Mounting flange d (mm)"
+      },
+      {
+        "zh": "安装法兰 a1 (mm)",
+        "en": "Mounting flange a1 (mm)"
+      },
+      {
+        "zh": "安装法兰 n1×d1 (mm)",
+        "en": "Mounting flange n1×d1 (mm)"
+      },
+      {
+        "zh": "安装法兰 R (mm)",
+        "en": "Mounting flange R (mm)"
+      },
+      {
+        "zh": "安装法兰 H (mm)",
+        "en": "Mounting flange H (mm)"
+      },
+      {
+        "zh": "接线端子 a2 (mm)",
+        "en": "Terminal a2 (mm)"
+      },
+      {
+        "zh": "接线端子 n2×d2 (mm)",
+        "en": "Terminal n2×d2 (mm)"
+      },
+      {
+        "zh": "均压球 L6 (mm)",
+        "en": "End shield L6 (mm)"
+      },
+      {
+        "zh": "均压球 d3 (mm)",
+        "en": "End shield d3 (mm)"
+      },
+      {
+        "zh": "均压球 d4 (mm)",
+        "en": "End shield d4 (mm)"
+      },
+      {
+        "zh": "导管 d5 (mm)",
+        "en": "Tube d5 (mm)"
+      },
+      {
+        "zh": "油中最大直径 d4 (mm)",
+        "en": "Max. oil-side diameter d4 (mm)"
+      },
+      {
+        "zh": "油枕 d5 (mm)",
+        "en": "Conservator d5 (mm)"
+      },
+      {
+        "zh": "引线接头 d8 (mm)",
+        "en": "Lead connector d8 (mm)"
+      },
+      {
+        "zh": "重量 (kg)",
+        "en": "Weight (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "records": [
+      {
+        "id": "transformer-60760-5",
+        "model": "BRDL3W3-363/630-4",
+        "page": 19,
+        "values": [
+          "BRDL3W3-363/630-4",
+          "60760.5",
+          "363",
+          "630",
+          "6555",
+          "6180",
+          "12378",
+          "3720",
+          "490",
+          "1750",
+          "600",
+          "315",
+          "720",
+          "660",
+          "12×φ24",
+          "250",
+          "25",
+          "50",
+          "4×φ18",
+          "280",
+          "330",
+          "130",
+          "70",
+          "340",
+          "400",
+          "28",
+          "1145"
+        ],
+        "aliases": [
+          "60760.5"
+        ]
+      },
+      {
+        "id": "transformer-60760-21",
+        "model": "BRDL3W3-363/1250-4",
+        "page": 19,
+        "values": [
+          "BRDL3W3-363/1250-4",
+          "60760.21",
+          "363",
+          "1250",
+          "6625",
+          "6250",
+          "12378",
+          "3720",
+          "490",
+          "1820",
+          "600",
+          "315",
+          "720",
+          "660",
+          "12×φ24",
+          "250",
+          "25",
+          "50",
+          "4×φ18",
+          "350",
+          "350",
+          "200",
+          "70",
+          "340",
+          "400",
+          "46",
+          "1120"
+        ],
+        "aliases": [
+          "60760.21"
+        ]
+      }
+    ],
+    "note": {
+      "zh": "如有爬电距离、互感器安装高度或端子镀层要求，请在询价时注明。",
+      "en": "Include any requirements for creepage distance, current transformer mounting height or terminal plating."
+    }
+  },
+  {
+    "id": "transformer-p20-1",
+    "zh": "363 kV 油纸电容式变压器套管 · 均压环",
+    "en": "363 kV OIP condenser transformer bushings · Grading ring",
+    "standard": "OIP",
+    "pdf": "/catalog/transformer/SUCI_Transformer_and_Wall_Bushings_download.pdf",
+    "language": "en",
+    "media": [
+      {
+        "src": "/catalog/transformer/transformer-p20-1.webp",
+        "kind": "drawing"
+      }
+    ],
+    "columns": [
+      {
+        "zh": "型号",
+        "en": "Model"
+      },
+      {
+        "zh": "产品代号",
+        "en": "Product code"
+      },
+      {
+        "zh": "额定电压 (kV)",
+        "en": "Rated voltage (kV)"
+      },
+      {
+        "zh": "额定电流 (A)",
+        "en": "Rated current (A)"
+      },
+      {
+        "zh": "总长 L (mm)",
+        "en": "Total length L (mm)"
+      },
+      {
+        "zh": "引线 L1 (mm)",
+        "en": "Draw lead L1 (mm)"
+      },
+      {
+        "zh": "公称爬距 (mm)",
+        "en": "Nominal creepage distance (mm)"
+      },
+      {
+        "zh": "瓷件 L1 (mm)",
+        "en": "Porcelain L1 (mm)"
+      },
+      {
+        "zh": "瓷件 D (mm)",
+        "en": "Porcelain D (mm)"
+      },
+      {
+        "zh": "浸油长度 L3 (mm)",
+        "en": "Length in oil L3 (mm)"
+      },
+      {
+        "zh": "CT 长度 L4 (mm)",
+        "en": "CT length L4 (mm)"
+      },
+      {
+        "zh": "安装法兰 L5 (mm)",
+        "en": "Mounting flange L5 (mm)"
+      },
+      {
+        "zh": "安装法兰 d (mm)",
+        "en": "Mounting flange d (mm)"
+      },
+      {
+        "zh": "安装法兰 a1 (mm)",
+        "en": "Mounting flange a1 (mm)"
+      },
+      {
+        "zh": "安装法兰 n1×d1 (mm)",
+        "en": "Mounting flange n1×d1 (mm)"
+      },
+      {
+        "zh": "安装法兰 R (mm)",
+        "en": "Mounting flange R (mm)"
+      },
+      {
+        "zh": "安装法兰 H (mm)",
+        "en": "Mounting flange H (mm)"
+      },
+      {
+        "zh": "接线端子 a2 (mm)",
+        "en": "Terminal a2 (mm)"
+      },
+      {
+        "zh": "接线端子 n2×d2 (mm)",
+        "en": "Terminal n2×d2 (mm)"
+      },
+      {
+        "zh": "均压球 L6 (mm)",
+        "en": "End shield L6 (mm)"
+      },
+      {
+        "zh": "均压球 d3 (mm)",
+        "en": "End shield d3 (mm)"
+      },
+      {
+        "zh": "均压球 d4 (mm)",
+        "en": "End shield d4 (mm)"
+      },
+      {
+        "zh": "导管 d5 (mm)",
+        "en": "Tube d5 (mm)"
+      },
+      {
+        "zh": "油中最大直径 d6 (mm)",
+        "en": "Max. oil-side diameter d6 (mm)"
+      },
+      {
+        "zh": "油枕 d5 (mm)",
+        "en": "Conservator d5 (mm)"
+      },
+      {
+        "zh": "引线接头 d8 (mm)",
+        "en": "Lead connector d8 (mm)"
+      },
+      {
+        "zh": "均压环 L7 (mm)",
+        "en": "Grading ring L7 (mm)"
+      },
+      {
+        "zh": "均压环 d9 (mm)",
+        "en": "Grading ring d9 (mm)"
+      },
+      {
+        "zh": "重量 (kg)",
+        "en": "Weight (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "records": [
+      {
+        "id": "transformer-60767",
+        "model": "BRDLW-363/630-4",
+        "page": 20,
+        "values": [
+          "BRDLW-363/630-4",
+          "60767",
+          "363",
+          "630",
+          "7351",
+          "6831",
+          "15000",
+          "4386",
+          "490",
+          "1735",
+          "600",
+          "315",
+          "720",
+          "660",
+          "12×φ24",
+          "250",
+          "25",
+          "50",
+          "4×φ18",
+          "265",
+          "250",
+          "200",
+          "70",
+          "340",
+          "400",
+          "28",
+          "630",
+          "700",
+          "1310"
+        ],
+        "aliases": [
+          "60767"
+        ]
+      },
+      {
+        "id": "transformer-60765",
+        "model": "BRDL1W-363/1250-4",
+        "page": 20,
+        "values": [
+          "BRDL1W-363/1250-4",
+          "60765",
+          "363",
+          "1250",
+          "6605",
+          "6085",
+          "12378",
+          "3720",
+          "490",
+          "1655",
+          "520",
+          "315",
+          "720",
+          "660",
+          "12×φ24",
+          "250",
+          "25",
+          "50",
+          "4×φ18",
+          "265",
+          "250",
+          "200",
+          "70",
+          "340",
+          "400",
+          "46",
+          "630",
+          "700",
+          "1155"
+        ],
+        "aliases": [
+          "60765"
+        ]
+      },
+      {
+        "id": "transformer-60762-3",
+        "model": "BRDL4W-363/1250-4",
+        "page": 20,
+        "values": [
+          "BRDL4W-363/1250-4",
+          "60762.3",
+          "363",
+          "1250",
+          "6785",
+          "6265",
+          "12378",
+          "3720",
+          "490",
+          "1835",
+          "700",
+          "315",
+          "720",
+          "660",
+          "12×φ24",
+          "250",
+          "25",
+          "50",
+          "4×φ18",
+          "265",
+          "250",
+          "200",
+          "70",
+          "340",
+          "400",
+          "46",
+          "630",
+          "700",
+          "1145"
+        ],
+        "aliases": [
+          "60762.3"
+        ]
+      }
+    ],
+    "note": {
+      "zh": "如有爬电距离、互感器安装高度或端子镀层要求，请在询价时注明。",
+      "en": "Include any requirements for creepage distance, current transformer mounting height or terminal plating."
+    }
+  },
+  {
+    "id": "transformer-p20-2",
+    "zh": "550 kV 油纸电容式变压器套管 · 穿缆式",
+    "en": "550 kV OIP condenser transformer bushings · Draw lead",
+    "standard": "OIP",
+    "pdf": "/catalog/transformer/SUCI_Transformer_and_Wall_Bushings_download.pdf",
+    "language": "en",
+    "media": [
+      {
+        "src": "/catalog/transformer/transformer-p20-2.webp",
+        "kind": "drawing"
+      }
+    ],
+    "columns": [
+      {
+        "zh": "型号",
+        "en": "Model"
+      },
+      {
+        "zh": "产品代号",
+        "en": "Product code"
+      },
+      {
+        "zh": "额定电压 (kV)",
+        "en": "Rated voltage (kV)"
+      },
+      {
+        "zh": "额定电流 (A)",
+        "en": "Rated current (A)"
+      },
+      {
+        "zh": "总长 L (mm)",
+        "en": "Total length L (mm)"
+      },
+      {
+        "zh": "引线 L1 (mm)",
+        "en": "Draw lead L1 (mm)"
+      },
+      {
+        "zh": "公称爬距 (mm)",
+        "en": "Nominal creepage distance (mm)"
+      },
+      {
+        "zh": "瓷件 L1 (mm)",
+        "en": "Porcelain L1 (mm)"
+      },
+      {
+        "zh": "瓷件 D (mm)",
+        "en": "Porcelain D (mm)"
+      },
+      {
+        "zh": "浸油长度 L3 (mm)",
+        "en": "Length in oil L3 (mm)"
+      },
+      {
+        "zh": "CT 长度 L4 (mm)",
+        "en": "CT length L4 (mm)"
+      },
+      {
+        "zh": "安装法兰 L5 (mm)",
+        "en": "Mounting flange L5 (mm)"
+      },
+      {
+        "zh": "安装法兰 d (mm)",
+        "en": "Mounting flange d (mm)"
+      },
+      {
+        "zh": "安装法兰 a1 (mm)",
+        "en": "Mounting flange a1 (mm)"
+      },
+      {
+        "zh": "安装法兰 n1×d1 (mm)",
+        "en": "Mounting flange n1×d1 (mm)"
+      },
+      {
+        "zh": "安装法兰 R (mm)",
+        "en": "Mounting flange R (mm)"
+      },
+      {
+        "zh": "安装法兰 H (mm)",
+        "en": "Mounting flange H (mm)"
+      },
+      {
+        "zh": "接线端子 a2 (mm)",
+        "en": "Terminal a2 (mm)"
+      },
+      {
+        "zh": "接线端子 n2×d2 (mm)",
+        "en": "Terminal n2×d2 (mm)"
+      },
+      {
+        "zh": "均压球 L6 (mm)",
+        "en": "End shield L6 (mm)"
+      },
+      {
+        "zh": "均压球 d3 (mm)",
+        "en": "End shield d3 (mm)"
+      },
+      {
+        "zh": "均压球 d4 (mm)",
+        "en": "End shield d4 (mm)"
+      },
+      {
+        "zh": "导管 d5 (mm)",
+        "en": "Tube d5 (mm)"
+      },
+      {
+        "zh": "油中最大直径 d4 (mm)",
+        "en": "Max. oil-side diameter d4 (mm)"
+      },
+      {
+        "zh": "油枕 d5 (mm)",
+        "en": "Conservator d5 (mm)"
+      },
+      {
+        "zh": "引线接头 d8 (mm)",
+        "en": "Lead connector d8 (mm)"
+      },
+      {
+        "zh": "均压环 L7 (mm)",
+        "en": "Grading ring L7 (mm)"
+      },
+      {
+        "zh": "均压环 d9 (mm)",
+        "en": "Grading ring d9 (mm)"
+      },
+      {
+        "zh": "重量 (kg)",
+        "en": "Weight (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "records": [
+      {
+        "id": "transformer-60860",
+        "model": "BRDLW-550/1600-4",
+        "page": 20,
+        "values": [
+          "BRDLW-550/1600-4",
+          "60860",
+          "550",
+          "1600",
+          "8720",
+          "8120",
+          "18755",
+          "4950",
+          "560",
+          "2140",
+          "650",
+          "580",
+          "720",
+          "660",
+          "12×φ24",
+          "260",
+          "30",
+          "60",
+          "分裂4×φ18",
+          "280",
+          "330",
+          "230",
+          "70",
+          "400",
+          "500",
+          "46",
+          "710",
+          "800",
+          "1780"
+        ],
+        "aliases": [
+          "60860"
+        ],
+        "enValues": [
+          "BRDLW-550/1600-4",
+          "60860",
+          "550",
+          "1600",
+          "8720",
+          "8120",
+          "18755",
+          "4950",
+          "560",
+          "2140",
+          "650",
+          "580",
+          "720",
+          "660",
+          "12×φ24",
+          "260",
+          "30",
+          "60",
+          "Split 4×φ18",
+          "280",
+          "330",
+          "230",
+          "70",
+          "400",
+          "500",
+          "46",
+          "710",
+          "800",
+          "1780"
+        ]
+      },
+      {
+        "id": "transformer-60860-4",
+        "model": "BRDLW-550/1250-4",
+        "page": 20,
+        "values": [
+          "BRDLW-550/1250-4",
+          "60860.4",
+          "550",
+          "1250",
+          "8720",
+          "8120",
+          "18755",
+          "4950",
+          "560",
+          "2140",
+          "650",
+          "580",
+          "720",
+          "660",
+          "12×φ24",
+          "260",
+          "30",
+          "60",
+          "分裂4×φ18",
+          "280",
+          "330",
+          "230",
+          "70",
+          "400",
+          "500",
+          "46",
+          "710",
+          "800",
+          "1780"
+        ],
+        "aliases": [
+          "60860.4"
+        ],
+        "enValues": [
+          "BRDLW-550/1250-4",
+          "60860.4",
+          "550",
+          "1250",
+          "8720",
+          "8120",
+          "18755",
+          "4950",
+          "560",
+          "2140",
+          "650",
+          "580",
+          "720",
+          "660",
+          "12×φ24",
+          "260",
+          "30",
+          "60",
+          "Split 4×φ18",
+          "280",
+          "330",
+          "230",
+          "70",
+          "400",
+          "500",
+          "46",
+          "710",
+          "800",
+          "1780"
+        ]
+      }
+    ],
+    "note": {
+      "zh": "中英文标题电压不一致，按中文标题与表格保留 550 kV。",
+      "en": "The English heading differs. The Chinese heading and data table give 550 kV."
+    }
+  },
+  {
+    "id": "transformer-p21-1",
+    "zh": "550 kV 油纸电容式变压器套管 · 拉杆式 · 2500 / 5000 A",
+    "en": "550 kV OIP condenser transformer bushings · Draw rod · 2500 / 5000 A",
+    "standard": "OIP",
+    "pdf": "/catalog/transformer/SUCI_Transformer_and_Wall_Bushings_download.pdf",
+    "language": "en",
+    "media": [
+      {
+        "src": "/catalog/transformer/transformer-p21-1.webp",
+        "kind": "drawing"
+      }
+    ],
+    "columns": [
+      {
+        "zh": "型号",
+        "en": "Model"
+      },
+      {
+        "zh": "产品代号",
+        "en": "Product code"
+      },
+      {
+        "zh": "额定电压 (kV)",
+        "en": "Rated voltage (kV)"
+      },
+      {
+        "zh": "额定电流 (A)",
+        "en": "Rated current (A)"
+      },
+      {
+        "zh": "总长 L (mm)",
+        "en": "Total length L (mm)"
+      },
+      {
+        "zh": "公称爬距 (mm)",
+        "en": "Nominal creepage distance (mm)"
+      },
+      {
+        "zh": "瓷件 L2 (mm)",
+        "en": "Porcelain L2 (mm)"
+      },
+      {
+        "zh": "瓷件 D (mm)",
+        "en": "Porcelain D (mm)"
+      },
+      {
+        "zh": "浸油长度 L3 (mm)",
+        "en": "Length in oil L3 (mm)"
+      },
+      {
+        "zh": "CT 长度 L4 (mm)",
+        "en": "CT length L4 (mm)"
+      },
+      {
+        "zh": "安装法兰 L5 (mm)",
+        "en": "Mounting flange L5 (mm)"
+      },
+      {
+        "zh": "安装法兰 d (mm)",
+        "en": "Mounting flange d (mm)"
+      },
+      {
+        "zh": "安装法兰 a1 (mm)",
+        "en": "Mounting flange a1 (mm)"
+      },
+      {
+        "zh": "安装法兰 n1×d1 (mm)",
+        "en": "Mounting flange n1×d1 (mm)"
+      },
+      {
+        "zh": "安装法兰 R (mm)",
+        "en": "Mounting flange R (mm)"
+      },
+      {
+        "zh": "安装法兰 H (mm)",
+        "en": "Mounting flange H (mm)"
+      },
+      {
+        "zh": "接线端子图号",
+        "en": "Terminal drawing"
+      },
+      {
+        "zh": "接线端子 a2 (mm)",
+        "en": "Terminal a2 (mm)"
+      },
+      {
+        "zh": "接线端子 a3 (mm)",
+        "en": "Terminal a3 (mm)"
+      },
+      {
+        "zh": "接线端子 n2×d2 (mm)",
+        "en": "Terminal n2×d2 (mm)"
+      },
+      {
+        "zh": "油中接线端子图号",
+        "en": "Oil-side terminal drawing"
+      },
+      {
+        "zh": "油中接线端子 d7 (mm)",
+        "en": "Oil-side terminal d7 (mm)"
+      },
+      {
+        "zh": "油中接线端子 d8 (mm)",
+        "en": "Oil-side terminal d8 (mm)"
+      },
+      {
+        "zh": "油中接线端子 h (mm)",
+        "en": "Oil-side terminal h (mm)"
+      },
+      {
+        "zh": "油中接线端子 h1 (mm)",
+        "en": "Oil-side terminal h1 (mm)"
+      },
+      {
+        "zh": "油中接线端子 h2 (mm)",
+        "en": "Oil-side terminal h2 (mm)"
+      },
+      {
+        "zh": "油中接线端子 n3×d3 (mm)",
+        "en": "Oil-side terminal n3×d3 (mm)"
+      },
+      {
+        "zh": "均压球 L6 (mm)",
+        "en": "End shield L6 (mm)"
+      },
+      {
+        "zh": "均压球 d3 (mm)",
+        "en": "End shield d3 (mm)"
+      },
+      {
+        "zh": "均压球 d4 (mm)",
+        "en": "End shield d4 (mm)"
+      },
+      {
+        "zh": "油中最大直径 d6 (mm)",
+        "en": "Max. oil-side diameter d6 (mm)"
+      },
+      {
+        "zh": "油枕 d7 (mm)",
+        "en": "Conservator d7 (mm)"
+      },
+      {
+        "zh": "均压环 L7 (mm)",
+        "en": "Grading ring L7 (mm)"
+      },
+      {
+        "zh": "均压环 d9 (mm)",
+        "en": "Grading ring d9 (mm)"
+      },
+      {
+        "zh": "重量 (kg)",
+        "en": "Weight (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "records": [
+      {
+        "id": "transformer-60826-1",
+        "model": "BRDLW-550/5000-3",
+        "page": 21,
+        "values": [
+          "BRDLW-550/5000-3",
+          "60826.1",
+          "550",
+          "5000",
+          "8650",
+          "15125",
+          "4800",
+          "650",
+          "2280",
+          "650",
+          "245",
+          "720",
+          "660",
+          "16×φ24",
+          "270",
+          "30",
+          "Ⅱ",
+          "50",
+          "60",
+          "分裂9×φ18",
+          "Ⅲ",
+          "240",
+          "200",
+          "113",
+          "80",
+          "40",
+          "12×M12",
+          "400",
+          "420",
+          "300",
+          "490",
+          "500",
+          "710",
+          "800",
+          "1800"
+        ],
+        "aliases": [
+          "60826.1"
+        ],
+        "enValues": [
+          "BRDLW-550/5000-3",
+          "60826.1",
+          "550",
+          "5000",
+          "8650",
+          "15125",
+          "4800",
+          "650",
+          "2280",
+          "650",
+          "245",
+          "720",
+          "660",
+          "16×φ24",
+          "270",
+          "30",
+          "Ⅱ",
+          "50",
+          "60",
+          "Split 9×φ18",
+          "Ⅲ",
+          "240",
+          "200",
+          "113",
+          "80",
+          "40",
+          "12×M12",
+          "400",
+          "420",
+          "300",
+          "490",
+          "500",
+          "710",
+          "800",
+          "1800"
+        ]
+      },
+      {
+        "id": "transformer-60871",
+        "model": "BRDL1W-550/2500-4",
+        "page": 21,
+        "values": [
+          "BRDL1W-550/2500-4",
+          "60871",
+          "550",
+          "2500",
+          "9115",
+          "18755",
+          "4950",
+          "560",
+          "2410",
+          "950",
+          "580",
+          "720",
+          "660",
+          "12×φ24",
+          "260",
+          "30",
+          "Ⅰ",
+          "60",
+          "—",
+          "分裂4×φ18",
+          "Ⅳ",
+          "200",
+          "80",
+          "—",
+          "40",
+          "85",
+          "4×φ14",
+          "—",
+          "—",
+          "—",
+          "400",
+          "500",
+          "850",
+          "800",
+          "2020"
+        ],
+        "aliases": [
+          "60871"
+        ],
+        "enValues": [
+          "BRDL1W-550/2500-4",
+          "60871",
+          "550",
+          "2500",
+          "9115",
+          "18755",
+          "4950",
+          "560",
+          "2410",
+          "950",
+          "580",
+          "720",
+          "660",
+          "12×φ24",
+          "260",
+          "30",
+          "Ⅰ",
+          "60",
+          "—",
+          "Split 4×φ18",
+          "Ⅳ",
+          "200",
+          "80",
+          "—",
+          "40",
+          "85",
+          "4×φ14",
+          "—",
+          "—",
+          "—",
+          "400",
+          "500",
+          "850",
+          "800",
+          "2020"
+        ]
+      },
+      {
+        "id": "transformer-60872",
+        "model": "BRDL1W-550/2500-4",
+        "page": 21,
+        "values": [
+          "BRDL1W-550/2500-4",
+          "60872",
+          "550",
+          "2500",
+          "8765",
+          "18755",
+          "4950",
+          "560",
+          "2060",
+          "600",
+          "580",
+          "720",
+          "660",
+          "12×φ24",
+          "260",
+          "30",
+          "Ⅰ",
+          "60",
+          "—",
+          "分裂4×φ18",
+          "Ⅳ",
+          "200",
+          "80",
+          "—",
+          "40",
+          "85",
+          "4×φ14",
+          "—",
+          "—",
+          "—",
+          "400",
+          "500",
+          "850",
+          "800",
+          "2500"
+        ],
+        "aliases": [
+          "60872"
+        ],
+        "enValues": [
+          "BRDL1W-550/2500-4",
+          "60872",
+          "550",
+          "2500",
+          "8765",
+          "18755",
+          "4950",
+          "560",
+          "2060",
+          "600",
+          "580",
+          "720",
+          "660",
+          "12×φ24",
+          "260",
+          "30",
+          "Ⅰ",
+          "60",
+          "—",
+          "Split 4×φ18",
+          "Ⅳ",
+          "200",
+          "80",
+          "—",
+          "40",
+          "85",
+          "4×φ14",
+          "—",
+          "—",
+          "—",
+          "400",
+          "500",
+          "850",
+          "800",
+          "2500"
+        ]
+      }
+    ],
+    "note": {
+      "zh": "如有爬电距离、互感器安装高度或端子镀层要求，请在询价时注明。",
+      "en": "Include any requirements for creepage distance, current transformer mounting height or terminal plating."
+    }
+  },
+  {
+    "id": "transformer-p22-1",
+    "zh": "550 kV 油纸电容式变压器套管 · 穿杆式 · 1600 A",
+    "en": "550 kV OIP condenser transformer bushings · Draw rod · 1600 A",
+    "standard": "OIP",
+    "pdf": "/catalog/transformer/SUCI_Transformer_and_Wall_Bushings_download.pdf",
+    "language": "en",
+    "media": [
+      {
+        "src": "/catalog/transformer/transformer-p22-1.webp",
+        "kind": "drawing"
+      }
+    ],
+    "columns": [
+      {
+        "zh": "型号",
+        "en": "Model"
+      },
+      {
+        "zh": "产品代号",
+        "en": "Product code"
+      },
+      {
+        "zh": "额定电压 (kV)",
+        "en": "Rated voltage (kV)"
+      },
+      {
+        "zh": "额定电流 (A)",
+        "en": "Rated current (A)"
+      },
+      {
+        "zh": "总长 L (mm)",
+        "en": "Total length L (mm)"
+      },
+      {
+        "zh": "公称爬距 (mm)",
+        "en": "Nominal creepage distance (mm)"
+      },
+      {
+        "zh": "瓷件 L2 (mm)",
+        "en": "Porcelain L2 (mm)"
+      },
+      {
+        "zh": "瓷件 D (mm)",
+        "en": "Porcelain D (mm)"
+      },
+      {
+        "zh": "浸油长度 L3 (mm)",
+        "en": "Length in oil L3 (mm)"
+      },
+      {
+        "zh": "CT 长度 L4 (mm)",
+        "en": "CT length L4 (mm)"
+      },
+      {
+        "zh": "安装法兰 L5 (mm)",
+        "en": "Mounting flange L5 (mm)"
+      },
+      {
+        "zh": "安装法兰 d (mm)",
+        "en": "Mounting flange d (mm)"
+      },
+      {
+        "zh": "安装法兰 a1 (mm)",
+        "en": "Mounting flange a1 (mm)"
+      },
+      {
+        "zh": "安装法兰 n1×d1 (mm)",
+        "en": "Mounting flange n1×d1 (mm)"
+      },
+      {
+        "zh": "安装法兰 R (mm)",
+        "en": "Mounting flange R (mm)"
+      },
+      {
+        "zh": "安装法兰 H (mm)",
+        "en": "Mounting flange H (mm)"
+      },
+      {
+        "zh": "接线端子 a2 (mm)",
+        "en": "Terminal a2 (mm)"
+      },
+      {
+        "zh": "接线端子 n2×d2 (mm)",
+        "en": "Terminal n2×d2 (mm)"
+      },
+      {
+        "zh": "均压球 L6 (mm)",
+        "en": "End shield L6 (mm)"
+      },
+      {
+        "zh": "均压球 d3 (mm)",
+        "en": "End shield d3 (mm)"
+      },
+      {
+        "zh": "均压球 d4 (mm)",
+        "en": "End shield d4 (mm)"
+      },
+      {
+        "zh": "油中最大直径 d6 (mm)",
+        "en": "Max. oil-side diameter d6 (mm)"
+      },
+      {
+        "zh": "油中端子厚度 (mm)",
+        "en": "Oil-side terminal thickness (mm)"
+      },
+      {
+        "zh": "油中接线端子 b1 (mm)",
+        "en": "Oil-side terminal b1 (mm)"
+      },
+      {
+        "zh": "油中接线端子 b2 (mm)",
+        "en": "Oil-side terminal b2 (mm)"
+      },
+      {
+        "zh": "油中接线端子 h1 (mm)",
+        "en": "Oil-side terminal h1 (mm)"
+      },
+      {
+        "zh": "油中接线端子 L7 (mm)",
+        "en": "Oil-side terminal L7 (mm)"
+      },
+      {
+        "zh": "油中接线端子 h2 (mm)",
+        "en": "Oil-side terminal h2 (mm)"
+      },
+      {
+        "zh": "油中接线端子 n3×d3 (mm)",
+        "en": "Oil-side terminal n3×d3 (mm)"
+      },
+      {
+        "zh": "油枕 d7 (mm)",
+        "en": "Conservator d7 (mm)"
+      },
+      {
+        "zh": "均压环 L7 (mm)",
+        "en": "Grading ring L7 (mm)"
+      },
+      {
+        "zh": "均压环 d9 (mm)",
+        "en": "Grading ring d9 (mm)"
+      },
+      {
+        "zh": "重量 (kg)",
+        "en": "Weight (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "records": [
+      {
+        "id": "transformer-60818-5",
+        "model": "BRDLW-550/1600-4",
+        "page": 22,
+        "values": [
+          "BRDLW-550/1600-4",
+          "60818.5",
+          "550",
+          "1600",
+          "8880",
+          "18755",
+          "5310",
+          "650",
+          "2285",
+          "650",
+          "245",
+          "720",
+          "660",
+          "16×φ24",
+          "270",
+          "30",
+          "60",
+          "分裂4×φ18",
+          "420",
+          "350",
+          "230",
+          "490",
+          "18",
+          "50",
+          "45",
+          "85",
+          "195",
+          "20",
+          "2×φ14",
+          "500",
+          "710",
+          "800",
+          "2300"
+        ],
+        "aliases": [
+          "60818.5"
+        ],
+        "enValues": [
+          "BRDLW-550/1600-4",
+          "60818.5",
+          "550",
+          "1600",
+          "8880",
+          "18755",
+          "5310",
+          "650",
+          "2285",
+          "650",
+          "245",
+          "720",
+          "660",
+          "16×φ24",
+          "270",
+          "30",
+          "60",
+          "Split 4×φ18",
+          "420",
+          "350",
+          "230",
+          "490",
+          "18",
+          "50",
+          "45",
+          "85",
+          "195",
+          "20",
+          "2×φ14",
+          "500",
+          "710",
+          "800",
+          "2300"
+        ]
+      },
+      {
+        "id": "transformer-60822-8",
+        "model": "BRDLW2-550/1600-3",
+        "page": 22,
+        "values": [
+          "BRDLW2-550/1600-3",
+          "60822.8",
+          "550",
+          "1600",
+          "8460",
+          "15125",
+          "4800",
+          "650",
+          "2070",
+          "550",
+          "575",
+          "720",
+          "660",
+          "12×φ24",
+          "260",
+          "30",
+          "50",
+          "分裂4×φ18",
+          "280",
+          "350",
+          "225",
+          "430",
+          "20",
+          "45",
+          "40",
+          "95",
+          "100",
+          "20",
+          "2×φ14",
+          "500",
+          "710",
+          "800",
+          "1950"
+        ],
+        "aliases": [
+          "60822.8"
+        ],
+        "enValues": [
+          "BRDLW2-550/1600-3",
+          "60822.8",
+          "550",
+          "1600",
+          "8460",
+          "15125",
+          "4800",
+          "650",
+          "2070",
+          "550",
+          "575",
+          "720",
+          "660",
+          "12×φ24",
+          "260",
+          "30",
+          "50",
+          "Split 4×φ18",
+          "280",
+          "350",
+          "225",
+          "430",
+          "20",
+          "45",
+          "40",
+          "95",
+          "100",
+          "20",
+          "2×φ14",
+          "500",
+          "710",
+          "800",
+          "1950"
+        ]
+      },
+      {
+        "id": "transformer-60860-3",
+        "model": "BRDLW-550/1600-4",
+        "page": 22,
+        "values": [
+          "BRDLW-550/1600-4",
+          "60860.3",
+          "550",
+          "1600",
+          "8860",
+          "18755",
+          "4950",
+          "560",
+          "2280",
+          "650",
+          "580",
+          "720",
+          "660",
+          "12×φ24",
+          "260",
+          "30",
+          "60",
+          "分裂4×φ18",
+          "420",
+          "350",
+          "230",
+          "400",
+          "18",
+          "50",
+          "45",
+          "85",
+          "215",
+          "20",
+          "2×φ14",
+          "500",
+          "710",
+          "800",
+          "1940"
+        ],
+        "aliases": [
+          "60860.3"
+        ],
+        "enValues": [
+          "BRDLW-550/1600-4",
+          "60860.3",
+          "550",
+          "1600",
+          "8860",
+          "18755",
+          "4950",
+          "560",
+          "2280",
+          "650",
+          "580",
+          "720",
+          "660",
+          "12×φ24",
+          "260",
+          "30",
+          "60",
+          "Split 4×φ18",
+          "420",
+          "350",
+          "230",
+          "400",
+          "18",
+          "50",
+          "45",
+          "85",
+          "215",
+          "20",
+          "2×φ14",
+          "500",
+          "710",
+          "800",
+          "1940"
+        ]
+      }
+    ],
+    "note": {
+      "zh": "如有爬电距离、互感器安装高度或端子镀层要求，请在询价时注明。",
+      "en": "Include any requirements for creepage distance, current transformer mounting height or terminal plating."
+    }
+  },
+  {
+    "id": "transformer-p23-1",
+    "zh": "800 kV 油纸电容式变压器套管",
+    "en": "800 kV OIP condenser transformer bushings",
+    "standard": "OIP",
+    "pdf": "/catalog/transformer/SUCI_Transformer_and_Wall_Bushings_download.pdf",
+    "language": "en",
+    "media": [
+      {
+        "src": "/catalog/transformer/transformer-p23-1.webp",
+        "kind": "drawing"
+      }
+    ],
+    "columns": [
+      {
+        "zh": "型号",
+        "en": "Model"
+      },
+      {
+        "zh": "产品代号",
+        "en": "Product code"
+      },
+      {
+        "zh": "额定电压 (kV)",
+        "en": "Rated voltage (kV)"
+      },
+      {
+        "zh": "额定电流 (A)",
+        "en": "Rated current (A)"
+      },
+      {
+        "zh": "总长 L (mm)",
+        "en": "Total length L (mm)"
+      },
+      {
+        "zh": "公称爬距 (mm)",
+        "en": "Nominal creepage distance (mm)"
+      },
+      {
+        "zh": "瓷件 L2 (mm)",
+        "en": "Porcelain L2 (mm)"
+      },
+      {
+        "zh": "瓷件 D (mm)",
+        "en": "Porcelain D (mm)"
+      },
+      {
+        "zh": "浸油长度 L3 (mm)",
+        "en": "Length in oil L3 (mm)"
+      },
+      {
+        "zh": "CT 长度 L4 (mm)",
+        "en": "CT length L4 (mm)"
+      },
+      {
+        "zh": "安装法兰 L5 (mm)",
+        "en": "Mounting flange L5 (mm)"
+      },
+      {
+        "zh": "安装法兰 d (mm)",
+        "en": "Mounting flange d (mm)"
+      },
+      {
+        "zh": "安装法兰 a1 (mm)",
+        "en": "Mounting flange a1 (mm)"
+      },
+      {
+        "zh": "安装法兰 n1×d1 (mm)",
+        "en": "Mounting flange n1×d1 (mm)"
+      },
+      {
+        "zh": "安装法兰 R (mm)",
+        "en": "Mounting flange R (mm)"
+      },
+      {
+        "zh": "安装法兰 H (mm)",
+        "en": "Mounting flange H (mm)"
+      },
+      {
+        "zh": "接线端子 a2 (mm)",
+        "en": "Terminal a2 (mm)"
+      },
+      {
+        "zh": "接线端子 n2×d2 (mm)",
+        "en": "Terminal n2×d2 (mm)"
+      },
+      {
+        "zh": "油中最大直径 d4 (mm)",
+        "en": "Max. oil-side diameter d4 (mm)"
+      },
+      {
+        "zh": "油枕 d5 (mm)",
+        "en": "Conservator d5 (mm)"
+      },
+      {
+        "zh": "均压环 L6 (mm)",
+        "en": "Grading ring L6 (mm)"
+      },
+      {
+        "zh": "均压环 d6 (mm)",
+        "en": "Grading ring d6 (mm)"
+      },
+      {
+        "zh": "油中接线端子图号",
+        "en": "Oil-side terminal drawing"
+      },
+      {
+        "zh": "厚度或对边 (mm)",
+        "en": "Thickness or width across flats (mm)"
+      },
+      {
+        "zh": "油中接线端子 h (mm)",
+        "en": "Oil-side terminal h (mm)"
+      },
+      {
+        "zh": "油中接线端子 h1 (mm)",
+        "en": "Oil-side terminal h1 (mm)"
+      },
+      {
+        "zh": "油中接线端子 h2 (mm)",
+        "en": "Oil-side terminal h2 (mm)"
+      },
+      {
+        "zh": "油中接线端子 b2 (mm)",
+        "en": "Oil-side terminal b2 (mm)"
+      },
+      {
+        "zh": "油中接线端子 h4 (mm)",
+        "en": "Oil-side terminal h4 (mm)"
+      },
+      {
+        "zh": "油中接线端子 n3×d3 (mm)",
+        "en": "Oil-side terminal n3×d3 (mm)"
+      },
+      {
+        "zh": "重量 (kg)",
+        "en": "Weight (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "records": [
+      {
+        "id": "transformer-60903-4",
+        "model": "BRDLW-800/2500-3",
+        "page": 23,
+        "values": [
+          "BRDLW-800/2500-3",
+          "60903.4",
+          "800",
+          "2500",
+          "10700",
+          "24000",
+          "6935",
+          "720",
+          "2020",
+          "640",
+          "325",
+          "780",
+          "711",
+          "12×φ32",
+          "290",
+          "30",
+          "50",
+          "4×φ18",
+          "528",
+          "700",
+          "1000",
+          "1200",
+          "Ⅰ",
+          "88",
+          "—",
+          "50",
+          "15",
+          "-",
+          "65",
+          "6×M12",
+          "4258"
+        ],
+        "aliases": [
+          "60903.4"
+        ]
+      },
+      {
+        "id": "transformer-60912",
+        "model": "BRDLW-800/2500-4",
+        "page": 23,
+        "values": [
+          "BRDLW-800/2500-4",
+          "60912",
+          "800",
+          "2500",
+          "12330",
+          "29760",
+          "8500",
+          "745",
+          "2075",
+          "640",
+          "325",
+          "780",
+          "711",
+          "12×φ32",
+          "290",
+          "30",
+          "60",
+          "4×φ18",
+          "528",
+          "700",
+          "1000",
+          "1200",
+          "Ⅱ",
+          "30",
+          "60",
+          "100",
+          "20",
+          "40",
+          "-",
+          "2×φ13",
+          "4600"
+        ],
+        "aliases": [
+          "60912"
+        ]
+      }
+    ],
+    "note": {
+      "zh": "中英文标题电压不一致，按中文标题与表格保留 800 kV。",
+      "en": "The English heading says 880 kV. The Chinese heading and data table both give 800 kV."
+    }
+  },
+  {
+    "id": "transformer-p24-1",
+    "zh": "1100 kV 油纸电容式变压器套管",
+    "en": "1100 kV OIP condenser transformer bushings",
+    "standard": "OIP",
+    "pdf": "/catalog/transformer/SUCI_Transformer_and_Wall_Bushings_download.pdf",
+    "language": "en",
+    "media": [
+      {
+        "src": "/catalog/transformer/transformer-p24-1.webp",
+        "kind": "drawing"
+      }
+    ],
+    "columns": [
+      {
+        "zh": "型号",
+        "en": "Model"
+      },
+      {
+        "zh": "产品代号",
+        "en": "Product code"
+      },
+      {
+        "zh": "额定电压 (kV)",
+        "en": "Rated voltage (kV)"
+      },
+      {
+        "zh": "额定电流 (A)",
+        "en": "Rated current (A)"
+      },
+      {
+        "zh": "总长 L (mm)",
+        "en": "Total length L (mm)"
+      },
+      {
+        "zh": "无均压环总长 L1 (mm)",
+        "en": "Length without ring L1 (mm)"
+      },
+      {
+        "zh": "公称爬距 (mm)",
+        "en": "Nominal creepage distance (mm)"
+      },
+      {
+        "zh": "瓷件 L2 (mm)",
+        "en": "Porcelain L2 (mm)"
+      },
+      {
+        "zh": "瓷件 D (mm)",
+        "en": "Porcelain D (mm)"
+      },
+      {
+        "zh": "浸油长度 L3 (mm)",
+        "en": "Length in oil L3 (mm)"
+      },
+      {
+        "zh": "CT 长度 L4 (mm)",
+        "en": "CT length L4 (mm)"
+      },
+      {
+        "zh": "安装法兰 L5 (mm)",
+        "en": "Mounting flange L5 (mm)"
+      },
+      {
+        "zh": "安装法兰 d (mm)",
+        "en": "Mounting flange d (mm)"
+      },
+      {
+        "zh": "安装法兰 a1 (mm)",
+        "en": "Mounting flange a1 (mm)"
+      },
+      {
+        "zh": "安装法兰 n1×d1 (mm)",
+        "en": "Mounting flange n1×d1 (mm)"
+      },
+      {
+        "zh": "安装法兰 R (mm)",
+        "en": "Mounting flange R (mm)"
+      },
+      {
+        "zh": "安装法兰 H (mm)",
+        "en": "Mounting flange H (mm)"
+      },
+      {
+        "zh": "接线端子 a2 (mm)",
+        "en": "Terminal a2 (mm)"
+      },
+      {
+        "zh": "接线端子 n2×d2 (mm)",
+        "en": "Terminal n2×d2 (mm)"
+      },
+      {
+        "zh": "油中最大直径 d4 (mm)",
+        "en": "Max. oil-side diameter d4 (mm)"
+      },
+      {
+        "zh": "油枕 d5 (mm)",
+        "en": "Conservator d5 (mm)"
+      },
+      {
+        "zh": "均压环 L6 (mm)",
+        "en": "Grading ring L6 (mm)"
+      },
+      {
+        "zh": "均压环 d6 (mm)",
+        "en": "Grading ring d6 (mm)"
+      },
+      {
+        "zh": "油中接线端子 d7 (mm)",
+        "en": "Oil-side terminal d7 (mm)"
+      },
+      {
+        "zh": "油中接线端子 d8 (mm)",
+        "en": "Oil-side terminal d8 (mm)"
+      },
+      {
+        "zh": "油中端子形式",
+        "en": "Oil-side terminal shape"
+      },
+      {
+        "zh": "油中接线端子 h (mm)",
+        "en": "Oil-side terminal h (mm)"
+      },
+      {
+        "zh": "油中接线端子 b1 (mm)",
+        "en": "Oil-side terminal b1 (mm)"
+      },
+      {
+        "zh": "油中接线端子 h1 (mm)",
+        "en": "Oil-side terminal h1 (mm)"
+      },
+      {
+        "zh": "油中接线端子 h2 (mm)",
+        "en": "Oil-side terminal h2 (mm)"
+      },
+      {
+        "zh": "油中接线端子 h4 (mm)",
+        "en": "Oil-side terminal h4 (mm)"
+      },
+      {
+        "zh": "油中接线端子 n3×d3 (mm)",
+        "en": "Oil-side terminal n3×d3 (mm)"
+      },
+      {
+        "zh": "重量 (kg)",
+        "en": "Weight (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "records": [
+      {
+        "id": "transformer-60003-2",
+        "model": "BRDL1W-1100/2500-3",
+        "page": 24,
+        "values": [
+          "BRDL1W-1100/2500-3",
+          "60003.2",
+          "1100",
+          "2500",
+          "-",
+          "13950",
+          "33000",
+          "9630",
+          "820",
+          "2443",
+          "505",
+          "500",
+          "1000",
+          "930",
+          "20×φ32",
+          "350",
+          "40",
+          "60",
+          "4×φ18",
+          "640",
+          "700",
+          "1300",
+          "1300",
+          "185",
+          "265",
+          "四面体",
+          "60",
+          "46",
+          "43",
+          "19",
+          "58",
+          "4×M12",
+          "6750"
+        ],
+        "aliases": [
+          "60003.2"
+        ],
+        "enValues": [
+          "BRDL1W-1100/2500-3",
+          "60003.2",
+          "1100",
+          "2500",
+          "-",
+          "13950",
+          "33000",
+          "9630",
+          "820",
+          "2443",
+          "505",
+          "500",
+          "1000",
+          "930",
+          "20×φ32",
+          "350",
+          "40",
+          "60",
+          "4×φ18",
+          "640",
+          "700",
+          "1300",
+          "1300",
+          "185",
+          "265",
+          "Four-sided",
+          "60",
+          "46",
+          "43",
+          "19",
+          "58",
+          "4×M12",
+          "6750"
+        ]
+      }
+    ],
+    "note": {
+      "zh": "如有爬电距离、互感器安装高度或端子镀层要求，请在询价时注明。",
+      "en": "Include any requirements for creepage distance, current transformer mounting height or terminal plating."
+    }
+  },
+  {
+    "id": "transformer-p27-1",
+    "zh": "126 / 145 / 252 kV 油–油电容式变压器套管",
+    "en": "126 / 145 / 252 kV Oil-to-oil OIP transformer bushings",
+    "standard": "OIP",
+    "pdf": "/catalog/transformer/SUCI_Transformer_and_Wall_Bushings_download.pdf",
+    "language": "en",
+    "media": [
+      {
+        "src": "/catalog/transformer/transformer-p27-1.webp",
+        "kind": "drawing"
+      }
+    ],
+    "columns": [
+      {
+        "zh": "型号",
+        "en": "Model"
+      },
+      {
+        "zh": "产品代号",
+        "en": "Product code"
+      },
+      {
+        "zh": "额定电压 (kV)",
+        "en": "Rated voltage (kV)"
+      },
+      {
+        "zh": "额定电流 (A)",
+        "en": "Rated current (A)"
+      },
+      {
+        "zh": "总长 L (mm)",
+        "en": "Total length L (mm)"
+      },
+      {
+        "zh": "引线 L1 (mm)",
+        "en": "Draw lead L1 (mm)"
+      },
+      {
+        "zh": "瓷件 L2 (mm)",
+        "en": "Porcelain L2 (mm)"
+      },
+      {
+        "zh": "瓷件 D (mm)",
+        "en": "Porcelain D (mm)"
+      },
+      {
+        "zh": "浸油长度 L3 (mm)",
+        "en": "Length in oil L3 (mm)"
+      },
+      {
+        "zh": "CT 长度 L4 (mm)",
+        "en": "CT length L4 (mm)"
+      },
+      {
+        "zh": "安装法兰 d (mm)",
+        "en": "Mounting flange d (mm)"
+      },
+      {
+        "zh": "安装法兰 a1 (mm)",
+        "en": "Mounting flange a1 (mm)"
+      },
+      {
+        "zh": "安装法兰孔数 n1",
+        "en": "Flange hole count n1"
+      },
+      {
+        "zh": "安装法兰孔径 d1 (mm)",
+        "en": "Flange hole diameter d1 (mm)"
+      },
+      {
+        "zh": "安装法兰 R (mm)",
+        "en": "Mounting flange R (mm)"
+      },
+      {
+        "zh": "均压球 d2 (mm)",
+        "en": "End shield d2 (mm)"
+      },
+      {
+        "zh": "均压球 d3 (mm)",
+        "en": "End shield d3 (mm)"
+      },
+      {
+        "zh": "均压球 L5 (mm)",
+        "en": "End shield L5 (mm)"
+      },
+      {
+        "zh": "导管 d4 (mm)",
+        "en": "Tube d4 (mm)"
+      },
+      {
+        "zh": "引线接头 d5 (mm)",
+        "en": "Lead connector d5 (mm)"
+      },
+      {
+        "zh": "接线端子 d6 (mm)",
+        "en": "Terminal d6 (mm)"
+      },
+      {
+        "zh": "接线端子 L6 (mm)",
+        "en": "Terminal L6 (mm)"
+      },
+      {
+        "zh": "接线端子 a2 (mm)",
+        "en": "Terminal a2 (mm)"
+      },
+      {
+        "zh": "接线端子孔数 n2",
+        "en": "Terminal hole count n2"
+      },
+      {
+        "zh": "接线端子 d7 (mm)",
+        "en": "Terminal d7 (mm)"
+      },
+      {
+        "zh": "均压罩 d8 (mm)",
+        "en": "Shield d8 (mm)"
+      },
+      {
+        "zh": "均压罩 d9 (mm)",
+        "en": "Shield d9 (mm)"
+      },
+      {
+        "zh": "重量 (kg)",
+        "en": "Weight (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "records": [
+      {
+        "id": "transformer-230",
+        "model": "BRQ1-126/630",
+        "page": 27,
+        "values": [
+          "BRQ1-126/630",
+          "230",
+          "126",
+          "630",
+          "1250",
+          "1040",
+          "350",
+          "196",
+          "450",
+          "40",
+          "400",
+          "350",
+          "6",
+          "18",
+          "110",
+          "120",
+          "65",
+          "60",
+          "38",
+          "28",
+          "φ30",
+          "70",
+          "-",
+          "-",
+          "-",
+          "110",
+          "180",
+          "55"
+        ],
+        "aliases": [
+          "230"
+        ]
+      },
+      {
+        "id": "transformer-262",
+        "model": "BRQL-126/630",
+        "page": 27,
+        "values": [
+          "BRQL-126/630",
+          "262",
+          "126",
+          "630",
+          "1755",
+          "1510",
+          "500",
+          "232",
+          "770",
+          "200",
+          "400",
+          "350",
+          "6",
+          "24",
+          "130",
+          "160",
+          "90",
+          "80",
+          "48",
+          "40",
+          "80",
+          "80",
+          "40",
+          "4",
+          "14",
+          "120",
+          "180",
+          "116"
+        ],
+        "aliases": [
+          "262"
+        ]
+      },
+      {
+        "id": "transformer-290",
+        "model": "BRQL3-126/630",
+        "page": 27,
+        "values": [
+          "BRQL3-126/630",
+          "290",
+          "126",
+          "630",
+          "1740",
+          "1570",
+          "350",
+          "196",
+          "970",
+          "560",
+          "400",
+          "350",
+          "6",
+          "24",
+          "110",
+          "120",
+          "65",
+          "60",
+          "38",
+          "28",
+          "φ30",
+          "70",
+          "-",
+          "-",
+          "-",
+          "90",
+          "180",
+          "89"
+        ],
+        "aliases": [
+          "290"
+        ]
+      },
+      {
+        "id": "transformer-250",
+        "model": "BRQL3-126/1250",
+        "page": 27,
+        "values": [
+          "BRQL3-126/1250",
+          "250",
+          "126",
+          "1250",
+          "1995",
+          "1870",
+          "500",
+          "232",
+          "500",
+          "1070",
+          "400",
+          "350",
+          "6",
+          "24",
+          "130",
+          "160",
+          "90",
+          "80",
+          "48",
+          "40",
+          "φ42",
+          "80",
+          "-",
+          "-",
+          "-",
+          "120",
+          "180",
+          "112"
+        ],
+        "aliases": [
+          "250"
+        ]
+      },
+      {
+        "id": "transformer-261",
+        "model": "BRQL3-145/1250",
+        "page": 27,
+        "values": [
+          "BRQL3-145/1250",
+          "261",
+          "145",
+          "1250",
+          "2045",
+          "1810",
+          "500",
+          "232",
+          "1070",
+          "500",
+          "400",
+          "350",
+          "6",
+          "24",
+          "130",
+          "160",
+          "90",
+          "80",
+          "48",
+          "40",
+          "100",
+          "100",
+          "50",
+          "4",
+          "18",
+          "120",
+          "180",
+          "123"
+        ],
+        "aliases": [
+          "261"
+        ]
+      },
+      {
+        "id": "transformer-62602",
+        "model": "BRDQL-252/1250",
+        "page": 27,
+        "values": [
+          "BRDQL-252/1250",
+          "62602",
+          "252",
+          "1250",
+          "2340",
+          "2120",
+          "570",
+          "265",
+          "1100",
+          "430",
+          "550",
+          "500",
+          "12",
+          "19",
+          "165",
+          "245",
+          "160",
+          "130",
+          "48",
+          "40",
+          "40",
+          "80",
+          "40",
+          "2",
+          "14",
+          "136",
+          "210",
+          "150"
+        ],
+        "aliases": [
+          "62602"
+        ]
+      }
+    ],
+    "note": {
+      "zh": "如有爬电距离、互感器安装高度或端子镀层要求，请在询价时注明。",
+      "en": "Include any requirements for creepage distance, current transformer mounting height or terminal plating."
+    }
+  },
+  {
+    "id": "transformer-p28-1",
+    "zh": "72.5 / 126 / 145 kV 油–油电容式变压器套管",
+    "en": "72.5 / 126 / 145 kV Oil-to-oil OIP transformer bushings",
+    "standard": "OIP",
+    "pdf": "/catalog/transformer/SUCI_Transformer_and_Wall_Bushings_download.pdf",
+    "language": "en",
+    "media": [
+      {
+        "src": "/catalog/transformer/transformer-p28-1.webp",
+        "kind": "drawing"
+      }
+    ],
+    "columns": [
+      {
+        "zh": "型号",
+        "en": "Model"
+      },
+      {
+        "zh": "产品代号",
+        "en": "Product code"
+      },
+      {
+        "zh": "额定电压 (kV)",
+        "en": "Rated voltage (kV)"
+      },
+      {
+        "zh": "额定电流 (A)",
+        "en": "Rated current (A)"
+      },
+      {
+        "zh": "总长 L (mm)",
+        "en": "Total length L (mm)"
+      },
+      {
+        "zh": "引线 L1 (mm)",
+        "en": "Draw lead L1 (mm)"
+      },
+      {
+        "zh": "瓷件 L2 (mm)",
+        "en": "Porcelain L2 (mm)"
+      },
+      {
+        "zh": "瓷件 D (mm)",
+        "en": "Porcelain D (mm)"
+      },
+      {
+        "zh": "浸油长度 L3 (mm)",
+        "en": "Length in oil L3 (mm)"
+      },
+      {
+        "zh": "CT 长度 L4 (mm)",
+        "en": "CT length L4 (mm)"
+      },
+      {
+        "zh": "安装法兰 d (mm)",
+        "en": "Mounting flange d (mm)"
+      },
+      {
+        "zh": "安装法兰 a1 (mm)",
+        "en": "Mounting flange a1 (mm)"
+      },
+      {
+        "zh": "安装法兰孔数 n1",
+        "en": "Flange hole count n1"
+      },
+      {
+        "zh": "安装法兰孔径 d1 (mm)",
+        "en": "Flange hole diameter d1 (mm)"
+      },
+      {
+        "zh": "安装法兰 R (mm)",
+        "en": "Mounting flange R (mm)"
+      },
+      {
+        "zh": "均压球 d2 (mm)",
+        "en": "End shield d2 (mm)"
+      },
+      {
+        "zh": "均压球 d3 (mm)",
+        "en": "End shield d3 (mm)"
+      },
+      {
+        "zh": "均压球 L5 (mm)",
+        "en": "End shield L5 (mm)"
+      },
+      {
+        "zh": "导管 d4 (mm)",
+        "en": "Tube d4 (mm)"
+      },
+      {
+        "zh": "引线接头 d5 (mm)",
+        "en": "Lead connector d5 (mm)"
+      },
+      {
+        "zh": "导电密封头 d6 (mm)",
+        "en": "Sealing terminal d6 (mm)"
+      },
+      {
+        "zh": "导电密封头 L6 (mm)",
+        "en": "Sealing terminal L6 (mm)"
+      },
+      {
+        "zh": "均压罩 d8 (mm)",
+        "en": "Shield d8 (mm)"
+      },
+      {
+        "zh": "均压罩 d9 (mm)",
+        "en": "Shield d9 (mm)"
+      },
+      {
+        "zh": "重量 (kg)",
+        "en": "Weight (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "records": [
+      {
+        "id": "transformer-220",
+        "model": "BRQL-72.5/630",
+        "page": 28,
+        "values": [
+          "BRQL-72.5/630",
+          "220",
+          "72.5",
+          "630",
+          "1085",
+          "885",
+          "235",
+          "126",
+          "400",
+          "120",
+          "320",
+          "280",
+          "6",
+          "18",
+          "80",
+          "120",
+          "65",
+          "60",
+          "38",
+          "28",
+          "M28×1.5",
+          "70",
+          "90",
+          "180",
+          "45"
+        ],
+        "aliases": [
+          "220"
+        ]
+      },
+      {
+        "id": "transformer-212",
+        "model": "BRQL-72.5/1250",
+        "page": 28,
+        "values": [
+          "BRQL-72.5/1250",
+          "212",
+          "72.5",
+          "1250",
+          "1080",
+          "895",
+          "235",
+          "175",
+          "420",
+          "120",
+          "320",
+          "280",
+          "6",
+          "18",
+          "105",
+          "160",
+          "90",
+          "80",
+          "48",
+          "40",
+          "M42×1.5",
+          "80",
+          "120",
+          "180",
+          "40"
+        ],
+        "aliases": [
+          "212"
+        ]
+      },
+      {
+        "id": "transformer-289",
+        "model": "BRQL2-126/630",
+        "page": 28,
+        "values": [
+          "BRQL2-126/630",
+          "289",
+          "126",
+          "630",
+          "1610",
+          "1440",
+          "350",
+          "196",
+          "840",
+          "430",
+          "400",
+          "350",
+          "6",
+          "24",
+          "110",
+          "120",
+          "65",
+          "60",
+          "38",
+          "28",
+          "M30×1.5",
+          "70",
+          "90",
+          "180",
+          "84"
+        ],
+        "aliases": [
+          "289"
+        ]
+      },
+      {
+        "id": "transformer-62402",
+        "model": "BRQ1-126/630",
+        "page": 28,
+        "values": [
+          "BRQ1-126/630",
+          "62402",
+          "126",
+          "630",
+          "1220",
+          "1040",
+          "350",
+          "196",
+          "450",
+          "40",
+          "400",
+          "350",
+          "6",
+          "18",
+          "110",
+          "120",
+          "65",
+          "60",
+          "38",
+          "28",
+          "M30×1.5",
+          "70",
+          "90",
+          "180",
+          "64"
+        ],
+        "aliases": [
+          "62402"
+        ]
+      },
+      {
+        "id": "transformer-62406",
+        "model": "BRQL4-126/630",
+        "page": 28,
+        "values": [
+          "BRQL4-126/630",
+          "62406",
+          "126",
+          "630",
+          "1600",
+          "1430",
+          "390",
+          "196",
+          "790",
+          "350",
+          "400",
+          "350",
+          "6",
+          "24",
+          "110",
+          "120",
+          "65",
+          "60",
+          "38",
+          "28",
+          "M30×1.5",
+          "70",
+          "90",
+          "180",
+          "66"
+        ],
+        "aliases": [
+          "62406"
+        ]
+      },
+      {
+        "id": "transformer-62401",
+        "model": "BRQL-126/1250",
+        "page": 28,
+        "values": [
+          "BRQL-126/1250",
+          "62401",
+          "126",
+          "1250",
+          "1695",
+          "1510",
+          "500",
+          "232",
+          "770",
+          "200",
+          "400",
+          "350",
+          "6",
+          "24",
+          "130",
+          "160",
+          "90",
+          "80",
+          "48",
+          "40",
+          "M42×1.5",
+          "80",
+          "120",
+          "180",
+          "105"
+        ],
+        "aliases": [
+          "62401"
+        ]
+      },
+      {
+        "id": "transformer-62407",
+        "model": "BRQ1L-126/1250",
+        "page": 28,
+        "values": [
+          "BRQ1L-126/1250",
+          "62407",
+          "126",
+          "1250",
+          "1395",
+          "1210",
+          "350",
+          "196",
+          "620",
+          "200",
+          "400",
+          "350",
+          "6",
+          "24",
+          "110",
+          "160",
+          "90",
+          "80",
+          "48",
+          "40",
+          "M42×1.5",
+          "80",
+          "120",
+          "180",
+          "66"
+        ],
+        "aliases": [
+          "62407"
+        ]
+      },
+      {
+        "id": "transformer-260",
+        "model": "BRQ-145/630",
+        "page": 28,
+        "values": [
+          "BRQ-145/630",
+          "260",
+          "145",
+          "630",
+          "1555",
+          "1385",
+          "500",
+          "196",
+          "630",
+          "60",
+          "340",
+          "290",
+          "12",
+          "18",
+          "110",
+          "120",
+          "60",
+          "80",
+          "38",
+          "28",
+          "M30×1.5",
+          "70",
+          "90",
+          "180",
+          "78"
+        ],
+        "aliases": [
+          "260"
+        ]
+      },
+      {
+        "id": "transformer-62502",
+        "model": "BRQ-145/1250",
+        "page": 28,
+        "values": [
+          "BRQ-145/1250",
+          "62502",
+          "145",
+          "1250",
+          "1535",
+          "1350",
+          "500",
+          "232",
+          "610",
+          "40",
+          "400",
+          "350",
+          "6",
+          "24",
+          "130",
+          "160",
+          "90",
+          "80",
+          "48",
+          "40",
+          "M42×1.5",
+          "80",
+          "120",
+          "180",
+          "95"
+        ],
+        "aliases": [
+          "62502"
+        ]
+      }
+    ],
+    "note": {
+      "zh": "如有爬电距离、互感器安装高度或端子镀层要求，请在询价时注明。",
+      "en": "Include any requirements for creepage distance, current transformer mounting height or terminal plating."
+    }
+  },
+  {
+    "id": "transformer-p31-1",
+    "zh": "126 / 252 / 363 / 550 kV 油–SF₆ 套管（带压力报警）",
+    "en": "126 / 252 / 363 / 550 kV Oil–SF₆ bushings with pressure alarm",
+    "standard": "OIP",
+    "pdf": "/catalog/transformer/SUCI_Transformer_and_Wall_Bushings_download.pdf",
+    "language": "en",
+    "media": [
+      {
+        "src": "/catalog/transformer/transformer-p31-1.webp",
+        "kind": "drawing"
+      }
+    ],
+    "columns": [
+      {
+        "zh": "型号",
+        "en": "Model"
+      },
+      {
+        "zh": "产品代号",
+        "en": "Product code"
+      },
+      {
+        "zh": "额定电压 (kV)",
+        "en": "Rated voltage (kV)"
+      },
+      {
+        "zh": "额定电流 (A)",
+        "en": "Rated current (A)"
+      },
+      {
+        "zh": "总长 L (mm)",
+        "en": "Total length L (mm)"
+      },
+      {
+        "zh": "绝缘距离 L1 (mm)",
+        "en": "Insulation distance L1 (mm)"
+      },
+      {
+        "zh": "最大外径 D (mm)",
+        "en": "Max. diameter D (mm)"
+      },
+      {
+        "zh": "浸油长度 L2 (mm)",
+        "en": "Length in oil L2 (mm)"
+      },
+      {
+        "zh": "CT 长度 L3 (mm)",
+        "en": "CT length L3 (mm)"
+      },
+      {
+        "zh": "安装法兰外径 d1 (mm)",
+        "en": "Flange outer diameter d1 (mm)"
+      },
+      {
+        "zh": "安装法兰孔距 d2 (mm)",
+        "en": "Flange hole spacing d2 (mm)"
+      },
+      {
+        "zh": "安装法兰孔数 n1",
+        "en": "Flange hole count n1"
+      },
+      {
+        "zh": "安装法兰孔径 d1 (mm)",
+        "en": "Flange hole diameter d1 (mm)"
+      },
+      {
+        "zh": "安装法兰 R (mm)",
+        "en": "Mounting flange R (mm)"
+      },
+      {
+        "zh": "均压球 d3 (mm)",
+        "en": "End shield d3 (mm)"
+      },
+      {
+        "zh": "均压球 d4 (mm)",
+        "en": "End shield d4 (mm)"
+      },
+      {
+        "zh": "均压球 L4 (mm)",
+        "en": "End shield L4 (mm)"
+      },
+      {
+        "zh": "接线端子 n2×d2 (mm)",
+        "en": "Terminal n2×d2 (mm)"
+      },
+      {
+        "zh": "接线端子 A×B (mm)",
+        "en": "Terminal A×B (mm)"
+      },
+      {
+        "zh": "接线端子厚度 (mm)",
+        "en": "Terminal thickness (mm)"
+      },
+      {
+        "zh": "SF₆ 侧长度 L5 (mm)",
+        "en": "SF₆ length L5 (mm)"
+      },
+      {
+        "zh": "高压端最大外径 D5 (mm)",
+        "en": "Max. HV end diameter D5 (mm)"
+      },
+      {
+        "zh": "SF₆ 侧法兰 D1S (mm)",
+        "en": "SF₆ flange D1S (mm)"
+      },
+      {
+        "zh": "SF₆ 侧法兰 d2S (mm)",
+        "en": "SF₆ flange d2S (mm)"
+      },
+      {
+        "zh": "SF₆ 侧法兰孔数 n1S",
+        "en": "SF₆ flange hole count n1S"
+      },
+      {
+        "zh": "SF₆ 侧法兰 d1S (mm)",
+        "en": "SF₆ flange d1S (mm)"
+      },
+      {
+        "zh": "密封槽直径 × 宽度 × 深度 (mm)",
+        "en": "Seal groove diameter × width × depth (mm)"
+      },
+      {
+        "zh": "SF₆ 侧端子 D6 (mm)",
+        "en": "SF₆ terminal D6 (mm)"
+      },
+      {
+        "zh": "SF₆ 侧端子 L6 (mm)",
+        "en": "SF₆ terminal L6 (mm)"
+      },
+      {
+        "zh": "SF₆ 侧端子 D7 (mm)",
+        "en": "SF₆ terminal D7 (mm)"
+      },
+      {
+        "zh": "SF₆ 侧端子 L7 (mm)",
+        "en": "SF₆ terminal L7 (mm)"
+      },
+      {
+        "zh": "法兰间距 L8 (mm)",
+        "en": "Flange distance L8 (mm)"
+      },
+      {
+        "zh": "均压罩 D8 (mm)",
+        "en": "Shield D8 (mm)"
+      },
+      {
+        "zh": "重量 (kg)",
+        "en": "Weight (kg)"
+      },
+      {
+        "zh": "备注",
+        "en": "Remarks"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "records": [
+      {
+        "id": "transformer-240",
+        "model": "BQD1-126/1250",
+        "page": 31,
+        "values": [
+          "BQD1-126/1250",
+          "240",
+          "126",
+          "1250",
+          "1687",
+          "350",
+          "210",
+          "602",
+          "40",
+          "400",
+          "350",
+          "12",
+          "24",
+          "130",
+          "260",
+          "124",
+          "250",
+          "2×M16",
+          "90×35",
+          "20",
+          "855",
+          "210",
+          "400",
+          "350",
+          "12",
+          "24",
+          "—",
+          "40",
+          "100",
+          "Φ11",
+          "60",
+          "230",
+          "135",
+          "80",
+          "直接载流"
+        ],
+        "aliases": [
+          "240"
+        ],
+        "enValues": [
+          "BQD1-126/1250",
+          "240",
+          "126",
+          "1250",
+          "1687",
+          "350",
+          "210",
+          "602",
+          "40",
+          "400",
+          "350",
+          "12",
+          "24",
+          "130",
+          "260",
+          "124",
+          "250",
+          "2×M16",
+          "90×35",
+          "20",
+          "855",
+          "210",
+          "400",
+          "350",
+          "12",
+          "24",
+          "—",
+          "40",
+          "100",
+          "Φ11",
+          "60",
+          "230",
+          "135",
+          "80",
+          "Bottom connected"
+        ]
+      },
+      {
+        "id": "transformer-62603",
+        "model": "BQL1D1-252/1250",
+        "page": 31,
+        "values": [
+          "BQL1D1-252/1250",
+          "62603",
+          "252",
+          "1250",
+          "2855",
+          "670",
+          "308",
+          "1220",
+          "328",
+          "550",
+          "500",
+          "12",
+          "24",
+          "200",
+          "260",
+          "180",
+          "250",
+          "2×M12",
+          "90×40",
+          "20",
+          "1176",
+          "300",
+          "675",
+          "635",
+          "16",
+          "19",
+          "-",
+          "64",
+          "100",
+          "M16",
+          "30",
+          "365",
+          "196",
+          "262",
+          "直接载流"
+        ],
+        "aliases": [
+          "62603"
+        ],
+        "enValues": [
+          "BQL1D1-252/1250",
+          "62603",
+          "252",
+          "1250",
+          "2855",
+          "670",
+          "308",
+          "1220",
+          "328",
+          "550",
+          "500",
+          "12",
+          "24",
+          "200",
+          "260",
+          "180",
+          "250",
+          "2×M12",
+          "90×40",
+          "20",
+          "1176",
+          "300",
+          "675",
+          "635",
+          "16",
+          "19",
+          "-",
+          "64",
+          "100",
+          "M16",
+          "30",
+          "365",
+          "196",
+          "262",
+          "Bottom connected"
+        ]
+      },
+      {
+        "id": "transformer-62601",
+        "model": "BQLD1-252/1250",
+        "page": 31,
+        "values": [
+          "BQLD1-252/1250",
+          "62601",
+          "252",
+          "1250",
+          "2957",
+          "670",
+          "308",
+          "1322",
+          "430",
+          "550",
+          "500",
+          "12",
+          "24",
+          "200",
+          "260",
+          "180",
+          "250",
+          "2×M12",
+          "90×40",
+          "20",
+          "1176",
+          "300",
+          "675",
+          "635",
+          "16",
+          "19",
+          "Φ597×14×6.8",
+          "64",
+          "100",
+          "M16",
+          "30",
+          "365",
+          "196",
+          "294",
+          "直接载流"
+        ],
+        "aliases": [
+          "62601"
+        ],
+        "enValues": [
+          "BQLD1-252/1250",
+          "62601",
+          "252",
+          "1250",
+          "2957",
+          "670",
+          "308",
+          "1322",
+          "430",
+          "550",
+          "500",
+          "12",
+          "24",
+          "200",
+          "260",
+          "180",
+          "250",
+          "2×M12",
+          "90×40",
+          "20",
+          "1176",
+          "300",
+          "675",
+          "635",
+          "16",
+          "19",
+          "Φ597×14×6.8",
+          "64",
+          "100",
+          "M16",
+          "30",
+          "365",
+          "196",
+          "294",
+          "Bottom connected"
+        ]
+      },
+      {
+        "id": "transformer-280",
+        "model": "BQD1-363/1250",
+        "page": 31,
+        "values": [
+          "BQD1-363/1250",
+          "280",
+          "363",
+          "1250",
+          "3120",
+          "900",
+          "428",
+          "1265",
+          "40",
+          "720",
+          "660",
+          "12",
+          "24",
+          "250",
+          "352",
+          "200",
+          "352",
+          "6×M16",
+          "六面体对边78高34",
+          "-",
+          "1495",
+          "270",
+          "675",
+          "635",
+          "16",
+          "19",
+          "Φ597×14×6.8",
+          "43",
+          "100",
+          "M10",
+          "30",
+          "360",
+          "195",
+          "460",
+          "拉杆式直接载流"
+        ],
+        "aliases": [
+          "280"
+        ],
+        "enValues": [
+          "BQD1-363/1250",
+          "280",
+          "363",
+          "1250",
+          "3120",
+          "900",
+          "428",
+          "1265",
+          "40",
+          "720",
+          "660",
+          "12",
+          "24",
+          "250",
+          "352",
+          "200",
+          "352",
+          "6×M16",
+          "Hexagonal, 78 across flats, height 34",
+          "-",
+          "1495",
+          "270",
+          "675",
+          "635",
+          "16",
+          "19",
+          "Φ597×14×6.8",
+          "43",
+          "100",
+          "M10",
+          "30",
+          "360",
+          "195",
+          "460",
+          "Draw rod, bottom connected"
+        ]
+      },
+      {
+        "id": "transformer-62801",
+        "model": "BQD-550/1250",
+        "page": 31,
+        "values": [
+          "BQD-550/1250",
+          "62801",
+          "550",
+          "1250",
+          "4088",
+          "1270",
+          "490",
+          "1660",
+          "40",
+          "720",
+          "660",
+          "12",
+          "24",
+          "265",
+          "420",
+          "230",
+          "400",
+          "6×M16",
+          "六面体对边78高34",
+          "-",
+          "2068",
+          "320",
+          "720",
+          "660",
+          "24",
+          "24",
+          "Φ597×14×6.8",
+          "43",
+          "100",
+          "M10",
+          "30",
+          "360",
+          "-",
+          "670",
+          "拉杆式直接载流"
+        ],
+        "aliases": [
+          "62801"
+        ],
+        "enValues": [
+          "BQD-550/1250",
+          "62801",
+          "550",
+          "1250",
+          "4088",
+          "1270",
+          "490",
+          "1660",
+          "40",
+          "720",
+          "660",
+          "12",
+          "24",
+          "265",
+          "420",
+          "230",
+          "400",
+          "6×M16",
+          "Hexagonal, 78 across flats, height 34",
+          "-",
+          "2068",
+          "320",
+          "720",
+          "660",
+          "24",
+          "24",
+          "Φ597×14×6.8",
+          "43",
+          "100",
+          "M10",
+          "30",
+          "360",
+          "-",
+          "670",
+          "Draw rod, bottom connected"
+        ]
+      }
+    ],
+    "note": {
+      "zh": "如有爬电距离、互感器安装高度或端子镀层要求，请在询价时注明。",
+      "en": "Include any requirements for creepage distance, current transformer mounting height or terminal plating."
+    }
+  },
+  {
+    "id": "transformer-p32-1",
+    "zh": "126 / 170 / 252 kV 油–SF₆ 套管（带压力报警） · 直接载流",
+    "en": "126 / 170 / 252 kV Oil–SF₆ bushings with pressure alarm · Bottom connected",
+    "standard": "OIP",
+    "pdf": "/catalog/transformer/SUCI_Transformer_and_Wall_Bushings_download.pdf",
+    "language": "en",
+    "media": [
+      {
+        "src": "/catalog/transformer/transformer-p32-1.webp",
+        "kind": "drawing"
+      }
+    ],
+    "columns": [
+      {
+        "zh": "型号",
+        "en": "Model"
+      },
+      {
+        "zh": "产品代号",
+        "en": "Product code"
+      },
+      {
+        "zh": "额定电压 (kV)",
+        "en": "Rated voltage (kV)"
+      },
+      {
+        "zh": "额定电流 (A)",
+        "en": "Rated current (A)"
+      },
+      {
+        "zh": "总长 L (mm)",
+        "en": "Total length L (mm)"
+      },
+      {
+        "zh": "绝缘距离 L1 (mm)",
+        "en": "Insulation distance L1 (mm)"
+      },
+      {
+        "zh": "最大外径 D (mm)",
+        "en": "Max. diameter D (mm)"
+      },
+      {
+        "zh": "浸油长度 L2 (mm)",
+        "en": "Length in oil L2 (mm)"
+      },
+      {
+        "zh": "CT 长度 L3 (mm)",
+        "en": "CT length L3 (mm)"
+      },
+      {
+        "zh": "安装法兰外径 d1 (mm)",
+        "en": "Flange outer diameter d1 (mm)"
+      },
+      {
+        "zh": "安装法兰孔距 d2 (mm)",
+        "en": "Flange hole spacing d2 (mm)"
+      },
+      {
+        "zh": "安装法兰孔数 n1",
+        "en": "Flange hole count n1"
+      },
+      {
+        "zh": "安装法兰孔径 d1 (mm)",
+        "en": "Flange hole diameter d1 (mm)"
+      },
+      {
+        "zh": "安装法兰 R (mm)",
+        "en": "Mounting flange R (mm)"
+      },
+      {
+        "zh": "均压球 d3 (mm)",
+        "en": "End shield d3 (mm)"
+      },
+      {
+        "zh": "均压球 d4 (mm)",
+        "en": "End shield d4 (mm)"
+      },
+      {
+        "zh": "均压球 L4 (mm)",
+        "en": "End shield L4 (mm)"
+      },
+      {
+        "zh": "接线端子 n2×d2 (mm)",
+        "en": "Terminal n2×d2 (mm)"
+      },
+      {
+        "zh": "接线端子 A×B (mm)",
+        "en": "Terminal A×B (mm)"
+      },
+      {
+        "zh": "接线端子厚度 (mm)",
+        "en": "Terminal thickness (mm)"
+      },
+      {
+        "zh": "SF₆ 侧长度 L5 (mm)",
+        "en": "SF₆ length L5 (mm)"
+      },
+      {
+        "zh": "高压端最大外径 D5 (mm)",
+        "en": "Max. HV end diameter D5 (mm)"
+      },
+      {
+        "zh": "SF₆ 侧法兰 D1S (mm)",
+        "en": "SF₆ flange D1S (mm)"
+      },
+      {
+        "zh": "SF₆ 侧法兰 d2S (mm)",
+        "en": "SF₆ flange d2S (mm)"
+      },
+      {
+        "zh": "SF₆ 侧法兰孔数 n1S",
+        "en": "SF₆ flange hole count n1S"
+      },
+      {
+        "zh": "SF₆ 侧法兰 d1S (mm)",
+        "en": "SF₆ flange d1S (mm)"
+      },
+      {
+        "zh": "密封槽直径 × 宽度 × 深度 (mm)",
+        "en": "Seal groove diameter × width × depth (mm)"
+      },
+      {
+        "zh": "SF₆ 侧端子 D6 (mm)",
+        "en": "SF₆ terminal D6 (mm)"
+      },
+      {
+        "zh": "SF₆ 侧端子 L6 (mm)",
+        "en": "SF₆ terminal L6 (mm)"
+      },
+      {
+        "zh": "SF₆ 侧端子 D7 (mm)",
+        "en": "SF₆ terminal D7 (mm)"
+      },
+      {
+        "zh": "SF₆ 侧端子孔数 n3",
+        "en": "SF₆ terminal hole count n3"
+      },
+      {
+        "zh": "SF₆ 侧端子 d3 (mm)",
+        "en": "SF₆ terminal d3 (mm)"
+      },
+      {
+        "zh": "SF₆ 侧端子 L7 (mm)",
+        "en": "SF₆ terminal L7 (mm)"
+      },
+      {
+        "zh": "法兰间距 L8 (mm)",
+        "en": "Flange distance L8 (mm)"
+      },
+      {
+        "zh": "均压罩 D8 (mm)",
+        "en": "Shield D8 (mm)"
+      },
+      {
+        "zh": "重量 (kg)",
+        "en": "Weight (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "records": [
+      {
+        "id": "transformer-62411",
+        "model": "BQD3-126/1250",
+        "page": 32,
+        "values": [
+          "BQD3-126/1250",
+          "62411",
+          "126",
+          "1250",
+          "1550",
+          "350",
+          "196",
+          "605",
+          "40",
+          "400",
+          "350",
+          "12",
+          "24",
+          "110",
+          "260",
+          "124",
+          "250",
+          "2×M16",
+          "90×35",
+          "20",
+          "715",
+          "210",
+          "335",
+          "305",
+          "8",
+          "16",
+          "-",
+          "99",
+          "35",
+          "80",
+          "4",
+          "M12",
+          "25",
+          "230",
+          "-",
+          "80"
+        ],
+        "aliases": [
+          "62411"
+        ]
+      },
+      {
+        "id": "transformer-62412",
+        "model": "BQLD3-126/1250",
+        "page": 32,
+        "values": [
+          "BQLD3-126/1250",
+          "62412",
+          "126",
+          "1250",
+          "1645",
+          "350",
+          "196",
+          "685",
+          "120",
+          "400",
+          "350",
+          "12",
+          "24",
+          "110",
+          "160",
+          "124",
+          "250",
+          "2×M16",
+          "90×35",
+          "20",
+          "715",
+          "210",
+          "335",
+          "305",
+          "8",
+          "16",
+          "-",
+          "99",
+          "35",
+          "70",
+          "4",
+          "M12",
+          "25",
+          "230",
+          "-",
+          "90"
+        ],
+        "aliases": [
+          "62412"
+        ]
+      },
+      {
+        "id": "transformer-62501",
+        "model": "BQLD-170/1250",
+        "page": 32,
+        "values": [
+          "BQLD-170/1250",
+          "62501",
+          "170",
+          "1250",
+          "2210",
+          "500",
+          "196",
+          "1115",
+          "400",
+          "400",
+          "350",
+          "12",
+          "24",
+          "110",
+          "260",
+          "124",
+          "250",
+          "2×M16",
+          "90×35",
+          "20",
+          "865",
+          "210",
+          "335",
+          "305",
+          "8",
+          "16",
+          "-",
+          "99",
+          "35",
+          "80",
+          "4",
+          "M12",
+          "25",
+          "230",
+          "-",
+          "110"
+        ],
+        "aliases": [
+          "62501"
+        ]
+      },
+      {
+        "id": "transformer-62601d",
+        "model": "BQLD1-252/1250",
+        "page": 32,
+        "values": [
+          "BQLD1-252/1250",
+          "62601d",
+          "252",
+          "1250",
+          "2957",
+          "670",
+          "308",
+          "1322",
+          "430",
+          "550",
+          "500",
+          "12",
+          "24",
+          "200",
+          "260",
+          "180",
+          "250",
+          "2×M14",
+          "90×40",
+          "20",
+          "1065",
+          "300",
+          "570",
+          "535",
+          "16",
+          "16",
+          "φ597×14×6.8",
+          "139",
+          "40",
+          "110",
+          "4",
+          "M12",
+          "25",
+          "365",
+          "-",
+          "294"
+        ],
+        "aliases": [
+          "62601d"
+        ]
+      },
+      {
+        "id": "transformer-62606",
+        "model": "BQL3D-252/1250",
+        "page": 32,
+        "values": [
+          "BQL3D-252/1250",
+          "62606",
+          "252",
+          "1250",
+          "3152",
+          "670",
+          "308",
+          "1672",
+          "550",
+          "550",
+          "500",
+          "12",
+          "24",
+          "200",
+          "260",
+          "180",
+          "250",
+          "2×M12",
+          "90×40",
+          "20",
+          "1065",
+          "300",
+          "675",
+          "635",
+          "16",
+          "19",
+          "-",
+          "139",
+          "25",
+          "110",
+          "4",
+          "M12",
+          "25",
+          "365",
+          "196",
+          "300"
+        ],
+        "aliases": [
+          "62606"
+        ]
+      }
+    ],
+    "note": {
+      "zh": "如有爬电距离、互感器安装高度或端子镀层要求，请在询价时注明。",
+      "en": "Include any requirements for creepage distance, current transformer mounting height or terminal plating."
+    }
+  },
+  {
+    "id": "transformer-p33-1",
+    "zh": "126 kV 油–SF₆ 套管（带压力报警） · 穿缆式",
+    "en": "126 kV Oil–SF₆ bushings with pressure alarm · Draw lead",
+    "standard": "OIP",
+    "pdf": "/catalog/transformer/SUCI_Transformer_and_Wall_Bushings_download.pdf",
+    "language": "en",
+    "media": [
+      {
+        "src": "/catalog/transformer/transformer-p33-1.webp",
+        "kind": "drawing"
+      }
+    ],
+    "columns": [
+      {
+        "zh": "型号",
+        "en": "Model"
+      },
+      {
+        "zh": "产品代号",
+        "en": "Product code"
+      },
+      {
+        "zh": "额定电压 (kV)",
+        "en": "Rated voltage (kV)"
+      },
+      {
+        "zh": "额定电流 (A)",
+        "en": "Rated current (A)"
+      },
+      {
+        "zh": "总长 L (mm)",
+        "en": "Total length L (mm)"
+      },
+      {
+        "zh": "绝缘距离 L1 (mm)",
+        "en": "Insulation distance L1 (mm)"
+      },
+      {
+        "zh": "最大外径 D (mm)",
+        "en": "Max. diameter D (mm)"
+      },
+      {
+        "zh": "浸油长度 L2 (mm)",
+        "en": "Length in oil L2 (mm)"
+      },
+      {
+        "zh": "CT 长度 L3 (mm)",
+        "en": "CT length L3 (mm)"
+      },
+      {
+        "zh": "安装法兰外径 d1 (mm)",
+        "en": "Flange outer diameter d1 (mm)"
+      },
+      {
+        "zh": "安装法兰孔距 d2 (mm)",
+        "en": "Flange hole spacing d2 (mm)"
+      },
+      {
+        "zh": "安装法兰孔数 n1",
+        "en": "Flange hole count n1"
+      },
+      {
+        "zh": "安装法兰孔径 d1 (mm)",
+        "en": "Flange hole diameter d1 (mm)"
+      },
+      {
+        "zh": "安装法兰 R (mm)",
+        "en": "Mounting flange R (mm)"
+      },
+      {
+        "zh": "均压球 d3 (mm)",
+        "en": "End shield d3 (mm)"
+      },
+      {
+        "zh": "均压球 d4 (mm)",
+        "en": "End shield d4 (mm)"
+      },
+      {
+        "zh": "均压球 L4 (mm)",
+        "en": "End shield L4 (mm)"
+      },
+      {
+        "zh": "SF₆ 侧长度 L5 (mm)",
+        "en": "SF₆ length L5 (mm)"
+      },
+      {
+        "zh": "高压端最大外径 D5 (mm)",
+        "en": "Max. HV end diameter D5 (mm)"
+      },
+      {
+        "zh": "SF₆ 侧法兰 D1S (mm)",
+        "en": "SF₆ flange D1S (mm)"
+      },
+      {
+        "zh": "SF₆ 侧法兰 d2S (mm)",
+        "en": "SF₆ flange d2S (mm)"
+      },
+      {
+        "zh": "SF₆ 侧法兰孔数 n1S",
+        "en": "SF₆ flange hole count n1S"
+      },
+      {
+        "zh": "SF₆ 侧法兰 d1S (mm)",
+        "en": "SF₆ flange d1S (mm)"
+      },
+      {
+        "zh": "密封槽直径 × 宽度 × 深度 (mm)",
+        "en": "Seal groove diameter × width × depth (mm)"
+      },
+      {
+        "zh": "SF₆ 侧端子 D6 (mm)",
+        "en": "SF₆ terminal D6 (mm)"
+      },
+      {
+        "zh": "SF₆ 侧端子 L6 (mm)",
+        "en": "SF₆ terminal L6 (mm)"
+      },
+      {
+        "zh": "SF₆ 侧端子 D7 (mm)",
+        "en": "SF₆ terminal D7 (mm)"
+      },
+      {
+        "zh": "SF₆ 侧端子孔数 n3",
+        "en": "SF₆ terminal hole count n3"
+      },
+      {
+        "zh": "SF₆ 侧端子 d3 (mm)",
+        "en": "SF₆ terminal d3 (mm)"
+      },
+      {
+        "zh": "SF₆ 侧端子 L7 (mm)",
+        "en": "SF₆ terminal L7 (mm)"
+      },
+      {
+        "zh": "电缆引入 d8 (mm)",
+        "en": "Cable lead d8 (mm)"
+      },
+      {
+        "zh": "电缆引入 L8 (mm)",
+        "en": "Cable lead L8 (mm)"
+      },
+      {
+        "zh": "法兰间距 L9 (mm)",
+        "en": "Flange distance L9 (mm)"
+      },
+      {
+        "zh": "导管 D10 (mm)",
+        "en": "Tube D10 (mm)"
+      },
+      {
+        "zh": "重量 (kg)",
+        "en": "Weight (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "records": [
+      {
+        "id": "transformer-62415",
+        "model": "BQLD1-126/1250",
+        "page": 33,
+        "values": [
+          "BQLD1-126/1250",
+          "62415",
+          "126",
+          "1250",
+          "1800",
+          "350",
+          "196",
+          "820",
+          "400",
+          "400",
+          "350",
+          "12",
+          "24",
+          "110",
+          "120",
+          "60",
+          "80",
+          "750",
+          "210",
+          "335",
+          "305",
+          "8",
+          "16",
+          "-",
+          "99",
+          "70",
+          "70",
+          "4",
+          "M12",
+          "25",
+          "28",
+          "1625",
+          "230",
+          "38",
+          "92"
+        ],
+        "aliases": [
+          "62415"
+        ]
+      },
+      {
+        "id": "transformer-62414",
+        "model": "BQLD1-126/630",
+        "page": 33,
+        "values": [
+          "BQLD1-126/630",
+          "62414",
+          "126",
+          "630",
+          "1780",
+          "350",
+          "196",
+          "820",
+          "400",
+          "400",
+          "350",
+          "12",
+          "24",
+          "110",
+          "120",
+          "60",
+          "80",
+          "730",
+          "210",
+          "335",
+          "305",
+          "8",
+          "16",
+          "-",
+          "99",
+          "50",
+          "70",
+          "4",
+          "M12",
+          "25",
+          "28",
+          "1705",
+          "230",
+          "38",
+          "90"
+        ],
+        "aliases": [
+          "62414"
+        ]
+      }
+    ],
+    "note": {
+      "zh": "如有爬电距离、互感器安装高度或端子镀层要求，请在询价时注明。",
+      "en": "Include any requirements for creepage distance, current transformer mounting height or terminal plating."
+    }
+  },
+  {
+    "id": "transformer-p36-1",
+    "zh": "40.5 kV 大电流油纸电容式变压器套管",
+    "en": "40.5 kV High-current OIP transformer bushings",
+    "standard": "OIP",
+    "pdf": "/catalog/transformer/SUCI_Transformer_and_Wall_Bushings_download.pdf",
+    "language": "en",
+    "media": [
+      {
+        "src": "/catalog/transformer/transformer-p36-1.webp",
+        "kind": "drawing"
+      }
+    ],
+    "columns": [
+      {
+        "zh": "型号",
+        "en": "Model"
+      },
+      {
+        "zh": "产品代号",
+        "en": "Product code"
+      },
+      {
+        "zh": "额定电流 (kA)",
+        "en": "Rated current (kA)"
+      },
+      {
+        "zh": "总长 L (mm)",
+        "en": "Total length L (mm)"
+      },
+      {
+        "zh": "浸油长度 L1 (mm)",
+        "en": "Length in oil L1 (mm)"
+      },
+      {
+        "zh": "CT 长度 L2 (mm)",
+        "en": "CT length L2 (mm)"
+      },
+      {
+        "zh": "公称爬距 (mm)",
+        "en": "Nominal creepage distance (mm)"
+      },
+      {
+        "zh": "瓷件 L3 (mm)",
+        "en": "Porcelain L3 (mm)"
+      },
+      {
+        "zh": "瓷件 D1 (mm)",
+        "en": "Porcelain D1 (mm)"
+      },
+      {
+        "zh": "油中最大直径 D2 (mm)",
+        "en": "Max. oil-side diameter D2 (mm)"
+      },
+      {
+        "zh": "安装法兰 L4 (mm)",
+        "en": "Mounting flange L4 (mm)"
+      },
+      {
+        "zh": "安装法兰 D3 (mm)",
+        "en": "Mounting flange D3 (mm)"
+      },
+      {
+        "zh": "安装法兰 D4 (mm)",
+        "en": "Mounting flange D4 (mm)"
+      },
+      {
+        "zh": "安装法兰 H (mm)",
+        "en": "Mounting flange H (mm)"
+      },
+      {
+        "zh": "安装法兰 R (mm)",
+        "en": "Mounting flange R (mm)"
+      },
+      {
+        "zh": "安装法兰孔数 n1",
+        "en": "Flange hole count n1"
+      },
+      {
+        "zh": "安装法兰孔径 d1 (mm)",
+        "en": "Flange hole diameter d1 (mm)"
+      },
+      {
+        "zh": "空气端端子 L5 (mm)",
+        "en": "Air-side terminal L5 (mm)"
+      },
+      {
+        "zh": "空气端端子 A11 (mm)",
+        "en": "Air-side terminal A11 (mm)"
+      },
+      {
+        "zh": "空气端端子 A12 (mm)",
+        "en": "Air-side terminal A12 (mm)"
+      },
+      {
+        "zh": "空气端端子 B11 (mm)",
+        "en": "Air-side terminal B11 (mm)"
+      },
+      {
+        "zh": "空气端端子 B12 (mm)",
+        "en": "Air-side terminal B12 (mm)"
+      },
+      {
+        "zh": "空气端端子 C11 (mm)",
+        "en": "Air-side terminal C11 (mm)"
+      },
+      {
+        "zh": "空气端端子孔数 n2",
+        "en": "Air-side terminal hole count n2"
+      },
+      {
+        "zh": "空气端端子 d2 (mm)",
+        "en": "Air-side terminal d2 (mm)"
+      },
+      {
+        "zh": "变压器端端子 L6 (mm)",
+        "en": "Transformer-side terminal L6 (mm)"
+      },
+      {
+        "zh": "变压器端端子 D5 (mm)",
+        "en": "Transformer-side terminal D5 (mm)"
+      },
+      {
+        "zh": "变压器端端子 A21 (mm)",
+        "en": "Transformer-side terminal A21 (mm)"
+      },
+      {
+        "zh": "变压器端端子 A22 (mm)",
+        "en": "Transformer-side terminal A22 (mm)"
+      },
+      {
+        "zh": "变压器端端子 B21 (mm)",
+        "en": "Transformer-side terminal B21 (mm)"
+      },
+      {
+        "zh": "变压器端端子 B22 (mm)",
+        "en": "Transformer-side terminal B22 (mm)"
+      },
+      {
+        "zh": "变压器端端子 C21 (mm)",
+        "en": "Transformer-side terminal C21 (mm)"
+      },
+      {
+        "zh": "变压器端端子 C22 (mm)",
+        "en": "Transformer-side terminal C22 (mm)"
+      },
+      {
+        "zh": "变压器端端子 C23 (mm)",
+        "en": "Transformer-side terminal C23 (mm)"
+      },
+      {
+        "zh": "变压器端端子孔数 n3",
+        "en": "Transformer-side terminal hole count n3"
+      },
+      {
+        "zh": "变压器端端子 d3 (mm)",
+        "en": "Transformer-side terminal d3 (mm)"
+      },
+      {
+        "zh": "重量 (kg)",
+        "en": "Weight (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "records": [
+      {
+        "id": "transformer-63312",
+        "model": "BR1W-40.5/16000-4",
+        "page": 36,
+        "values": [
+          "BR1W-40.5/16000-4",
+          "63312",
+          "12(16)",
+          "1083",
+          "415",
+          "30",
+          "1256",
+          "400",
+          "500",
+          "358",
+          "60",
+          "480",
+          "430",
+          "24",
+          "185",
+          "8",
+          "20",
+          "180",
+          "230",
+          "300",
+          "22.5",
+          "40",
+          "40",
+          "12",
+          "14",
+          "120",
+          "250",
+          "135",
+          "210",
+          "55",
+          "40",
+          "0",
+          "40",
+          "0",
+          "6",
+          "M12",
+          "236"
+        ],
+        "aliases": [
+          "63312"
+        ]
+      },
+      {
+        "id": "transformer-63317-6",
+        "model": "BRW-40.5/25000-4",
+        "page": 36,
+        "values": [
+          "BRW-40.5/25000-4",
+          "63317.6",
+          "16(25)",
+          "1083",
+          "415",
+          "30",
+          "1013",
+          "400",
+          "570",
+          "452",
+          "60",
+          "600",
+          "540",
+          "24",
+          "236",
+          "12",
+          "20",
+          "180",
+          "330",
+          "400",
+          "25",
+          "50",
+          "46",
+          "18",
+          "14",
+          "120",
+          "340",
+          "190",
+          "282",
+          "55",
+          "40",
+          "60",
+          "40",
+          "0",
+          "8",
+          "M12",
+          "248"
+        ],
+        "aliases": [
+          "63317.6"
+        ]
+      },
+      {
+        "id": "transformer-63318-2",
+        "model": "BRLW-40.5/25000-4",
+        "page": 36,
+        "values": [
+          "BRLW-40.5/25000-4",
+          "63318.2",
+          "16(25)",
+          "1453",
+          "785",
+          "400",
+          "1256",
+          "400",
+          "590",
+          "452",
+          "60",
+          "600",
+          "540",
+          "24",
+          "236",
+          "12",
+          "20",
+          "180",
+          "330",
+          "400",
+          "25",
+          "50",
+          "46",
+          "18",
+          "14",
+          "120",
+          "340",
+          "190",
+          "282",
+          "55",
+          "40",
+          "60",
+          "40",
+          "0",
+          "8",
+          "M12",
+          "498"
+        ],
+        "aliases": [
+          "63318.2"
+        ]
+      },
+      {
+        "id": "transformer-63309",
+        "model": "BRLW-40.5/25000-3",
+        "page": 36,
+        "values": [
+          "BRLW-40.5/25000-3",
+          "63309",
+          "22(25)",
+          "1400",
+          "665",
+          "300",
+          "1013",
+          "400",
+          "675",
+          "490",
+          "150",
+          "680",
+          "620",
+          "25",
+          "252",
+          "16",
+          "22",
+          "155",
+          "300",
+          "400",
+          "25",
+          "40",
+          "40",
+          "18",
+          "14",
+          "100",
+          "390",
+          "350",
+          "170",
+          "20",
+          "50",
+          "50",
+          "70",
+          "50",
+          "12",
+          "M12",
+          "644"
+        ],
+        "aliases": [
+          "63309"
+        ]
+      },
+      {
+        "id": "transformer-63320",
+        "model": "BRW-40.5/25000-4",
+        "page": 36,
+        "values": [
+          "BRW-40.5/25000-4",
+          "63320",
+          "22(25)",
+          "1140",
+          "395",
+          "30",
+          "1507",
+          "500",
+          "675",
+          "490",
+          "60",
+          "680",
+          "620",
+          "24",
+          "252",
+          "16",
+          "22",
+          "155",
+          "300",
+          "400",
+          "25",
+          "40",
+          "40",
+          "18",
+          "14",
+          "100",
+          "390",
+          "350",
+          "170",
+          "20",
+          "50",
+          "50",
+          "70",
+          "50",
+          "12",
+          "M12",
+          "530"
+        ],
+        "aliases": [
+          "63320"
+        ]
+      }
+    ],
+    "note": {
+      "zh": "如有爬电距离、互感器安装高度或端子镀层要求，请在询价时注明。",
+      "en": "Include any requirements for creepage distance, current transformer mounting height or terminal plating."
+    }
+  },
+  {
+    "id": "transformer-p37-1",
+    "zh": "40.5 kV 大电流油纸电容式变压器套管 · 25(31.5) kA",
+    "en": "40.5 kV High-current OIP transformer bushings · 25(31.5) kA",
+    "standard": "OIP",
+    "pdf": "/catalog/transformer/SUCI_Transformer_and_Wall_Bushings_download.pdf",
+    "language": "en",
+    "media": [
+      {
+        "src": "/catalog/transformer/transformer-p37-1.webp",
+        "kind": "drawing"
+      }
+    ],
+    "columns": [
+      {
+        "zh": "型号",
+        "en": "Model"
+      },
+      {
+        "zh": "产品代号",
+        "en": "Product code"
+      },
+      {
+        "zh": "额定电流 (kA)",
+        "en": "Rated current (kA)"
+      },
+      {
+        "zh": "总长 L (mm)",
+        "en": "Total length L (mm)"
+      },
+      {
+        "zh": "浸油长度 L1 (mm)",
+        "en": "Length in oil L1 (mm)"
+      },
+      {
+        "zh": "CT 长度 L2 (mm)",
+        "en": "CT length L2 (mm)"
+      },
+      {
+        "zh": "公称爬距 (mm)",
+        "en": "Nominal creepage distance (mm)"
+      },
+      {
+        "zh": "瓷件 L3 (mm)",
+        "en": "Porcelain L3 (mm)"
+      },
+      {
+        "zh": "瓷件 D1 (mm)",
+        "en": "Porcelain D1 (mm)"
+      },
+      {
+        "zh": "油中最大直径 D2 (mm)",
+        "en": "Max. oil-side diameter D2 (mm)"
+      },
+      {
+        "zh": "安装法兰 L4 (mm)",
+        "en": "Mounting flange L4 (mm)"
+      },
+      {
+        "zh": "安装法兰 D3 (mm)",
+        "en": "Mounting flange D3 (mm)"
+      },
+      {
+        "zh": "安装法兰 D4 (mm)",
+        "en": "Mounting flange D4 (mm)"
+      },
+      {
+        "zh": "安装法兰 H (mm)",
+        "en": "Mounting flange H (mm)"
+      },
+      {
+        "zh": "安装法兰 R (mm)",
+        "en": "Mounting flange R (mm)"
+      },
+      {
+        "zh": "安装法兰孔数 n1",
+        "en": "Flange hole count n1"
+      },
+      {
+        "zh": "安装法兰孔径 d1 (mm)",
+        "en": "Flange hole diameter d1 (mm)"
+      },
+      {
+        "zh": "空气端端子 L5 (mm)",
+        "en": "Air-side terminal L5 (mm)"
+      },
+      {
+        "zh": "空气端端子 A11 (mm)",
+        "en": "Air-side terminal A11 (mm)"
+      },
+      {
+        "zh": "空气端端子 A12 (mm)",
+        "en": "Air-side terminal A12 (mm)"
+      },
+      {
+        "zh": "空气端端子 B11 (mm)",
+        "en": "Air-side terminal B11 (mm)"
+      },
+      {
+        "zh": "空气端端子 B12 (mm)",
+        "en": "Air-side terminal B12 (mm)"
+      },
+      {
+        "zh": "空气端端子 C11 (mm)",
+        "en": "Air-side terminal C11 (mm)"
+      },
+      {
+        "zh": "空气端端子孔数 n2",
+        "en": "Air-side terminal hole count n2"
+      },
+      {
+        "zh": "空气端端子 d2 (mm)",
+        "en": "Air-side terminal d2 (mm)"
+      },
+      {
+        "zh": "变压器端端子 L6 (mm)",
+        "en": "Transformer-side terminal L6 (mm)"
+      },
+      {
+        "zh": "变压器端端子 D5 (mm)",
+        "en": "Transformer-side terminal D5 (mm)"
+      },
+      {
+        "zh": "变压器端端子 A21 (mm)",
+        "en": "Transformer-side terminal A21 (mm)"
+      },
+      {
+        "zh": "变压器端端子 A22 (mm)",
+        "en": "Transformer-side terminal A22 (mm)"
+      },
+      {
+        "zh": "变压器端端子 B21 (mm)",
+        "en": "Transformer-side terminal B21 (mm)"
+      },
+      {
+        "zh": "变压器端端子 B22 (mm)",
+        "en": "Transformer-side terminal B22 (mm)"
+      },
+      {
+        "zh": "变压器端端子 C21 (mm)",
+        "en": "Transformer-side terminal C21 (mm)"
+      },
+      {
+        "zh": "变压器端端子 C22 (mm)",
+        "en": "Transformer-side terminal C22 (mm)"
+      },
+      {
+        "zh": "变压器端端子 C23 (mm)",
+        "en": "Transformer-side terminal C23 (mm)"
+      },
+      {
+        "zh": "变压器端端子孔数 n3",
+        "en": "Transformer-side terminal hole count n3"
+      },
+      {
+        "zh": "变压器端端子 d3 (mm)",
+        "en": "Transformer-side terminal d3 (mm)"
+      },
+      {
+        "zh": "重量 (kg)",
+        "en": "Weight (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "records": [
+      {
+        "id": "transformer-63331-1",
+        "model": "BRW-40.5/31500-4",
+        "page": 37,
+        "values": [
+          "BRW-40.5/31500-4",
+          "63331.1",
+          "25(31.5)",
+          "1320",
+          "472",
+          "20",
+          "1507",
+          "500",
+          "695",
+          "552",
+          "70",
+          "700",
+          "640",
+          "24",
+          "288",
+          "16",
+          "24",
+          "250",
+          "200",
+          "550",
+          "25",
+          "50",
+          "50",
+          "16",
+          "14",
+          "180",
+          "440",
+          "312",
+          "310",
+          "50",
+          "50",
+          "50",
+          "50",
+          "50",
+          "18",
+          "M12",
+          "590"
+        ],
+        "aliases": [
+          "63331.1"
+        ]
+      }
+    ],
+    "note": {
+      "zh": "如有爬电距离、互感器安装高度或端子镀层要求，请在询价时注明。",
+      "en": "Include any requirements for creepage distance, current transformer mounting height or terminal plating."
+    }
+  },
+  {
+    "id": "transformer-p38-1",
+    "zh": "40.5 kV 大电流油纸电容式变压器套管 · 31.5 kA",
+    "en": "40.5 kV High-current OIP transformer bushings · 31.5 kA",
+    "standard": "OIP",
+    "pdf": "/catalog/transformer/SUCI_Transformer_and_Wall_Bushings_download.pdf",
+    "language": "en",
+    "media": [
+      {
+        "src": "/catalog/transformer/transformer-p38-1.webp",
+        "kind": "drawing"
+      }
+    ],
+    "columns": [
+      {
+        "zh": "型号",
+        "en": "Model"
+      },
+      {
+        "zh": "产品代号",
+        "en": "Product code"
+      },
+      {
+        "zh": "额定电流 (kA)",
+        "en": "Rated current (kA)"
+      },
+      {
+        "zh": "总长 L (mm)",
+        "en": "Total length L (mm)"
+      },
+      {
+        "zh": "浸油长度 L1 (mm)",
+        "en": "Length in oil L1 (mm)"
+      },
+      {
+        "zh": "CT 长度 L2 (mm)",
+        "en": "CT length L2 (mm)"
+      },
+      {
+        "zh": "公称爬距 (mm)",
+        "en": "Nominal creepage distance (mm)"
+      },
+      {
+        "zh": "瓷件 L3 (mm)",
+        "en": "Porcelain L3 (mm)"
+      },
+      {
+        "zh": "瓷件 D1 (mm)",
+        "en": "Porcelain D1 (mm)"
+      },
+      {
+        "zh": "油中最大直径 D2 (mm)",
+        "en": "Max. oil-side diameter D2 (mm)"
+      },
+      {
+        "zh": "安装法兰 L4 (mm)",
+        "en": "Mounting flange L4 (mm)"
+      },
+      {
+        "zh": "安装法兰 D3 (mm)",
+        "en": "Mounting flange D3 (mm)"
+      },
+      {
+        "zh": "安装法兰 D4 (mm)",
+        "en": "Mounting flange D4 (mm)"
+      },
+      {
+        "zh": "安装法兰 H (mm)",
+        "en": "Mounting flange H (mm)"
+      },
+      {
+        "zh": "安装法兰 R (mm)",
+        "en": "Mounting flange R (mm)"
+      },
+      {
+        "zh": "安装法兰孔数 n1",
+        "en": "Flange hole count n1"
+      },
+      {
+        "zh": "安装法兰孔径 d1 (mm)",
+        "en": "Flange hole diameter d1 (mm)"
+      },
+      {
+        "zh": "空气端端子 L5 (mm)",
+        "en": "Air-side terminal L5 (mm)"
+      },
+      {
+        "zh": "空气端端子 A11 (mm)",
+        "en": "Air-side terminal A11 (mm)"
+      },
+      {
+        "zh": "空气端端子 A12 (mm)",
+        "en": "Air-side terminal A12 (mm)"
+      },
+      {
+        "zh": "空气端端子 B11 (mm)",
+        "en": "Air-side terminal B11 (mm)"
+      },
+      {
+        "zh": "空气端端子 B12 (mm)",
+        "en": "Air-side terminal B12 (mm)"
+      },
+      {
+        "zh": "空气端端子 C11 (mm)",
+        "en": "Air-side terminal C11 (mm)"
+      },
+      {
+        "zh": "空气端端子孔数 n2",
+        "en": "Air-side terminal hole count n2"
+      },
+      {
+        "zh": "空气端端子 d2 (mm)",
+        "en": "Air-side terminal d2 (mm)"
+      },
+      {
+        "zh": "变压器端端子 L6 (mm)",
+        "en": "Transformer-side terminal L6 (mm)"
+      },
+      {
+        "zh": "变压器端端子 D5 (mm)",
+        "en": "Transformer-side terminal D5 (mm)"
+      },
+      {
+        "zh": "变压器端端子 B21 (mm)",
+        "en": "Transformer-side terminal B21 (mm)"
+      },
+      {
+        "zh": "变压器端端子 B22 (mm)",
+        "en": "Transformer-side terminal B22 (mm)"
+      },
+      {
+        "zh": "变压器端端子 C21 (mm)",
+        "en": "Transformer-side terminal C21 (mm)"
+      },
+      {
+        "zh": "变压器端端子 C22 (mm)",
+        "en": "Transformer-side terminal C22 (mm)"
+      },
+      {
+        "zh": "变压器端端子 C23 (mm)",
+        "en": "Transformer-side terminal C23 (mm)"
+      },
+      {
+        "zh": "变压器端端子孔数 n3",
+        "en": "Transformer-side terminal hole count n3"
+      },
+      {
+        "zh": "变压器端端子 d3 (mm)",
+        "en": "Transformer-side terminal d3 (mm)"
+      },
+      {
+        "zh": "重量 (kg)",
+        "en": "Weight (kg)"
+      }
+    ],
+    "highlights": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "records": [
+      {
+        "id": "transformer-63343",
+        "model": "BRW-40.5/31500-4",
+        "page": 38,
+        "values": [
+          "BRW-40.5/31500-4",
+          "63343",
+          "31.5",
+          "1320",
+          "472",
+          "20",
+          "1507",
+          "500",
+          "695",
+          "552",
+          "70",
+          "700",
+          "640",
+          "24",
+          "288",
+          "16",
+          "24",
+          "250",
+          "200",
+          "550",
+          "25",
+          "50",
+          "50",
+          "16",
+          "14",
+          "180",
+          "345",
+          "30",
+          "60",
+          "60",
+          "60",
+          "—",
+          "12",
+          "18",
+          "607"
+        ],
+        "aliases": [
+          "63343"
+        ]
+      }
+    ],
+    "note": {
+      "zh": "如有爬电距离、互感器安装高度或端子镀层要求，请在询价时注明。",
+      "en": "Include any requirements for creepage distance, current transformer mounting height or terminal plating."
+    }
+  }
+]

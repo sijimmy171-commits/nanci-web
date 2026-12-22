@@ -29,6 +29,7 @@ function getStorageImagePattern() {
 const storageImagePattern = getStorageImagePattern();
 
 const nextConfig: NextConfig = {
+  devIndicators: process.env.GLASS_PREVIEW === '1' ? false : undefined,
   images: {
     remotePatterns: storageImagePattern ? [storageImagePattern] : [],
   },

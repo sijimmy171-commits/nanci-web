@@ -1,4 +1,5 @@
 import 'server-only';
+import { catalogPreview } from '@/lib/catalog-preview';
 import { defaultLocale, type Locale } from './i18n';
 import { getSiteContentOverrides, resolveTranslatedField, type SiteContentOverrides } from './site-content-overrides';
 
@@ -632,6 +633,7 @@ export function resolveDictionary(locale: Locale, config?: SiteConfigLike | null
 }
 
 export async function getResolvedDictionary(locale: Locale, config?: SiteConfigLike | null) {
+  if (catalogPreview) return resolveDictionary(locale, config);
   const overrides = await getSiteContentOverrides();
   return resolveDictionary(locale, config, overrides);
 }

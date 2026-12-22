@@ -1,0 +1,3285 @@
+[
+  {
+    "key": "standard",
+    "en": "Standard Profile",
+    "zh": "标准型",
+    "standard": "GB & IEC",
+    "media": [
+      {
+        "src": "/glass/standard_photo.png",
+        "figure": ""
+      },
+      {
+        "src": "/glass/standard_figure1.png",
+        "figure": "1"
+      },
+      {
+        "src": "/glass/standard_figure2.png",
+        "figure": "2"
+      },
+      {
+        "src": "/glass/standard_figure3.png",
+        "figure": "3"
+      }
+    ],
+    "columns": [
+      {
+        "id": "type",
+        "en": "Type",
+        "zh": "绝缘子型号"
+      },
+      {
+        "id": "iec_type",
+        "en": "IEC Type",
+        "zh": "IEC标准绝缘子"
+      },
+      {
+        "id": "diameter",
+        "en": "Diameter D (mm)",
+        "zh": "公称直径 D(mm)"
+      },
+      {
+        "id": "spacing",
+        "en": "Spacing H (mm)",
+        "zh": "结构高度 H(mm)"
+      },
+      {
+        "id": "creepage",
+        "en": "Creepage Distance L (mm)",
+        "zh": "公称爬电距离 L(mm)"
+      },
+      {
+        "id": "coupling",
+        "en": "Size of Coupling (mm)",
+        "zh": "连接标记 (mm)"
+      },
+      {
+        "id": "failing_load",
+        "en": "Mechanical Failing Load (kN)",
+        "zh": "额定机械破坏符合 (kN)"
+      },
+      {
+        "id": "routine_test",
+        "en": "Mechanical Routine Test(kN)",
+        "zh": "逐个拉伸负荷试验 (kN)"
+      },
+      {
+        "id": "dry",
+        "en": "Power Frequency withstand Voltage (Dry) (kV)",
+        "zh": "工频干耐受电压 (kV)"
+      },
+      {
+        "id": "wet",
+        "en": "Power Frequency withstand Voltage (Wet) (kV)",
+        "zh": "工频湿耐受电压 (kV)"
+      },
+      {
+        "id": "lightning",
+        "en": "Lighting Implulse Withstand Voltage (kV)",
+        "zh": "雷电冲击耐受电压 (kV)"
+      },
+      {
+        "id": "impulse",
+        "en": "Implulse Withstand Voltage (p.u.)",
+        "zh": "冲击过电压击穿耐受电压(p.u.)"
+      },
+      {
+        "id": "puncture",
+        "en": "Min Power Frequency Puncture Voltage (kV)",
+        "zh": "最小工频击穿耐受电压(kV)"
+      },
+      {
+        "id": "radio",
+        "en": "Radio Interference Voltage 10KV,1MHz (μV)",
+        "zh": "无线电干扰 10KV1MHz(μV)"
+      },
+      {
+        "id": "corona",
+        "en": "Corona Test (pin & cap)",
+        "zh": "可见电晕 电压脚/帽(kV)"
+      },
+      {
+        "id": "arc",
+        "en": "Power Frequency Electric Arc Test",
+        "zh": "工频电弧实验"
+      },
+      {
+        "id": "weight",
+        "en": "Net Weight Per Unit(kg)",
+        "zh": "绝缘子单片重量（kg）"
+      }
+    ],
+    "translations": {},
+    "records": [
+      {
+        "id": "standard-1-lxp1-70",
+        "page": 12,
+        "values": [
+          "LXP1-70",
+          "U70BL/146",
+          "255",
+          "146",
+          "320",
+          "16",
+          "70",
+          "35",
+          "70",
+          "40",
+          "100",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "3.6"
+        ]
+      },
+      {
+        "id": "standard-2-lxp2-70",
+        "page": 12,
+        "values": [
+          "LXP2-70",
+          "U70BS/127",
+          "255",
+          "127",
+          "320",
+          "16",
+          "70",
+          "35",
+          "70",
+          "40",
+          "100",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "3.5"
+        ]
+      },
+      {
+        "id": "standard-3-lxp-100",
+        "page": 12,
+        "values": [
+          "LXP-100",
+          "U100BL/146",
+          "255",
+          "146",
+          "320",
+          "16",
+          "100",
+          "50",
+          "70",
+          "40",
+          "100",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "4.0"
+        ]
+      },
+      {
+        "id": "standard-4-lxp2-100",
+        "page": 12,
+        "values": [
+          "LXP2-100",
+          "U100BS/127",
+          "255",
+          "127",
+          "320",
+          "16",
+          "100",
+          "50",
+          "70",
+          "40",
+          "100",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "4.0"
+        ]
+      },
+      {
+        "id": "standard-5-lxp-120",
+        "page": 12,
+        "values": [
+          "LXP-120",
+          "U120B/146",
+          "255",
+          "146",
+          "320",
+          "16",
+          "120",
+          "60",
+          "70",
+          "40",
+          "100",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "4.2"
+        ]
+      },
+      {
+        "id": "standard-6-lxp2-120",
+        "page": 12,
+        "values": [
+          "LXP2-120",
+          "U120B/127",
+          "255",
+          "127",
+          "320",
+          "16",
+          "120",
+          "60",
+          "70",
+          "40",
+          "100",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "4.0"
+        ]
+      },
+      {
+        "id": "standard-7-lxp-160",
+        "page": 13,
+        "values": [
+          "LXP-160",
+          "U160BL/170",
+          "280",
+          "170",
+          "400",
+          "20",
+          "160",
+          "80",
+          "75",
+          "45",
+          "110",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "6.5"
+        ]
+      },
+      {
+        "id": "standard-8-lxp1-160",
+        "page": 13,
+        "values": [
+          "LXP1-160",
+          "U160B/155",
+          "280",
+          "155",
+          "450",
+          "20",
+          "160",
+          "80",
+          "75",
+          "45",
+          "110",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "6.3"
+        ]
+      },
+      {
+        "id": "standard-9-lxp3-160",
+        "page": 13,
+        "values": [
+          "LXP3-160",
+          "U160B/155",
+          "280",
+          "155",
+          "400",
+          "20",
+          "160",
+          "80",
+          "75",
+          "45",
+          "110",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "6.3"
+        ]
+      },
+      {
+        "id": "standard-10-lxp4-160",
+        "page": 13,
+        "values": [
+          "LXP4-160",
+          "U160BS/146",
+          "280",
+          "146",
+          "400",
+          "20",
+          "160",
+          "80",
+          "75",
+          "45",
+          "110",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "6.3"
+        ]
+      },
+      {
+        "id": "standard-11-lxp2-210",
+        "page": 13,
+        "values": [
+          "LXP2-210",
+          "U210B/170",
+          "280",
+          "170",
+          "460",
+          "20",
+          "210",
+          "105",
+          "85",
+          "45",
+          "125",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "6.9"
+        ]
+      },
+      {
+        "id": "standard-12-lxp3-210",
+        "page": 13,
+        "values": [
+          "LXP3-210",
+          "U210B/170",
+          "280",
+          "170",
+          "400",
+          "20",
+          "210",
+          "105",
+          "75",
+          "45",
+          "110",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "6.9"
+        ]
+      },
+      {
+        "id": "standard-13-lxp-240",
+        "page": 14,
+        "values": [
+          "LXP-240",
+          "U240B/170",
+          "280",
+          "170",
+          "400",
+          "24",
+          "240",
+          "120",
+          "75",
+          "45",
+          "110",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "6.9"
+        ]
+      },
+      {
+        "id": "standard-14-lxp2-240",
+        "page": 14,
+        "values": [
+          "LXP2-240",
+          "U240B/170",
+          "280",
+          "170",
+          "460",
+          "24",
+          "240",
+          "120",
+          "85",
+          "50",
+          "110",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "6.9"
+        ]
+      },
+      {
+        "id": "standard-15-lxp-300",
+        "page": 14,
+        "values": [
+          "LXP-300",
+          "U300B/195",
+          "320",
+          "195",
+          "485",
+          "24",
+          "300",
+          "150",
+          "85",
+          "50",
+          "130",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "10.6"
+        ]
+      },
+      {
+        "id": "standard-16-lxp-420",
+        "page": 14,
+        "values": [
+          "LXP-420",
+          "U420/205",
+          "360",
+          "205",
+          "550",
+          "28",
+          "420",
+          "210",
+          "90",
+          "55",
+          "140",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "16.0"
+        ]
+      },
+      {
+        "id": "standard-17-lxp-550",
+        "page": 14,
+        "values": [
+          "LXP-550",
+          "U550B/240",
+          "380",
+          "240",
+          "620",
+          "32",
+          "550",
+          "275",
+          "95",
+          "55",
+          "145",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "21.5"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "stain",
+    "en": "Stain-resistant Profile",
+    "zh": "耐污型",
+    "standard": "GB & IEC",
+    "media": [
+      {
+        "src": "/glass/stain_photo.png",
+        "figure": ""
+      },
+      {
+        "src": "/glass/stain_figure4.png",
+        "figure": "4"
+      },
+      {
+        "src": "/glass/stain_figure5.png",
+        "figure": "5"
+      },
+      {
+        "src": "/glass/stain_figure6.png",
+        "figure": "6"
+      }
+    ],
+    "columns": [
+      {
+        "id": "type",
+        "en": "Type",
+        "zh": "绝缘子型号"
+      },
+      {
+        "id": "iec_type",
+        "en": "IEC Type",
+        "zh": "IEC标准绝缘子"
+      },
+      {
+        "id": "diameter",
+        "en": "Diameter D (mm)",
+        "zh": "公称直径 D(mm)"
+      },
+      {
+        "id": "spacing",
+        "en": "Spacing H (mm)",
+        "zh": "结构高度 H(mm)"
+      },
+      {
+        "id": "creepage",
+        "en": "Creepage Distance L (mm)",
+        "zh": "公称爬电距离 L(mm)"
+      },
+      {
+        "id": "coupling",
+        "en": "Size of Coupling (mm)",
+        "zh": "连接标记 (mm)"
+      },
+      {
+        "id": "failing_load",
+        "en": "Mechanical Failing Load (kN)",
+        "zh": "额定机械破坏符合 (kN)"
+      },
+      {
+        "id": "routine_test",
+        "en": "Mechanical Routine Test (kN)",
+        "zh": "逐个拉伸负荷试验 (kN)"
+      },
+      {
+        "id": "dry",
+        "en": "Power Frequency withstand Voltage(Dry) (kV)",
+        "zh": "工频干耐受电压 (kV)"
+      },
+      {
+        "id": "wet",
+        "en": "Power Frequency withstand Voltage (Wet) (kV)",
+        "zh": "工频湿耐受电压 (kV)"
+      },
+      {
+        "id": "lightning",
+        "en": "Lighting Implulse Withstand Voltage (kV)",
+        "zh": "雷电冲击耐受电压 (kV)"
+      },
+      {
+        "id": "impulse",
+        "en": "Implulse Withstand Voltage (p.u.)",
+        "zh": "冲击过电压击穿耐受电压(p.u.)"
+      },
+      {
+        "id": "puncture",
+        "en": "Min Power Frequency Puncture Voltage (kV)",
+        "zh": "最小工频击穿耐受电压(kV)"
+      },
+      {
+        "id": "radio",
+        "en": "Radio Interference Voltage 10KV,1MHz (μV)",
+        "zh": "无线电干扰 10KV1MHz(μV)"
+      },
+      {
+        "id": "corona",
+        "en": "Corona Test (pin & cap)",
+        "zh": "可见电晕 电压脚/帽(kV)"
+      },
+      {
+        "id": "arc",
+        "en": "Power Frequency Electric Arc Test",
+        "zh": "工频电弧实验"
+      },
+      {
+        "id": "weight",
+        "en": "Net Weight Per Unit(kg)",
+        "zh": "绝缘子单片重量（kg）"
+      }
+    ],
+    "translations": {},
+    "records": [
+      {
+        "id": "stain-1-lxwp4-70",
+        "page": 16,
+        "values": [
+          "LXWP4-70",
+          "U70BP/146",
+          "260",
+          "146",
+          "400",
+          "16",
+          "70",
+          "35",
+          "80",
+          "45",
+          "110",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "5.0"
+        ]
+      },
+      {
+        "id": "stain-2-lxwp5-70",
+        "page": 16,
+        "values": [
+          "LXWP5-70",
+          "U70BLP/146",
+          "280",
+          "146",
+          "400",
+          "16",
+          "70",
+          "35",
+          "85",
+          "50",
+          "125",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "5.5"
+        ]
+      },
+      {
+        "id": "stain-3-lxwp6-70",
+        "page": 16,
+        "values": [
+          "LXWP6-70",
+          "U70BP/146",
+          "320",
+          "146",
+          "550",
+          "16",
+          "70",
+          "35",
+          "90",
+          "55",
+          "140",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "7.5"
+        ]
+      },
+      {
+        "id": "stain-4-lxwp3-100",
+        "page": 16,
+        "values": [
+          "LXWP3-100",
+          "U100BLP/146",
+          "260",
+          "146",
+          "400",
+          "16",
+          "100",
+          "50",
+          "80",
+          "45",
+          "110",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "5.0"
+        ]
+      },
+      {
+        "id": "stain-5-lxwp4-100",
+        "page": 16,
+        "values": [
+          "LXWP4-100",
+          "U100BLP/146",
+          "280",
+          "146",
+          "450",
+          "16",
+          "100",
+          "50",
+          "85",
+          "50",
+          "125",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "5.5"
+        ]
+      },
+      {
+        "id": "stain-6-lxwp6-100",
+        "page": 16,
+        "values": [
+          "LXWP6-100",
+          "U100BP/146",
+          "320",
+          "146",
+          "550",
+          "16",
+          "100",
+          "50",
+          "90",
+          "55",
+          "140",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "7.5"
+        ]
+      },
+      {
+        "id": "stain-7-lxwp3-120",
+        "page": 17,
+        "values": [
+          "LXWP3-120",
+          "U120BLP/146",
+          "260",
+          "146",
+          "400",
+          "16",
+          "120",
+          "60",
+          "80",
+          "45",
+          "110",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "5.0"
+        ]
+      },
+      {
+        "id": "stain-8-lxwp4-120",
+        "page": 17,
+        "values": [
+          "LXWP4-120",
+          "U120BLP/146",
+          "280",
+          "146",
+          "450",
+          "16",
+          "120",
+          "60",
+          "85",
+          "50",
+          "125",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "5.5"
+        ]
+      },
+      {
+        "id": "stain-9-lxwp6-120",
+        "page": 17,
+        "values": [
+          "LXWP6-120",
+          "U120BP/146",
+          "320",
+          "146",
+          "550",
+          "16",
+          "120",
+          "60",
+          "90",
+          "55",
+          "140",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "7.5"
+        ]
+      },
+      {
+        "id": "stain-10-lxwp3-160",
+        "page": 17,
+        "values": [
+          "LXWP3-160",
+          "U160BSP/155",
+          "280",
+          "155",
+          "450",
+          "20",
+          "160",
+          "80",
+          "85",
+          "50",
+          "125",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "7.0"
+        ]
+      },
+      {
+        "id": "stain-11-lxwp4-160",
+        "page": 17,
+        "values": [
+          "LXWP4-160",
+          "U160BP/170",
+          "280",
+          "170",
+          "450",
+          "20",
+          "160",
+          "80",
+          "85",
+          "50",
+          "125",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "7.2"
+        ]
+      },
+      {
+        "id": "stain-12-lxwp5-160",
+        "page": 17,
+        "values": [
+          "LXWP5-160",
+          "U160BLP/170",
+          "320",
+          "170",
+          "550",
+          "20",
+          "160",
+          "80",
+          "90",
+          "55",
+          "140",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "9.2"
+        ]
+      },
+      {
+        "id": "stain-13-lxwp6-160",
+        "page": 18,
+        "values": [
+          "LXWP6-160",
+          "U160BP/155",
+          "320",
+          "155",
+          "550",
+          "20",
+          "160",
+          "80",
+          "90",
+          "55",
+          "140",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "9.0"
+        ]
+      },
+      {
+        "id": "stain-14-lxwp7-160",
+        "page": 18,
+        "values": [
+          "LXWP7-160",
+          "U160BSP/146",
+          "320",
+          "146",
+          "550",
+          "20",
+          "160",
+          "80",
+          "90",
+          "55",
+          "140",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "8.8"
+        ]
+      },
+      {
+        "id": "stain-15-lxwp3-210",
+        "page": 18,
+        "values": [
+          "LXWP3-210",
+          "U210BP/170",
+          "320",
+          "170",
+          "550",
+          "20",
+          "210",
+          "105",
+          "90",
+          "55",
+          "140",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "10.0"
+        ]
+      },
+      {
+        "id": "stain-16-lxwp3-240",
+        "page": 18,
+        "values": [
+          "LXWP3-240",
+          "U240BP/170",
+          "320",
+          "170",
+          "550",
+          "24",
+          "240",
+          "120",
+          "90",
+          "55",
+          "140",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "10.5"
+        ]
+      },
+      {
+        "id": "stain-17-lxwp4-240",
+        "page": 18,
+        "values": [
+          "LXWP4-240",
+          "U240BP/170",
+          "320",
+          "170",
+          "550",
+          "20",
+          "240",
+          "120",
+          "90",
+          "55",
+          "140",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "10.5"
+        ]
+      },
+      {
+        "id": "stain-18-lxwp-300",
+        "page": 18,
+        "values": [
+          "LXWP-300",
+          "U300BP/195",
+          "390",
+          "195",
+          "710",
+          "24",
+          "300",
+          "150",
+          "95",
+          "60",
+          "150",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "14.0"
+        ]
+      },
+      {
+        "id": "stain-19-lxwp3-300",
+        "page": 19,
+        "values": [
+          "LXWP3-300",
+          "U300BP/195",
+          "380",
+          "195",
+          "635",
+          "24",
+          "300",
+          "150",
+          "95",
+          "60",
+          "150",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "14.0"
+        ]
+      },
+      {
+        "id": "stain-20-lxwp-420",
+        "page": 19,
+        "values": [
+          "LXWP-420",
+          "U420BP/205",
+          "380",
+          "205",
+          "620",
+          "28",
+          "420",
+          "210",
+          "90",
+          "55",
+          "140",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "16.5"
+        ]
+      },
+      {
+        "id": "stain-21-lxwp-550",
+        "page": 19,
+        "values": [
+          "LXWP-550",
+          "U550BP/240",
+          "380",
+          "240",
+          "650",
+          "32",
+          "550",
+          "275",
+          "95",
+          "55",
+          "145",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "20.5"
+        ]
+      },
+      {
+        "id": "stain-22-lxwp1-550",
+        "page": 19,
+        "values": [
+          "LXWP1-550",
+          "U550BP/240",
+          "380",
+          "240",
+          "710",
+          "32",
+          "550",
+          "275",
+          "95",
+          "60",
+          "145",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "20.5"
+        ]
+      },
+      {
+        "id": "stain-23-lxwp-760",
+        "page": 19,
+        "values": [
+          "LXWP-760",
+          "U760BP/280",
+          "420",
+          "280",
+          "700",
+          "36",
+          "760",
+          "380",
+          "90",
+          "55",
+          "140",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "22.0"
+        ]
+      },
+      {
+        "id": "stain-24-lxwp-840",
+        "page": 19,
+        "values": [
+          "LXWP-840",
+          "U840BP/300",
+          "420",
+          "300",
+          "710",
+          "40",
+          "840",
+          "420",
+          "95",
+          "60",
+          "145",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "24.5"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "ordinary",
+    "en": "Open Air Profile / AC",
+    "zh": "空气动力型 / 交流",
+    "standard": "GB & IEC",
+    "media": [
+      {
+        "src": "/glass/ordinary_photo.png",
+        "figure": ""
+      },
+      {
+        "src": "/glass/ordinary_drawing.png",
+        "figure": "7"
+      }
+    ],
+    "columns": [
+      {
+        "id": "type",
+        "en": "Type",
+        "zh": "绝缘子型号"
+      },
+      {
+        "id": "iec_type",
+        "en": "IEC Type",
+        "zh": "IEC标准绝缘子"
+      },
+      {
+        "id": "diameter",
+        "en": "Diameter D (mm)",
+        "zh": "公称直径 D(mm)"
+      },
+      {
+        "id": "spacing",
+        "en": "Spacing H (mm)",
+        "zh": "结构高度 H(mm)"
+      },
+      {
+        "id": "creepage",
+        "en": "Creepage Distance L (mm)",
+        "zh": "公称爬电距离 L(mm)"
+      },
+      {
+        "id": "coupling",
+        "en": "Size of Coupling (mm)",
+        "zh": "连接标记 (mm)"
+      },
+      {
+        "id": "failing_load",
+        "en": "Mechanical Failing Load (kN)",
+        "zh": "额定机械破坏符合 (kN)"
+      },
+      {
+        "id": "routine_test",
+        "en": "Mechanical Routine Test(kN)",
+        "zh": "逐个拉伸负荷试验(kN)"
+      },
+      {
+        "id": "dry",
+        "en": "Power Frequency withstand Voltage(Dry) (kV)",
+        "zh": "工频干耐受电压(kV)"
+      },
+      {
+        "id": "wet",
+        "en": "Power Frequency withstand Voltage (Wet) (kV)",
+        "zh": "工频湿耐受电压(kV)"
+      },
+      {
+        "id": "lightning",
+        "en": "Lighting Implulse Withstand Voltage (kV)",
+        "zh": "雷电冲击耐受电压(kV)"
+      },
+      {
+        "id": "impulse",
+        "en": "Implulse Withstand Voltage (p.u.)",
+        "zh": "冲击过电压击穿耐受电压(p.u.)"
+      },
+      {
+        "id": "puncture",
+        "en": "Min Power Frequency Puncture Voltage (kV)",
+        "zh": "最小工频击穿耐受电压(kV)"
+      },
+      {
+        "id": "radio",
+        "en": "Radio Interference Voltage 10KV,1MHz (μV)",
+        "zh": "无线电干扰 10KV1MHz(μV)"
+      },
+      {
+        "id": "corona",
+        "en": "Corona Test (pin & cap)",
+        "zh": "可见电晕 电压脚/帽(kV)"
+      },
+      {
+        "id": "arc",
+        "en": "Power Frequency Electric Arc Test",
+        "zh": "工频电弧实验"
+      },
+      {
+        "id": "weight",
+        "en": "Net Weight Per Unit(kg)",
+        "zh": "绝缘子单片重量（kg）"
+      }
+    ],
+    "translations": {},
+    "records": [
+      {
+        "id": "ordinary-1-lxap-70",
+        "page": 23,
+        "values": [
+          "LXAP-70",
+          "U70BP/146M",
+          "380",
+          "146",
+          "365",
+          "16",
+          "70",
+          "35",
+          "55",
+          "45",
+          "90",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "5.3"
+        ]
+      },
+      {
+        "id": "ordinary-2-lxap-100",
+        "page": 23,
+        "values": [
+          "LXAP-100",
+          "U100BP/146M",
+          "380",
+          "146",
+          "365",
+          "16",
+          "100",
+          "50",
+          "55",
+          "45",
+          "90",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "5.2"
+        ]
+      },
+      {
+        "id": "ordinary-3-lxap-120",
+        "page": 23,
+        "values": [
+          "LXAP-120",
+          "U120BP/146M",
+          "380",
+          "146",
+          "365",
+          "16",
+          "120",
+          "60",
+          "55",
+          "45",
+          "90",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "5.4"
+        ]
+      },
+      {
+        "id": "ordinary-4-lxap-160",
+        "page": 23,
+        "values": [
+          "LXAP-160",
+          "U160BP/155M",
+          "420",
+          "155",
+          "380",
+          "20",
+          "160",
+          "80",
+          "60",
+          "50",
+          "95",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "7.2"
+        ]
+      },
+      {
+        "id": "ordinary-5-lxap-210",
+        "page": 23,
+        "values": [
+          "LXAP-210",
+          "U210BP/170M",
+          "420",
+          "170",
+          "380",
+          "20",
+          "210",
+          "105",
+          "60",
+          "50",
+          "95",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "7.3"
+        ]
+      },
+      {
+        "id": "ordinary-6-lxap-240",
+        "page": 23,
+        "values": [
+          "LXAP-240",
+          "U240BP/170M",
+          "420",
+          "170",
+          "380",
+          "24",
+          "240",
+          "120",
+          "60",
+          "50",
+          "95",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "7.5"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "dc",
+    "en": "DC Profile",
+    "zh": "直流型",
+    "standard": "GB & IEC",
+    "media": [],
+    "columns": [
+      {
+        "id": "type",
+        "en": "Type",
+        "zh": "绝缘子型号"
+      },
+      {
+        "id": "iec_type",
+        "en": "IEC Type",
+        "zh": "IEC标准绝缘子"
+      },
+      {
+        "id": "diameter",
+        "en": "Diameter D (mm)",
+        "zh": "公称直径D(mm)"
+      },
+      {
+        "id": "spacing",
+        "en": "Spacing H (mm)",
+        "zh": "结构高度H(mm)"
+      },
+      {
+        "id": "creepage",
+        "en": "Creepage Distance L (mm)",
+        "zh": "公称爬电距离L(mm)"
+      },
+      {
+        "id": "coupling",
+        "en": "Size of Coupling (mm)",
+        "zh": "连接标记(mm)"
+      },
+      {
+        "id": "failing_load",
+        "en": "Mechanical Failing Load (kN)",
+        "zh": "额定机械破坏符合(kN)"
+      },
+      {
+        "id": "routine_test",
+        "en": "Mechanical Routine Test (kN)",
+        "zh": "逐个拉伸负荷试验(kN)"
+      },
+      {
+        "id": "dry",
+        "en": "Anodic DC Power Dry Withstand Voltage (kV)",
+        "zh": "直流干耐受电压(kV)"
+      },
+      {
+        "id": "wet",
+        "en": "Anodic DC Power Wet Withstand Voltage (kV)",
+        "zh": "直流湿耐受电压(kV)"
+      },
+      {
+        "id": "lightning",
+        "en": "Lighting Implulse Withstand Voltage (kV)",
+        "zh": "雷电冲击耐受电压(kV)"
+      },
+      {
+        "id": "impulse",
+        "en": "Implulse Withstand Voltage (p.u.)",
+        "zh": "冲击过电压击穿耐受电压(p.u.)"
+      },
+      {
+        "id": "sf6",
+        "en": "SF6 Puncture Withstand Voltage (kV)",
+        "zh": "SF6击穿耐受电压kV"
+      },
+      {
+        "id": "radio",
+        "en": "Radio Interference Voltage 10KV,1MHz (μV)",
+        "zh": "无线电干扰10KV1MHz(μV)"
+      },
+      {
+        "id": "corona",
+        "en": "DC Corona Test (pin & cap) (kV)",
+        "zh": "直流可见电晕电压脚/帽(kV)"
+      },
+      {
+        "id": "weight",
+        "en": "Net Weight Per Unit(kg)",
+        "zh": "绝缘子单片重量(kg)"
+      }
+    ],
+    "translations": {},
+    "records": [
+      {
+        "id": "dc-1-lxzp-160",
+        "page": 20,
+        "values": [
+          "LXZP-160",
+          "U160BP/170H",
+          "320",
+          "170",
+          "550",
+          "20",
+          "160",
+          "80",
+          "150",
+          "65",
+          "140",
+          "2.8",
+          "225",
+          "≤50",
+          "≥50",
+          "9.7"
+        ]
+      },
+      {
+        "id": "dc-2-lxzp-210",
+        "page": 20,
+        "values": [
+          "LXZP-210",
+          "U210BP/170H",
+          "320",
+          "170",
+          "550",
+          "20",
+          "210",
+          "105",
+          "150",
+          "65",
+          "140",
+          "2.8",
+          "225",
+          "≤50",
+          "≥50",
+          "10.2"
+        ]
+      },
+      {
+        "id": "dc-3-lxzp-240",
+        "page": 20,
+        "values": [
+          "LXZP-240",
+          "U240BP/170H",
+          "320",
+          "170",
+          "550",
+          "24",
+          "240",
+          "120",
+          "150",
+          "65",
+          "140",
+          "2.8",
+          "225",
+          "≤50",
+          "≥50",
+          "10.5"
+        ]
+      },
+      {
+        "id": "dc-4-lxzp-300",
+        "page": 20,
+        "values": [
+          "LXZP-300",
+          "U300BP1/195H",
+          "390",
+          "195",
+          "710",
+          "24",
+          "300",
+          "150",
+          "150",
+          "65",
+          "140",
+          "2.8",
+          "225",
+          "≤50",
+          "≥50",
+          "15.4"
+        ]
+      },
+      {
+        "id": "dc-5-lxzp1-300",
+        "page": 20,
+        "values": [
+          "LXZP1-300",
+          "U300BP/195H",
+          "380",
+          "195",
+          "635",
+          "24",
+          "300",
+          "150",
+          "170",
+          "75",
+          "155",
+          "2.8",
+          "225",
+          "≤50",
+          "≥50",
+          "16.0"
+        ]
+      },
+      {
+        "id": "dc-6-lxzp-420",
+        "page": 20,
+        "values": [
+          "LXZP-420",
+          "U420BP/205H",
+          "360",
+          "205",
+          "550",
+          "28",
+          "420",
+          "210",
+          "150",
+          "65",
+          "140",
+          "2.8",
+          "225",
+          "≤50",
+          "≥50",
+          "14.6"
+        ]
+      },
+      {
+        "id": "dc-7-lxzp1-420",
+        "page": 21,
+        "values": [
+          "LXZP1-420",
+          "U420BP1/205H",
+          "380",
+          "205",
+          "620",
+          "28",
+          "420",
+          "210",
+          "160",
+          "70",
+          "150",
+          "2.8",
+          "225",
+          "≤50",
+          "≥50",
+          "18.9"
+        ]
+      },
+      {
+        "id": "dc-8-lxzp-550",
+        "page": 21,
+        "values": [
+          "LXZP-550",
+          "U550BP/240H",
+          "380",
+          "240",
+          "650",
+          "32",
+          "550",
+          "275",
+          "160",
+          "70",
+          "150",
+          "2.8",
+          "225",
+          "≤50",
+          "≥50",
+          "19.1"
+        ]
+      },
+      {
+        "id": "dc-9-lxzp1-550",
+        "page": 21,
+        "values": [
+          "LXZP1-550",
+          "U550BP1/240H",
+          "380",
+          "240",
+          "710",
+          "32",
+          "550",
+          "275",
+          "160",
+          "70",
+          "150",
+          "2.8",
+          "225",
+          "≤50",
+          "≥50",
+          "22.0"
+        ]
+      },
+      {
+        "id": "dc-10-lxzp-840",
+        "page": 21,
+        "values": [
+          "LXZP-840",
+          "U840BP/300H",
+          "420",
+          "300",
+          "710",
+          "40",
+          "840",
+          "420",
+          "170",
+          "75",
+          "155",
+          "2.8",
+          "225",
+          "≤50",
+          "≥50",
+          "24.5"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "double",
+    "en": "Double-Umbrella Profile",
+    "zh": "双伞型",
+    "standard": "GB & IEC",
+    "media": [
+      {
+        "src": "/glass/double_figure.png",
+        "figure": "9"
+      }
+    ],
+    "columns": [
+      {
+        "id": "type",
+        "en": "Type",
+        "zh": "绝缘子型号"
+      },
+      {
+        "id": "diameter",
+        "en": "Diameter D (mm)",
+        "zh": "公称直径D(mm)"
+      },
+      {
+        "id": "spacing",
+        "en": "Spacing H (mm)",
+        "zh": "结构高度H(mm)"
+      },
+      {
+        "id": "creepage",
+        "en": "Creepage Distance L (mm)",
+        "zh": "公称爬电距离L(mm)"
+      },
+      {
+        "id": "source_c5",
+        "en": "Mechanical Failing Load (kN)",
+        "zh": "连接标记(mm)"
+      },
+      {
+        "id": "source_c6",
+        "en": "Size of Coupling (mm)",
+        "zh": "额定机械破坏符合(kN)"
+      },
+      {
+        "id": "routine_test",
+        "en": "Mechanical Routine Test (kN)",
+        "zh": "逐个拉伸负荷试验(kN)"
+      },
+      {
+        "id": "dry",
+        "en": "Power Frequency withstand Voltage(Dry) (kV)",
+        "zh": "工频干耐受电压kV"
+      },
+      {
+        "id": "wet",
+        "en": "Power Frequency withstand Voltage(Wet) (kV)",
+        "zh": "工频湿耐受电压kV"
+      },
+      {
+        "id": "lightning",
+        "en": "Lighting Implulse Withstand Voltage (kV)",
+        "zh": "雷电冲击耐受电压(kV)"
+      },
+      {
+        "id": "impulse",
+        "en": "Implulse Withstand Voltage (p.u.)",
+        "zh": "冲击过电压击穿耐受电压(p.u.)"
+      },
+      {
+        "id": "puncture",
+        "en": "Min Power Frequency Puncture Voltage (kV)",
+        "zh": "最小工频击穿耐受电压kV"
+      },
+      {
+        "id": "radio",
+        "en": "Radio Interference Voltage 10KV,1MHz (μV)",
+        "zh": "无线电干扰10KV1MHz(μV)"
+      },
+      {
+        "id": "corona",
+        "en": "Corona Test (pin & cap) (kV)",
+        "zh": "可见电晕电压脚/帽(kV)"
+      },
+      {
+        "id": "arc",
+        "en": "Power Frequency Electric Arc Test",
+        "zh": "工频电弧实验"
+      },
+      {
+        "id": "weight",
+        "en": "Net Weight Per Unit(kg)",
+        "zh": "绝缘子单片重量(kg)"
+      }
+    ],
+    "translations": {},
+    "records": [
+      {
+        "id": "double-1-ug70b146-450d-16r",
+        "page": 22,
+        "values": [
+          "UG70B146/450D 16R",
+          "280",
+          "146",
+          "450",
+          "16",
+          "70",
+          "35",
+          "80",
+          "45",
+          "120",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "6.3"
+        ]
+      },
+      {
+        "id": "double-2-ug100b146-450d-16r",
+        "page": 22,
+        "values": [
+          "UG100B146/450D 16R",
+          "280",
+          "146",
+          "450",
+          "16",
+          "100",
+          "50",
+          "80",
+          "45",
+          "120",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "6.3"
+        ]
+      },
+      {
+        "id": "double-3-ug120b146-450d-16r",
+        "page": 22,
+        "values": [
+          "UG120B146/450D 16R",
+          "280",
+          "146",
+          "450",
+          "16",
+          "120",
+          "60",
+          "80",
+          "45",
+          "120",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "6.3"
+        ]
+      },
+      {
+        "id": "double-4-ug160b170-450d-20r",
+        "page": 22,
+        "values": [
+          "UG160B170/450D 20R",
+          "300",
+          "170",
+          "450",
+          "20",
+          "160",
+          "80",
+          "85",
+          "45",
+          "130",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "8.4"
+        ]
+      },
+      {
+        "id": "double-5-ug210b170-450d-20r",
+        "page": 22,
+        "values": [
+          "UG210B170/450D 20R",
+          "300",
+          "170",
+          "450",
+          "20",
+          "210",
+          "105",
+          "85",
+          "45",
+          "130",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "9.0"
+        ]
+      },
+      {
+        "id": "double-6-ug300b195-480d-24r",
+        "page": 22,
+        "values": [
+          "UG300B195/480D 24R",
+          "330",
+          "195",
+          "480",
+          "24",
+          "300",
+          "150",
+          "85",
+          "50",
+          "130",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "13.0"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "open_dc",
+    "en": "Open Air Profile / DC",
+    "zh": "空气动力型 / 直流",
+    "standard": "GB & IEC",
+    "media": [
+      {
+        "src": "/glass/open_dc_photo.png",
+        "figure": ""
+      },
+      {
+        "src": "/glass/open_dc_figure.png",
+        "figure": "7"
+      }
+    ],
+    "columns": [
+      {
+        "id": "type",
+        "en": "Type",
+        "zh": "绝缘子型号"
+      },
+      {
+        "id": "iec_type",
+        "en": "IEC Type",
+        "zh": "IEC标准绝缘子"
+      },
+      {
+        "id": "diameter",
+        "en": "Diameter D (mm)",
+        "zh": "公称直径D(mm)"
+      },
+      {
+        "id": "spacing",
+        "en": "Spacing H (mm)",
+        "zh": "结构高度H(mm)"
+      },
+      {
+        "id": "creepage",
+        "en": "Creepage Distance L (mm)",
+        "zh": "公称爬电距离L(mm)"
+      },
+      {
+        "id": "coupling",
+        "en": "Size of Coupling (mm)",
+        "zh": "连接标记(mm)"
+      },
+      {
+        "id": "failing_load",
+        "en": "Mechanical Failing Load (kN)",
+        "zh": "额定机械破坏符合(kN)"
+      },
+      {
+        "id": "routine_test",
+        "en": "Mechanical Routine Test (kN)",
+        "zh": "逐个拉伸负荷试验(kN)"
+      },
+      {
+        "id": "dry",
+        "en": "Anodic DC Power Dry Withstand Voltage (kV)",
+        "zh": "直流干耐受电压(kV)"
+      },
+      {
+        "id": "wet",
+        "en": "Anodic DC Power Wet Withstand Voltage (kV)",
+        "zh": "直流湿耐受电压(kV)"
+      },
+      {
+        "id": "lightning",
+        "en": "Lighting Implulse Withstand Voltage (kV)",
+        "zh": "雷电冲击耐受电压(kV)"
+      },
+      {
+        "id": "impulse",
+        "en": "Implulse Withstand Voltage (p.u.)",
+        "zh": "冲击过电压击穿耐受电压(p.u.)"
+      },
+      {
+        "id": "sf6",
+        "en": "SF6 Puncture Withstand Voltage (kV)",
+        "zh": "SF6击穿耐受电压kV"
+      },
+      {
+        "id": "radio",
+        "en": "Radio Interference Voltage 10KV,1MHz (μV)",
+        "zh": "无线电干扰10KV1MHz(μV)"
+      },
+      {
+        "id": "corona",
+        "en": "DC Corona Test (pin & cap) (kV)",
+        "zh": "直流可见电晕电压脚/帽(kV)"
+      },
+      {
+        "id": "weight",
+        "en": "Net Weight Per Unit(kg)",
+        "zh": "绝缘子单片重量(kg)"
+      }
+    ],
+    "translations": {},
+    "records": [
+      {
+        "id": "open-dc-1-lxazp-160",
+        "page": 24,
+        "values": [
+          "LXAZP-160",
+          "U160BP/170M",
+          "420",
+          "170",
+          "390",
+          "20",
+          "160",
+          "80",
+          "140",
+          "60",
+          "110",
+          "2.8",
+          "210",
+          "≤50",
+          "≥50",
+          "10"
+        ]
+      },
+      {
+        "id": "open-dc-2-lxazp-210",
+        "page": 24,
+        "values": [
+          "LXAZP-210",
+          "U210BP/170M",
+          "420",
+          "170",
+          "390",
+          "20",
+          "210",
+          "105",
+          "140",
+          "60",
+          "110",
+          "2.8",
+          "210",
+          "≤50",
+          "≥50",
+          "10.4"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "three_ac",
+    "en": "Three-Shells Profile / AC",
+    "zh": "三伞型 / 交流",
+    "standard": "GB & IEC",
+    "media": [
+      {
+        "src": "/glass/three_ac_photo.png",
+        "figure": ""
+      },
+      {
+        "src": "/glass/three_ac_figure.png",
+        "figure": "10"
+      }
+    ],
+    "columns": [
+      {
+        "id": "type",
+        "en": "Type",
+        "zh": "绝缘子型号"
+      },
+      {
+        "id": "diameter",
+        "en": "Diameter D (mm)",
+        "zh": "公称直径D(mm)"
+      },
+      {
+        "id": "spacing",
+        "en": "Spacing H (mm)",
+        "zh": "结构高度H(mm)"
+      },
+      {
+        "id": "creepage",
+        "en": "Creepage Distance L (mm)",
+        "zh": "公称爬电距离L(mm)"
+      },
+      {
+        "id": "source_c5",
+        "en": "Mechanical Failing Load (kN)",
+        "zh": "连接标记(mm)"
+      },
+      {
+        "id": "source_c6",
+        "en": "Size of Coupling (mm)",
+        "zh": "额定机械破坏符合(kN)"
+      },
+      {
+        "id": "routine_test",
+        "en": "Mechanical Routine Test (kN)",
+        "zh": "逐个拉伸负荷试验(kN)"
+      },
+      {
+        "id": "dry",
+        "en": "Power Frequency withstand Voltage(Dry) (kV)",
+        "zh": "工频干耐受电压kV"
+      },
+      {
+        "id": "wet",
+        "en": "Power Frequency withstand Voltage(Wet) (kV)",
+        "zh": "工频湿耐受电压kV"
+      },
+      {
+        "id": "lightning",
+        "en": "Lighting Implulse Withstand Voltage (kV)",
+        "zh": "雷电冲击耐受电压(kV)"
+      },
+      {
+        "id": "impulse",
+        "en": "Implulse Withstand Voltage (p.u.)",
+        "zh": "冲击过电压击穿耐受电压(p.u.)"
+      },
+      {
+        "id": "puncture",
+        "en": "Min Power Frequency Puncture Voltage (kV)",
+        "zh": "最小工频击穿耐受电压kV"
+      },
+      {
+        "id": "radio",
+        "en": "Radio Interference Voltage 10KV,1MHz (μV)",
+        "zh": "无线电干扰10KV1MHz(μV)"
+      },
+      {
+        "id": "corona",
+        "en": "Corona Test (pin & cap) (kV)",
+        "zh": "可见电晕电压脚/帽(kV)"
+      },
+      {
+        "id": "arc",
+        "en": "Power Frequency Electric Arc Test",
+        "zh": "工频电弧实验"
+      },
+      {
+        "id": "weight",
+        "en": "Net Weight Per Unit(kg)",
+        "zh": "绝缘子单片重量(kg)"
+      }
+    ],
+    "translations": {},
+    "records": [
+      {
+        "id": "three-ac-1-ug160b170-550t-20r",
+        "page": 25,
+        "values": [
+          "UG160B170/550T 20R",
+          "330",
+          "170",
+          "550",
+          "20",
+          "160",
+          "80",
+          "85",
+          "50",
+          "130",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "8.9"
+        ]
+      },
+      {
+        "id": "three-ac-2-ug210b170-550t-20r",
+        "page": 25,
+        "values": [
+          "UG210B170/550T 20R",
+          "330",
+          "170",
+          "550",
+          "20",
+          "210",
+          "105",
+          "85",
+          "50",
+          "130",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "10.2"
+        ]
+      },
+      {
+        "id": "three-ac-3-ug300b195-550t-24r",
+        "page": 25,
+        "values": [
+          "UG300B195/550T 24R",
+          "330",
+          "195",
+          "550",
+          "24",
+          "300",
+          "150",
+          "85",
+          "50",
+          "130",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "11.3"
+        ]
+      },
+      {
+        "id": "three-ac-4-ug300b195-635t-24r",
+        "page": 25,
+        "values": [
+          "UG300B195/635T 24R",
+          "380",
+          "195",
+          "635",
+          "24",
+          "300",
+          "150",
+          "100",
+          "60",
+          "130",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "15.3"
+        ]
+      },
+      {
+        "id": "three-ac-5-ug420b205-635t-28r",
+        "page": 25,
+        "values": [
+          "UG420B205/635T 28R",
+          "400",
+          "205",
+          "635",
+          "28",
+          "420",
+          "210",
+          "110",
+          "65",
+          "130",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "16.5"
+        ]
+      },
+      {
+        "id": "three-ac-6-ug550b240-635t-32r",
+        "page": 25,
+        "values": [
+          "UG550B240/635T 32R",
+          "400",
+          "240",
+          "635",
+          "32",
+          "550",
+          "275",
+          "110",
+          "65",
+          "130",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "17.5"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "three_dc",
+    "en": "Three-Shells Profile / DC",
+    "zh": "三伞型 / 直流",
+    "standard": "GB & IEC",
+    "media": [
+      {
+        "src": "/glass/three_dc_photo.png",
+        "figure": ""
+      },
+      {
+        "src": "/glass/three_dc_figure.png",
+        "figure": "10"
+      }
+    ],
+    "columns": [
+      {
+        "id": "type",
+        "en": "Type",
+        "zh": "绝缘子型号"
+      },
+      {
+        "id": "diameter",
+        "en": "Diameter D (mm)",
+        "zh": "公称直径D(mm)"
+      },
+      {
+        "id": "spacing",
+        "en": "Spacing H (mm)",
+        "zh": "结构高度H(mm)"
+      },
+      {
+        "id": "creepage",
+        "en": "Creepage Distance L (mm)",
+        "zh": "公称爬电距离L(mm)"
+      },
+      {
+        "id": "source_c5",
+        "en": "Mechanical Failing Load (kN)",
+        "zh": "连接标记(mm)"
+      },
+      {
+        "id": "source_c6",
+        "en": "Size of Coupling (mm)",
+        "zh": "额定机械破坏符合(kN)"
+      },
+      {
+        "id": "routine_test",
+        "en": "Mechanical Routine Test (kN)",
+        "zh": "逐个拉伸负荷试验(kN)"
+      },
+      {
+        "id": "dry",
+        "en": "Anodic DC Power Dry Withstand Voltage (kV)",
+        "zh": "直流干耐受电压(kV)"
+      },
+      {
+        "id": "wet",
+        "en": "Anodic DC Power Wet Withstand Voltage (kV)",
+        "zh": "直流湿耐受电压(kV)"
+      },
+      {
+        "id": "lightning",
+        "en": "Lighting Implulse Withstand Voltage (kV)",
+        "zh": "雷电冲击耐受电压(kV)"
+      },
+      {
+        "id": "impulse",
+        "en": "Implulse Withstand Voltage (p.u.)",
+        "zh": "冲击过电压击穿耐受电压(p.u.)"
+      },
+      {
+        "id": "sf6",
+        "en": "SF6 Puncture Withstand Voltage (kV)",
+        "zh": "SF6击穿耐受电压kV"
+      },
+      {
+        "id": "radio",
+        "en": "Radio Interference Voltage 10KV,1MHz (μV)",
+        "zh": "无线电干扰10KV1MHz(μV)"
+      },
+      {
+        "id": "corona",
+        "en": "DC Corona Test (pin & cap) (kV)",
+        "zh": "直流可见电晕电压脚/帽(kV)"
+      },
+      {
+        "id": "weight",
+        "en": "Net Weight Per Unit(kg)",
+        "zh": "绝缘子单片重量(kg)"
+      }
+    ],
+    "translations": {},
+    "records": [
+      {
+        "id": "three-dc-1-dcug160b170-550t-20r",
+        "page": 26,
+        "values": [
+          "DCUG160B170/550T 20R",
+          "330",
+          "170",
+          "550",
+          "20",
+          "160",
+          "80",
+          "140",
+          "55",
+          "140",
+          "2.8",
+          "210",
+          "≤50",
+          "≥50",
+          "8.9"
+        ]
+      },
+      {
+        "id": "three-dc-2-dcug210b170-550t-20r",
+        "page": 26,
+        "values": [
+          "DCUG210B170/550T 20R",
+          "300",
+          "170",
+          "550",
+          "20",
+          "210",
+          "105",
+          "140",
+          "55",
+          "140",
+          "2.8",
+          "210",
+          "≤50",
+          "≥50",
+          "10.4"
+        ]
+      },
+      {
+        "id": "three-dc-3-dcug300b195-550t-24r",
+        "page": 26,
+        "values": [
+          "DCUG300B195/550T 24R",
+          "330",
+          "195",
+          "550",
+          "24",
+          "300",
+          "150",
+          "150",
+          "60",
+          "140",
+          "2.8",
+          "225",
+          "≤50",
+          "≥50",
+          "11.3"
+        ]
+      },
+      {
+        "id": "three-dc-4-dcug300b195-635t-24r",
+        "page": 26,
+        "values": [
+          "DCUG300B195/635T 24R",
+          "380",
+          "195",
+          "635",
+          "24",
+          "300",
+          "150",
+          "150",
+          "60",
+          "155",
+          "2.8",
+          "225",
+          "≤50",
+          "≥50",
+          "15.3"
+        ]
+      },
+      {
+        "id": "three-dc-5-dcug420b205-635t-28r",
+        "page": 26,
+        "values": [
+          "DCUG420B205/635T 28R",
+          "400",
+          "205",
+          "635",
+          "28",
+          "420",
+          "210",
+          "150",
+          "65",
+          "155",
+          "2.8",
+          "225",
+          "≤50",
+          "≥50",
+          "17.5"
+        ]
+      },
+      {
+        "id": "three-dc-6-dcug550b240-635t-32r",
+        "page": 26,
+        "values": [
+          "DCUG550B240/635T 32R",
+          "400",
+          "240",
+          "635",
+          "32",
+          "550",
+          "275",
+          "160",
+          "70",
+          "155",
+          "2.8",
+          "225",
+          "≤50",
+          "≥50",
+          "18.8"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "railway",
+    "en": "Railway Catenary",
+    "zh": "铁路接触网型",
+    "standard": "GB & IEC",
+    "media": [],
+    "columns": [
+      {
+        "id": "type",
+        "en": "Type",
+        "zh": "绝缘子型号"
+      },
+      {
+        "id": "diameter",
+        "en": "Diameter D (mm)",
+        "zh": "公称直径D(mm)"
+      },
+      {
+        "id": "spacing",
+        "en": "Spacing H (mm)",
+        "zh": "结构高度H(mm)"
+      },
+      {
+        "id": "creepage",
+        "en": "Creepage Distance L (mm)",
+        "zh": "公称爬电距离L(mm)"
+      },
+      {
+        "id": "source_c5",
+        "en": "Mechanical Failing Load (kN)",
+        "zh": "连接标记(mm)"
+      },
+      {
+        "id": "source_c6",
+        "en": "Size of Coupling (mm)",
+        "zh": "额定机械破坏符合(kN)"
+      },
+      {
+        "id": "routine_test",
+        "en": "Mechanical Routine Test (kN)",
+        "zh": "逐个拉伸负荷试验(kN)"
+      },
+      {
+        "id": "dry",
+        "en": "Power Frequency withstand Voltage(Dry) (kV)",
+        "zh": "工频干耐受电压kV"
+      },
+      {
+        "id": "wet",
+        "en": "Power Frequency withstand Voltage(Wet) (kV)",
+        "zh": "工频湿耐受电压kV"
+      },
+      {
+        "id": "lightning",
+        "en": "Lighting Implulse Withstand Voltage (kV)",
+        "zh": "雷电冲击耐受电压(kV)"
+      },
+      {
+        "id": "impulse",
+        "en": "Implulse Withstand Voltage (p.u.)",
+        "zh": "冲击过电压击穿耐受电压(p.u.)"
+      },
+      {
+        "id": "puncture",
+        "en": "Min Power Frequency Puncture Voltage (kV)",
+        "zh": "最小工频击穿耐受电压kV"
+      },
+      {
+        "id": "radio",
+        "en": "Radio Interference Voltage 10KV,1MHz (μV)",
+        "zh": "无线电干扰10KV1MHz(μV)"
+      },
+      {
+        "id": "corona",
+        "en": "Corona Test (pin & cap) (kV)",
+        "zh": "可见电晕电压脚/帽(kV)"
+      },
+      {
+        "id": "arc",
+        "en": "Power Frequency Electric Arc Test",
+        "zh": "工频电弧实验"
+      },
+      {
+        "id": "weight",
+        "en": "Net Weight Per Unit(kg)",
+        "zh": "绝缘子单片重量(kg)"
+      }
+    ],
+    "translations": {
+      "铁帽为16W/16R球形连接，钢脚为16C连接": "Iron cap: 16W/16R spherical connection; steel pin: 16C connection."
+    },
+    "records": [
+      {
+        "id": "railway-1-lxp-70t",
+        "page": 27,
+        "values": [
+          "LXP-70T",
+          "255",
+          "146",
+          "320",
+          "铁帽为16W/16R球形连接，钢脚为16C连接",
+          "70",
+          "35",
+          "70",
+          "40",
+          "100",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "4.4"
+        ]
+      },
+      {
+        "id": "railway-2-lxwp-70t",
+        "page": 27,
+        "values": [
+          "LXWP-70T",
+          "255",
+          "146",
+          "400",
+          "铁帽为16W/16R球形连接，钢脚为16C连接",
+          "70",
+          "35",
+          "80",
+          "45",
+          "110",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "5.0"
+        ]
+      },
+      {
+        "id": "railway-3-lxwp1-70t",
+        "page": 27,
+        "values": [
+          "LXWP1-70T",
+          "280",
+          "146",
+          "450",
+          "铁帽为16W/16R球形连接，钢脚为16C连接",
+          "70",
+          "35",
+          "85",
+          "50",
+          "125",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "5.5"
+        ]
+      },
+      {
+        "id": "railway-4-lxp-80t",
+        "page": 27,
+        "values": [
+          "LXP-80T",
+          "255",
+          "146",
+          "320",
+          "铁帽为16W/16R球形连接，钢脚为16C连接",
+          "80",
+          "40",
+          "70",
+          "40",
+          "100",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "4.0"
+        ]
+      },
+      {
+        "id": "railway-5-lxwp-80t",
+        "page": 27,
+        "values": [
+          "LXWP-80T",
+          "255",
+          "146",
+          "400",
+          "铁帽为16W/16R球形连接，钢脚为16C连接",
+          "80",
+          "40",
+          "80",
+          "45",
+          "110",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "5.0"
+        ]
+      },
+      {
+        "id": "railway-6-lxwp1-80t",
+        "page": 27,
+        "values": [
+          "LXWP1-80T",
+          "280",
+          "146",
+          "450",
+          "铁帽为16W/16R球形连接，钢脚为16C连接",
+          "80",
+          "40",
+          "85",
+          "50",
+          "125",
+          "2.8",
+          "130",
+          "≤50",
+          "18/22",
+          "0.12s/20kA",
+          "5.5"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "ansi",
+    "en": "ANSI / AC System",
+    "zh": "ANSI / 交流系统",
+    "standard": "ANSI",
+    "media": [],
+    "columns": [
+      {
+        "id": "type",
+        "en": "Type",
+        "zh": "绝缘子型号"
+      },
+      {
+        "id": "diameter_mm",
+        "en": "Diameter D (mm)",
+        "zh": "公称直径D (mm)"
+      },
+      {
+        "id": "diameter_in",
+        "en": "Diameter D (inches)",
+        "zh": "公称直径D (inches)"
+      },
+      {
+        "id": "spacing_mm",
+        "en": "Spacing H (mm)",
+        "zh": "结构高度H (mm)"
+      },
+      {
+        "id": "spacing_in",
+        "en": "Spacing H (inches)",
+        "zh": "结构高度H (inches)"
+      },
+      {
+        "id": "creepage_mm",
+        "en": "Creepage Distance L (mm)",
+        "zh": "公称爬电距离L (mm)"
+      },
+      {
+        "id": "creepage_in",
+        "en": "Creepage Distance L (inches)",
+        "zh": "公称爬电距离L (inches)"
+      },
+      {
+        "id": "ansi_grade",
+        "en": "ANSI Grade",
+        "zh": "ANSI级别"
+      },
+      {
+        "id": "ball_socket",
+        "en": "Ball socket dimension",
+        "zh": "球窝尺寸"
+      },
+      {
+        "id": "electromechanical_kn",
+        "en": "Elctromechanical strength (kN)",
+        "zh": "机电强度 (kN)"
+      },
+      {
+        "id": "electromechanical_lbs",
+        "en": "Elctromechanical strength (lbs)",
+        "zh": "机电强度 (lbs)"
+      },
+      {
+        "id": "tensile_kn",
+        "en": "Tensile load test (kN)",
+        "zh": "拉伸负荷试验 (kN)"
+      },
+      {
+        "id": "tensile_lbs",
+        "en": "Tensile load test (lbs)",
+        "zh": "拉伸负荷试验 (lbs)"
+      },
+      {
+        "id": "combating_nm",
+        "en": "Mechanical combating strength (N-m)",
+        "zh": "机械打击强度 (N-m)"
+      },
+      {
+        "id": "combating_inlb",
+        "en": "Mechanical combating strength (Inch-pounds)",
+        "zh": "机械打击强度 (Inch-pounds)"
+      },
+      {
+        "id": "dry",
+        "en": "Power Frequency withstand Voltage (Dry) (KV)",
+        "zh": "工频干耐受电压(kV)"
+      },
+      {
+        "id": "wet",
+        "en": "Power Frequency withstand Voltage (kV) (Wet)",
+        "zh": "工频湿耐受电压(kV)"
+      },
+      {
+        "id": "critical_positive",
+        "en": "Critical Impulse flashover Voltage (kV) · Postive polarity",
+        "zh": "临界冲击闪络电压 · 正极性 (kV)"
+      },
+      {
+        "id": "critical_negative",
+        "en": "Critical Impulse flashover Voltage (kV) · Negtive polarity",
+        "zh": "临界冲击闪络电压 · 负极性 (kV)"
+      },
+      {
+        "id": "impulse",
+        "en": "Impulse withstand Voltage (p.u.)",
+        "zh": "冲击过电压击穿耐受电压(p.u.)"
+      },
+      {
+        "id": "puncture",
+        "en": "Min Power frequency Puncture Voltage (kV)",
+        "zh": "最小工频击穿耐受电压(kV)"
+      },
+      {
+        "id": "radio",
+        "en": "Radio Interference Voltage (10KV,1MHz) (μV)",
+        "zh": "无线电干扰10KV,1MHz(μV)"
+      },
+      {
+        "id": "weight",
+        "en": "Net Weight Per Unit (kg)",
+        "zh": "绝缘子单片重量(kg)"
+      }
+    ],
+    "translations": {
+      "B型": "B type",
+      "J型": "J type",
+      "K型": "K type"
+    },
+    "records": [
+      {
+        "id": "ansi-1-u70b-146a",
+        "page": 28,
+        "values": [
+          "U70B/146A",
+          "255",
+          "10",
+          "146",
+          "5-3/4",
+          "320",
+          "12-5/8",
+          "52-3",
+          "B型",
+          "70",
+          "15000",
+          "35",
+          "7500",
+          "6.0",
+          "55",
+          "80",
+          "50",
+          "125",
+          "130",
+          "2.8",
+          "130",
+          "≤50",
+          "4.0"
+        ]
+      },
+      {
+        "id": "ansi-2-u100b-146a",
+        "page": 28,
+        "values": [
+          "U100B/146A",
+          "255",
+          "10",
+          "146",
+          "5-3/4",
+          "320",
+          "12-5/8",
+          "",
+          "B型",
+          "100",
+          "22000",
+          "50",
+          "11000",
+          "6.0",
+          "55",
+          "80",
+          "50",
+          "125",
+          "130",
+          "2.8",
+          "130",
+          "≤50",
+          "4.0"
+        ]
+      },
+      {
+        "id": "ansi-3-u120b-146a",
+        "page": 28,
+        "values": [
+          "U120B/146A",
+          "255",
+          "10",
+          "146",
+          "5-3/4",
+          "320",
+          "12-5/8",
+          "52-5",
+          "J型",
+          "120",
+          "25000",
+          "60",
+          "12500",
+          "7.0",
+          "60",
+          "80",
+          "50",
+          "125",
+          "130",
+          "2.8",
+          "130",
+          "≤50",
+          "4.0"
+        ]
+      },
+      {
+        "id": "ansi-4-u160b-146a",
+        "page": 28,
+        "values": [
+          "U160B/146A",
+          "280",
+          "11",
+          "146",
+          "5-3/4",
+          "400",
+          "15-3/4",
+          "52-8",
+          "K型",
+          "160",
+          "36000",
+          "80",
+          "18000",
+          "10",
+          "90",
+          "85",
+          "55",
+          "130",
+          "135",
+          "2.8",
+          "130",
+          "≤50",
+          "7.0"
+        ]
+      },
+      {
+        "id": "ansi-5-u210b-156a",
+        "page": 28,
+        "values": [
+          "U210B/156A",
+          "280",
+          "11",
+          "156",
+          "6-1/8",
+          "400",
+          "15-3/4",
+          "52-11",
+          "K型",
+          "220",
+          "50000",
+          "110",
+          "25000",
+          "10.0",
+          "90",
+          "85",
+          "55",
+          "140",
+          "140",
+          "2.8",
+          "130",
+          "≤50",
+          "7.0"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "complex",
+    "en": "Earth Wire",
+    "zh": "地线型",
+    "standard": "GB & IEC",
+    "media": [
+      {
+        "src": "/glass/complex_suspension.png",
+        "figure": "11"
+      },
+      {
+        "src": "/glass/complex_tension.png",
+        "figure": "12"
+      }
+    ],
+    "columns": [
+      {
+        "id": "type",
+        "en": "Type",
+        "zh": "绝缘子型号"
+      },
+      {
+        "id": "iec",
+        "en": "IEC Type",
+        "zh": "IEC标准绝缘子"
+      },
+      {
+        "id": "diameter",
+        "en": "Diameter D (mm)",
+        "zh": "公称直径D (mm)"
+      },
+      {
+        "id": "spacing",
+        "en": "Spacing H (mm)",
+        "zh": "结构高度H (mm)"
+      },
+      {
+        "id": "creepage",
+        "en": "Creepage Distance L (mm)",
+        "zh": "公称爬电距离L (mm)"
+      },
+      {
+        "id": "coupling",
+        "en": "Size of Coupling (mm)",
+        "zh": "连接标记 (mm)"
+      },
+      {
+        "id": "failing",
+        "en": "Mechanical Failing Load (kN)",
+        "zh": "额定机械破坏荷载 (kN)"
+      },
+      {
+        "id": "routine",
+        "en": "Mechanical Routine Test (kN)",
+        "zh": "逐个拉伸负荷试验 (kN)"
+      },
+      {
+        "id": "withstand_wet",
+        "en": "Power Frequency Withstand Voltage (Wet) (kV)",
+        "zh": "工频湿耐受电压 (kV)"
+      },
+      {
+        "id": "removed_dry",
+        "en": "Remove the Power Frequency Withstand Voltage · DRY (kV)",
+        "zh": "去掉上电极工频闪络电压（kV） · 干"
+      },
+      {
+        "id": "removed_wet",
+        "en": "Remove the Power Frequency Withstand Voltage · WET (kV)",
+        "zh": "去掉上电极工频闪络电压（kV） · 湿"
+      },
+      {
+        "id": "discharge_max",
+        "en": "Power Frequency Discharge Voltage With 20mm Gap Distance · MAX (kA)",
+        "zh": "20mm间隙工频（干或湿）放电电压（kA） · 上限值"
+      },
+      {
+        "id": "discharge_min",
+        "en": "Power Frequency Discharge Voltage With 20mm Gap Distance · MIN (kA)",
+        "zh": "20mm间隙工频（干或湿）放电电压（kA） · 下限值"
+      },
+      {
+        "id": "arc_inductance",
+        "en": "Extinguished Arc Current at Power Frequency Refresh Voltage 2500V with 15mm Gap Distance · Inductance Current (kA)",
+        "zh": "工频恢复电压2500V（15mm间隙）时熄弧电流（kA） · 电感性电流"
+      },
+      {
+        "id": "arc_capacitance",
+        "en": "Extinguished Arc Current at Power Frequency Refresh Voltage 2500V with 15mm Gap Distance · Capacitance Current (kA)",
+        "zh": "工频恢复电压2500V（15mm间隙）时熄弧电流（kA） · 电容性电流"
+      },
+      {
+        "id": "electrode_current",
+        "en": "Electrode Performance of Withstand Arc Current · Power Frequency Current (kA)",
+        "zh": "电极耐弧能力 · 工频电流 (kA)"
+      },
+      {
+        "id": "electrode_time",
+        "en": "Electrode Performance of Withstand Arc Current · Time (S)",
+        "zh": "电极耐弧能力 · 时间 (S)"
+      },
+      {
+        "id": "electrode_frequency",
+        "en": "Electrode Performance of Withstand Arc Current · Frequency",
+        "zh": "电极耐弧能力 · 次数"
+      },
+      {
+        "id": "puncture",
+        "en": "Min Power frequency Puncture Voltage (kV)",
+        "zh": "最小工频击穿耐受电压 (kV)"
+      },
+      {
+        "id": "weight",
+        "en": "Net Weight Per Unit (kg)",
+        "zh": "绝缘子单片重量 (kg)"
+      }
+    ],
+    "translations": {},
+    "records": [
+      {
+        "id": "complex-1-lxdp-70c",
+        "page": 29,
+        "values": [
+          "LXDP-70C",
+          "U70C",
+          "200",
+          "210",
+          "220",
+          "16C",
+          "70",
+          "35",
+          "30",
+          "45",
+          "25",
+          "30",
+          "8",
+          "35",
+          "20",
+          "10",
+          "0.2",
+          "2",
+          "130",
+          "4.5"
+        ]
+      },
+      {
+        "id": "complex-2-lxdp-70cn",
+        "page": 29,
+        "values": [
+          "LXDP-70CN",
+          "U70CN",
+          "200",
+          "210",
+          "220",
+          "16C",
+          "70",
+          "35",
+          "30",
+          "45",
+          "25",
+          "30",
+          "8",
+          "35",
+          "20",
+          "10",
+          "0.2",
+          "2",
+          "130",
+          "4.5"
+        ]
+      },
+      {
+        "id": "complex-3-lxdp-100c",
+        "page": 29,
+        "values": [
+          "LXDP-100C",
+          "U100C",
+          "200",
+          "210",
+          "220",
+          "16C",
+          "100",
+          "50",
+          "30",
+          "45",
+          "25",
+          "30",
+          "8",
+          "35",
+          "20",
+          "10",
+          "0.2",
+          "2",
+          "130",
+          "4.5"
+        ]
+      },
+      {
+        "id": "complex-4-lxdp-100cn",
+        "page": 29,
+        "values": [
+          "LXDP-100CN",
+          "U100CN",
+          "200",
+          "210",
+          "220",
+          "16C",
+          "100",
+          "50",
+          "30",
+          "45",
+          "25",
+          "30",
+          "8",
+          "35",
+          "20",
+          "10",
+          "0.2",
+          "2",
+          "130",
+          "4.5"
+        ]
+      }
+    ]
+  }
+]

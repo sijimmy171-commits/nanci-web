@@ -1,5 +1,6 @@
 'use server';
 
+import { catalogRfqPreview } from '@/lib/catalog-preview';
 import { revalidatePath } from 'next/cache';
 import { createInquiryRecord, recordInquiryNotificationResult } from '@/lib/inquiries';
 import { sendInquiryNotification } from '@/lib/mail';
@@ -47,12 +48,21 @@ const MAX_MESSAGE_LENGTH = 5000;
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 function validateInquiryInput(formData: FormData) {
-  const clientName = (formData.get('clientName') as string)?.trim() || '';
-  const clientEmail = (formData.get('clientEmail') as string)?.trim() || '';
-  const phone = (formData.get('phone') as string)?.trim() || '';
-  const companyName = (formData.get('companyName') as string)?.trim() || '';
-  const productType = (formData.get('productType') as string)?.trim() || '';
-  const message = (formData.get('message') as string)?.trim() || '';
+  function read(key: string) {
+    const value = formData.get(key);
+    return typeof value === 'string' ? value.trim() : '';
+  }
+  const clientName = read('clientName');
+  const clientEmail = read('clientEmail');
+  const phone = read('phone');
+  const companyName = read('companyName');
+  const productType = read('productType');
+  const message = read('message').replace(/\r\n?/g, '\n');
+  const requestId = read('requestId');
+  if (formData.has('requestId') && (formData.getAll('requestId').length !== 1 ||
+      !/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/.test(requestId))) {
+    return { valid: false as const, error: 'Invalid request ID.' };
+  }
 
   if (!clientName || clientName.length > MAX_NAME_LENGTH) {
     return { valid: false as const, error: 'Name is required and must be under 200 characters.' };
@@ -80,16 +90,12 @@ function validateInquiryInput(formData: FormData) {
 
   return {
     valid: true as const,
-    data: { clientName, clientEmail, phone, companyName, productType, message },
+    data: { clientName, clientEmail, phone, companyName, productType, message, requestId },
   };
 }
 
 export async function createInquiry(formData: FormData) {
-  // Rate limiting using email as key (best effort in serverless)
-  const email = (formData.get('clientEmail') as string)?.trim() || 'unknown';
-  if (!checkRateLimit(email)) {
-    return { success: false, error: 'Too many submissions. Please try again later.' };
-  }
+  if (catalogRfqPreview) return { success: false, error: 'Submission is disabled in preview.' };
 
   const validation = validateInquiryInput(formData);
   if (!validation.valid) {
@@ -98,17 +104,15 @@ export async function createInquiry(formData: FormData) {
 
   const { clientName, clientEmail, phone, companyName, productType, message } = validation.data;
 
+  if (!checkRateLimit(clientEmail)) {
+    return { success: false, error: 'Too many submissions. Please try again later.' };
+  }
+
   let inquiryId: string;
   try {
-    inquiryId = await createInquiryRecord({
-      clientName,
-      clientEmail,
-      phone,
-      companyName,
-      productType,
-      message,
-    });
-
+    const record = await createInquiryRecord(validation.data);
+    if (!record.created) return { success: true };
+    inquiryId = record.id;
   } catch (error) {
     console.error('Failed to create inquiry:', error);
     return { success: false, error: 'Inquiry submission failed. Please try again later.' };
@@ -122,7 +126,7 @@ export async function createInquiry(formData: FormData) {
       company: companyName,
       product: productType,
       message,
-    });
+    }).catch(() => ({ success: false as const, error: 'Notification delivery failed.' }));
     await recordInquiryNotificationResult(inquiryId, notificationResult);
   } catch (error) {
     console.error('Failed to record inquiry notification result:', error);

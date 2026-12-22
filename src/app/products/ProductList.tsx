@@ -1,130 +1,69 @@
 'use client';
 
-import React, { useMemo, useState } from 'react';
-import { AnimatePresence, motion } from 'framer-motion';
-import { Package, Search } from 'lucide-react';
+import React, { useState } from 'react';
+import Link from 'next/link';
+import Image from 'next/image';
+import { normalize } from './catalog/selection';
+import ProductCards, { filterProductCards } from './ProductCards';
+import { filterCatalogCategories } from './product-filters';
+import type { ProductCard } from '@/lib/product-cards';
+import { SearchField } from './catalog/ModelList';
+import type { CategoryIndex } from '@/lib/catalog';
+import { ArrowRight } from 'lucide-react';
 import type { Locale } from '@/lib/i18n';
 import type { SiteDictionary } from '@/lib/site-content';
-import {
-  getProductCategories,
-  getProductCategoryLabel,
-  type ProductCategoryKey,
-} from '@/lib/product-taxonomy';
-
-interface Product {
-  id: string;
-  name: string;
-  model: string;
-  category: string;
-  productCategory: ProductCategoryKey | null;
-  specs: string | null;
-  imageUrl?: string | null;
-}
 
 export default function ProductList({
   initialProducts,
+  categories,
   locale,
   dictionary,
-  initialCategory,
 }: {
-  initialProducts: Product[];
+  initialProducts: ProductCard[];
+  categories: CategoryIndex[];
   locale: Locale;
   dictionary: SiteDictionary;
-  initialCategory?: ProductCategoryKey | null;
 }) {
-  const [activeCategory, setActiveCategory] = useState<ProductCategoryKey | 'all'>(initialCategory ?? 'all');
+  const zh = locale === 'zh';
   const [searchQuery, setSearchQuery] = useState('');
-  const categories = useMemo(() => getProductCategories(locale), [locale]);
-
-  const filteredProducts = useMemo(() => {
-    const query = searchQuery.trim().toLowerCase();
-    return initialProducts.filter((product) => {
-      const matchesCategory = activeCategory === 'all' || product.productCategory === activeCategory;
-      const matchesSearch = !query
-        || product.name.toLowerCase().includes(query)
-        || product.model.toLowerCase().includes(query);
-      return matchesCategory && matchesSearch;
-    });
-  }, [activeCategory, initialProducts, searchQuery]);
+  const query = normalize(searchQuery);
+  const results = filterCatalogCategories(categories, searchQuery, locale);
+  const filteredProducts = filterProductCards(initialProducts, searchQuery);
 
   return (
-    <div className="max-w-7xl mx-auto px-4 py-12">
-      <div className="mb-14 flex flex-col gap-6">
-        <div className="flex flex-wrap gap-2">
-          <button
-            type="button"
-            onClick={() => setActiveCategory('all')}
-            className={`border px-5 py-3 text-xs font-bold uppercase tracking-widest transition-colors ${activeCategory === 'all' ? 'border-bmw-black bg-bmw-black text-white' : 'border-gray-200 bg-white text-gray-500 hover:border-bmw-black hover:text-bmw-black'}`}
-          >
-            {dictionary.products.tabs.all}
-          </button>
-          {categories.map((category) => (
-            <button
-              key={category.key}
-              type="button"
-              onClick={() => setActiveCategory(category.key)}
-              className={`border px-5 py-3 text-xs font-bold uppercase tracking-widest transition-colors ${activeCategory === category.key ? 'border-bmw-black bg-bmw-black text-white' : 'border-gray-200 bg-white text-gray-500 hover:border-bmw-black hover:text-bmw-black'}`}
-            >
-              {category.label}
-            </button>
-          ))}
-        </div>
-
-        <div className="relative w-full md:ml-auto md:w-80">
-          <Search className="absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-gray-400" />
-          <input
-            type="search"
-            placeholder={dictionary.products.searchPlaceholder}
-            value={searchQuery}
-            onChange={(event) => setSearchQuery(event.target.value)}
-            className="w-full border border-gray-200 bg-bmw-lightgray py-3 pl-11 pr-4 text-sm text-bmw-black focus:border-bmw-blue focus:outline-none"
-          />
+    <div className="mx-auto max-w-7xl px-4 pt-4 pb-14 sm:px-6 sm:pt-7 lg:px-8">
+      <div className="mb-4 flex flex-wrap items-center justify-between gap-4 sm:mb-6">
+        <h2 className="hidden text-xl font-semibold tracking-tight sm:block sm:text-2xl">{zh ? '选择产品类别' : 'Select a product category'}</h2>
+        <div className="w-full sm:w-96">
+          <SearchField zh={zh} value={searchQuery} change={setSearchQuery} />
         </div>
       </div>
-
-      <motion.div layout className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
-        <AnimatePresence mode="popLayout">
-          {filteredProducts.map((product) => (
-            <motion.article
-              key={product.id}
-              layout
-              initial={{ opacity: 0, scale: 0.97 }}
-              animate={{ opacity: 1, scale: 1 }}
-              exit={{ opacity: 0, scale: 0.97 }}
-              transition={{ duration: 0.3 }}
-              className="flex min-w-0 flex-col border border-gray-200 bg-white"
-            >
-              <div className="relative aspect-[4/3] overflow-hidden bg-white">
-                <div className="absolute right-4 top-4 z-10 border border-bmw-black/10 bg-white/90 px-3 py-1 text-[10px] font-bold uppercase tracking-widest text-bmw-black">
-                  {getProductCategoryLabel(product.productCategory, locale) || product.category}
-                </div>
-                {product.imageUrl ? (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img src={product.imageUrl} alt={product.name} className="h-full w-full object-contain p-6" />
-                ) : (
-                  <div className="flex h-full w-full items-center justify-center bg-bmw-lightgray">
-                    <Package className="h-20 w-20 text-bmw-silver/40" />
-                  </div>
-                )}
-              </div>
-
-              <div className="border-t border-gray-100 p-6">
-                <h3 className="text-xl font-bold text-bmw-black">{product.name}</h3>
-                <div className="mt-2 text-[10px] font-bold uppercase tracking-[0.2em] text-bmw-silver">{product.model}</div>
-                <p className="mt-4 truncate text-sm font-light text-gray-500" title={product.specs || ''}>
-                  {product.specs || (locale === 'zh' ? '规格待补充' : 'Specifications pending')}
-                </p>
-              </div>
-            </motion.article>
-          ))}
-        </AnimatePresence>
-
-        {filteredProducts.length === 0 && (
-          <div className="col-span-full py-28 text-center text-sm font-light uppercase tracking-widest text-gray-400">
-            {dictionary.products.emptyState}
-          </div>
-        )}
-      </motion.div>
+      <div className="grid grid-cols-2 gap-2.5 sm:gap-5 lg:grid-cols-3">
+        {results.map(({ key, label, cover, seriesCount, count, href }) => (
+          <Link key={key} href={href} aria-label={label} prefetch={false}
+            className="group flex flex-col overflow-hidden border border-gray-200 hover:border-bmw-blue sm:block">
+            <div className="relative h-[clamp(82px,11svh,124px)] overflow-hidden bg-[#f4f6f8] sm:h-40">
+              <Image src={cover} alt="" fill loading="eager" sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 47vw"
+                className="object-contain p-2 mix-blend-multiply transition-transform duration-500 motion-safe:group-hover:scale-105 sm:p-4" />
+            </div>
+            <div className="flex flex-1 flex-col justify-between px-2.5 py-2.5 sm:px-5 sm:py-4">
+              <h3 className="flex items-center justify-between gap-1 text-[15px] leading-tight font-semibold tracking-tight sm:text-xl">
+                {label}<ArrowRight size={20} className="hidden shrink-0 text-bmw-blue sm:block transition-transform group-hover:translate-x-1" />
+              </h3>
+              <p className="mt-1 text-xs text-slate-600 sm:mt-2 sm:text-sm" role="status">
+                {!query && <span className="hidden sm:inline">{zh ? `${seriesCount} 个系列 · ` : `${seriesCount} series · `}</span>}
+                {zh ? `${count} 项规格` : `${count} specification${count === 1 ? '' : 's'}`}
+              </p>
+            </div>
+          </Link>
+        ))}
+      </div>
+      <ProductCards products={filteredProducts} locale={locale} />
+      {filteredProducts.length === 0 && results.length === 0 && (
+        <div className="py-28 text-center text-sm font-light uppercase tracking-widest text-gray-400">
+          {dictionary.products.emptyState}
+        </div>
+      )}
     </div>
   );
 }

@@ -1,3 +1,4 @@
+import { catalogPreview } from '@/lib/catalog-preview';
 import React from 'react';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -12,7 +13,7 @@ export default async function LocalizedNewsPage({ params }: { params: Promise<{ 
   if (!hasLocale(lang)) notFound();
 
   const locale = lang as Locale;
-  const [records, config] = await Promise.all([listEditorialRecords('news-article', true), getSiteConfig()]);
+  const [records, config] = await Promise.all([catalogPreview ? [] : listEditorialRecords('news-article', true), getSiteConfig()]);
   const dictionary = await getResolvedDictionary(locale, config);
   const articles = records.map((record) => localizeEditorialRecord(record, locale));
   const formatter = new Intl.DateTimeFormat(locale === 'zh' ? 'zh-CN' : 'en-US', { year: 'numeric', month: 'short', day: 'numeric' });

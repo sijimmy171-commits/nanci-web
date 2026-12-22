@@ -1,10 +1,12 @@
 import 'server-only';
+import { catalogPreview } from '@/lib/catalog-preview';
 
 import { prisma } from '@/lib/prisma';
 import { createEmptyLocalizedField, getFallbackLocale, type LocalizedField } from '@/lib/site-content-overrides';
 import { type Locale } from '@/lib/i18n';
 
 export type ProductDocumentTranslations = {
+  englishAttachment?: boolean;
   title: LocalizedField;
   summary: LocalizedField;
 };
@@ -64,6 +66,7 @@ export function normalizeProductDocumentTranslations(value: unknown): ProductDoc
   const defaults = createEmptyProductDocumentTranslations();
 
   return {
+    englishAttachment: source.englishAttachment === true,
     title: mergeLocalizedField(source.title, defaults.title),
     summary: mergeLocalizedField(source.summary, defaults.summary),
   };
@@ -100,6 +103,7 @@ function mapRow(row: ProductDocumentRow): LocalizedProductDocumentRecord {
 }
 
 export async function listProductDocuments(publishedOnly = false): Promise<LocalizedProductDocumentRecord[]> {
+  if (publishedOnly && catalogPreview) return [];
   await ensureProductDocumentsTable();
   const whereClause = publishedOnly ? 'WHERE published = true' : '';
   const rows = await prisma.$queryRawUnsafe<ProductDocumentRow[]>(

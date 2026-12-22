@@ -1,0 +1,731 @@
+[
+  {
+    "page": 2,
+    "title": "Oil-impregnated paper bushings",
+    "sections": [
+      {
+        "heading": "Transformer, reactor and wall connections",
+        "items": [
+          "OIP condenser bushings for transformers and reactors span 40.5 to 2000 kV. Wall bushings span 72.5 to 800 kV."
+        ]
+      },
+      {
+        "heading": "Connections between media",
+        "items": [
+          "Oil-to-SF6 bushings cover 126 to 550 kV. Oil-to-oil bushings cover 40.5 to 252 kV."
+        ]
+      },
+      {
+        "heading": "High-current connections",
+        "items": [
+          "High-current OIP transformer bushings cover 24 to 40.5 kV."
+        ]
+      },
+      {
+        "heading": "115 kV transformer bushing",
+        "images": [
+          "bushing-115.jpg"
+        ]
+      },
+      {
+        "heading": "OIP condenser bushings by application",
+        "columns": [
+          "Application",
+          "Rated voltage range (kV)"
+        ],
+        "rows": [
+          [
+            "Transformer or reactor",
+            "40.5 to 2000"
+          ],
+          [
+            "Transformer or reactor with composite housing",
+            "40.5 to 800"
+          ],
+          [
+            "Oil-to-oil transformer connection",
+            "40.5 to 252"
+          ],
+          [
+            "Oil-to-SF6 transformer connection",
+            "126 to 550"
+          ],
+          [
+            "High-current transformer connection",
+            "24 to 40.5"
+          ],
+          [
+            "Wall penetration",
+            "72.5 to 800"
+          ]
+        ]
+      },
+      {
+        "heading": "Using the selection tables",
+        "items": [
+          "These ranges describe the product families. Check the individual dimensional tables for the models and ratings listed in this catalog."
+        ]
+      }
+    ],
+    "source": "02, 03"
+  },
+  {
+    "page": 4,
+    "title": "Construction and ordering",
+    "sections": [
+      {
+        "heading": "Insulation and current path",
+        "items": [
+          "Oil-impregnated paper forms the main insulation. The air side has a porcelain or composite housing. Transformer oil fills the space between them.",
+          "Pollution-resistant designs cover classes III and IV. The current path uses a draw lead, a draw rod or a conducting tube."
+        ]
+      },
+      {
+        "heading": "Fittings and test points",
+        "items": [
+          "The top assembly includes a terminal, a conservator for oil expansion and an oil level gauge.",
+          "The grounded flange carries an oil sampling valve and a test tap for capacitance (C), dissipation factor (tan δ) and partial discharge.",
+          "An end shield controls the electric field at the transformer end. The assembly is fully sealed."
+        ]
+      },
+      {
+        "heading": "Information to include with an order",
+        "items": [
+          "State the model, product code, rated voltage, rated current, specific creepage distance and total creepage distance.",
+          "Indicate whether a current transformer (CT) requires a grounded mounting section and specify the mounting height.",
+          "Specify silver or tin plating for the outdoor and oil-side terminals. State any special requirements in the agreed technical specification."
+        ]
+      },
+      {
+        "heading": "Oil and level gauges",
+        "items": [
+          "All bushings use DB45 transformer oil. Ratings of 252 kV and above use a dial-type oil level gauge. Lower ratings use a round glass gauge."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 5,
+    "title": "Transformer and reactor bushings",
+    "sections": [
+      {
+        "heading": "Application",
+        "items": [
+          "The bushing carries current through the tank wall on the high-, medium- or low-voltage side of a power transformer or reactor. It insulates the conductor from the oil tank."
+        ]
+      },
+      {
+        "heading": "Oil-side length and construction",
+        "items": [
+          "BR identifies a long oil-side insulator. BRD identifies a short oil-side insulator.",
+          "L indicates provision for a current transformer (CT). A number after L identifies the length variant of the grounded section for CT mounting. The letter is omitted on designs without this provision."
+        ]
+      },
+      {
+        "heading": "Outdoor insulation",
+        "items": [
+          "W identifies a pollution-resistant design. A number after W identifies a design variant. Standard designs omit W.",
+          "For the outdoor end, suffix 3 denotes heavy pollution with a minimum nominal specific creepage distance of 25 mm/kV. Suffix 4 denotes very heavy pollution at 31 mm/kV."
+        ]
+      },
+      {
+        "heading": "Service conditions",
+        "items": [
+          "The stated altitude range is 1000 to 4000 m.",
+          "Ambient air temperature from -40 °C to +40 °C with DB45 oil.",
+          "The Chinese specification requires an angle of less than 30° from vertical. The original English text allows any angle. Confirm the mounting angle before selection.",
+          "Select a site free from aggressive gases, severe contamination and salt fog."
+        ]
+      },
+      {
+        "heading": "550 kV transformer and reactor bushing",
+        "images": [
+          "bushing-550.jpg"
+        ]
+      }
+    ],
+    "source": "05, 07"
+  },
+  {
+    "page": 6,
+    "title": "Transformer and reactor ratings",
+    "sections": [
+      {
+        "heading": "Electrical withstand voltages",
+        "columns": [
+          "Ur (kV)",
+          "Max. phase voltage (kV)",
+          "Dry AC (kV rms)",
+          "Wet AC (kV rms)",
+          "Full wave (kV peak)",
+          "Chopped wave (kV peak)",
+          "Switching (kV peak)"
+        ],
+        "rows": [
+          [
+            "40.5",
+            "23.5",
+            "95",
+            "80",
+            "200",
+            "—",
+            "—"
+          ],
+          [
+            "72.5",
+            "42",
+            "165",
+            "147",
+            "325",
+            "—",
+            "—"
+          ],
+          [
+            "126",
+            "73",
+            "255",
+            "230",
+            "550",
+            "635",
+            "—"
+          ],
+          [
+            "145",
+            "84",
+            "305",
+            "275",
+            "650",
+            "750",
+            "—"
+          ],
+          [
+            "170",
+            "98.5",
+            "355",
+            "325",
+            "750",
+            "865",
+            "850"
+          ],
+          [
+            "252",
+            "146",
+            "505",
+            "460",
+            "1050",
+            "1210",
+            "1050"
+          ],
+          [
+            "363",
+            "210",
+            "625",
+            "535",
+            "1300",
+            "1495",
+            "1300"
+          ],
+          [
+            "550",
+            "317",
+            "870",
+            "790",
+            "1800",
+            "2070",
+            "1950"
+          ],
+          [
+            "800",
+            "462",
+            "1075",
+            "1075",
+            "2400",
+            "2760",
+            "1950"
+          ],
+          [
+            "1100",
+            "635",
+            "1200 (5 min)",
+            "1200 (5 min)",
+            "2400",
+            "2760",
+            ""
+          ]
+        ]
+      },
+      {
+        "heading": "Test conditions",
+        "items": [
+          "Ur is the rated voltage. The power-frequency test lasts 60 s except at 1100 kV, where it lasts 5 min.",
+          "Full and chopped waves refer to lightning impulses. Switching impulse values apply dry or wet. The 1100 kV switching impulse cell is blank in the source.",
+          "The source labels the maximum phase voltage as 1.05 Ur/√3. The tabulated values are reproduced as printed. Confirm the test basis before use."
+        ]
+      },
+      {
+        "heading": "Dielectric losses and partial discharge",
+        "items": [
+          "The maximum permitted increase in dissipation factor from 1.05 Ur/√3 to Ur is 0.1%.",
+          "At 1.05 Ur/√3, the maximum dissipation factor is 0.6% for 40.5 to 363 kV, 0.5% for 550 kV and 0.4% for 750 kV and above.",
+          "Partial discharge at Ur shall not exceed 10 pC."
+        ]
+      },
+      {
+        "heading": "Cantilever test load (N) by rated current Ir (A)",
+        "columns": [
+          "Ur (kV)",
+          "Ir ≤ 800",
+          "800 < Ir ≤ 1600",
+          "2000 ≤ Ir ≤ 2500",
+          "Ir ≥ 3150"
+        ],
+        "rows": [
+          [
+            "40.5",
+            "1000",
+            "1250",
+            "2000",
+            "3150"
+          ],
+          [
+            "72.5 to 145",
+            "2000",
+            "2000",
+            "2500",
+            "4000"
+          ],
+          [
+            "170",
+            "3150",
+            "3150",
+            "4000",
+            "4000"
+          ],
+          [
+            "252",
+            "4000",
+            "4000",
+            "5000",
+            "5000"
+          ],
+          [
+            "≥ 363",
+            "4000",
+            "4000",
+            "5000",
+            "5000"
+          ]
+        ]
+      },
+      {
+        "heading": "Model code",
+        "items": [
+          "The model code gives the product type, construction and pollution resistance, then rated voltage (kV) / rated current (A) and an additional feature code."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 25,
+    "title": "Oil-to-oil bushing ratings",
+    "sections": [
+      {
+        "heading": "Application",
+        "items": [
+          "These bushings connect an oil-immersed power or rectifier transformer to a cable through an intermediate oil tank. The bushing insulates the conductor from both tank enclosures."
+        ]
+      },
+      {
+        "heading": "Electrical withstand tests",
+        "columns": [
+          "Ur (kV)",
+          "Max. phase voltage (kV)",
+          "60 s AC (kV)",
+          "Full wave (kV peak)",
+          "Chopped wave (kV peak)"
+        ],
+        "rows": [
+          [
+            "40.5",
+            "23.5",
+            "95",
+            "200",
+            "—"
+          ],
+          [
+            "72.5",
+            "42",
+            "155",
+            "325",
+            "—"
+          ],
+          [
+            "126",
+            "73",
+            "230",
+            "550",
+            "635"
+          ],
+          [
+            "145",
+            "84",
+            "275",
+            "650",
+            "750"
+          ],
+          [
+            "252",
+            "146",
+            "460",
+            "1050",
+            "1210"
+          ]
+        ]
+      },
+      {
+        "heading": "Cantilever test entries as printed",
+        "columns": [
+          "Ur (kV)",
+          "Upper row",
+          "Lower row"
+        ],
+        "rows": [
+          [
+            "40.5",
+            "630 / 1250",
+            "1000 / 1250"
+          ],
+          [
+            "72.5",
+            "630",
+            "2000 (shared)"
+          ],
+          [
+            "126",
+            "1250",
+            "2000 (shared)"
+          ],
+          [
+            "145",
+            "630 / 1250",
+            "2000"
+          ],
+          [
+            "252",
+            "630 / 1250",
+            "2000"
+          ]
+        ]
+      },
+      {
+        "heading": "Values requiring confirmation",
+        "items": [
+          "The lower row has a single entry of 2000 across 72.5 and 126 kV. The source labels the two cantilever rows as full and chopped impulse waves in kV peak. Confirm the quantities and units before use."
+        ]
+      },
+      {
+        "heading": "Model code",
+        "items": [
+          "BRQ denotes an oil-to-oil OIP transformer bushing. A numerical index identifies the design variant. The construction code precedes the rated voltage (kV) / rated current (A).",
+          "L indicates provision for a current transformer (CT). A number after L identifies the length variant of the grounded section for CT mounting. The letter is omitted on designs without this provision."
+        ]
+      },
+      {
+        "heading": "Service conditions",
+        "items": [
+          "Ambient air temperature from -40 °C to +40 °C with DB45 oil.",
+          "Vertical or horizontal mounting is possible. For horizontal mounting, the internal oil chamber connects to the main transformer tank."
+        ]
+      }
+    ],
+    "source": "25, 26"
+  },
+  {
+    "page": 29,
+    "title": "Oil-to-SF6 bushing ratings",
+    "sections": [
+      {
+        "heading": "Application",
+        "items": [
+          "The bushing connects an oil-immersed power transformer to gas-insulated switchgear (GIS) or an SF6 bus duct. One end operates in oil and the other in SF6 gas."
+        ]
+      },
+      {
+        "heading": "Gas-side limits",
+        "items": [
+          "The maximum SF6 temperature is 40 °C. Gauge pressure must not exceed 0.55 MPa."
+        ]
+      },
+      {
+        "heading": "Electrical and cantilever withstand tests",
+        "columns": [
+          "Ur (kV)",
+          "Max. phase voltage (kV)",
+          "60 s AC (kV)",
+          "Full wave (kV peak)",
+          "Chopped wave (kV peak)",
+          "Switching (kV peak)",
+          "Cantilever (N)"
+        ],
+        "rows": [
+          [
+            "126",
+            "73",
+            "230",
+            "550",
+            "635",
+            "—",
+            "1600"
+          ],
+          [
+            "145",
+            "84",
+            "275",
+            "650",
+            "750",
+            "510",
+            "1600"
+          ],
+          [
+            "170",
+            "98.5",
+            "340",
+            "750",
+            "865",
+            "—",
+            "1600"
+          ],
+          [
+            "252",
+            "146",
+            "460",
+            "1050",
+            "1210",
+            "—",
+            "1600"
+          ],
+          [
+            "363",
+            "210",
+            "570",
+            "1300",
+            "1495",
+            "1050",
+            "2500"
+          ],
+          [
+            "550",
+            "317",
+            "740",
+            "1675",
+            "1930",
+            "1300",
+            "2500"
+          ]
+        ]
+      },
+      {
+        "heading": "Reading the table",
+        "items": [
+          "AC denotes the power-frequency withstand test. Full and chopped waves refer to lightning impulses.",
+          "The original English caption says oil-to-oil. The Chinese heading and BQD description identify this series as oil-to-SF6. Confirm the service medium when ordering."
+        ]
+      },
+      {
+        "heading": "Model code",
+        "items": [
+          "The model code gives the product type, construction and pollution resistance, then rated voltage (kV) / rated current (A) and an additional feature code.",
+          "BQD denotes a short oil-side OIP transformer bushing for oil-to-SF6 service. The numerical index identifies the design variant.",
+          "L indicates provision for a current transformer (CT). A number after L identifies the length variant of the grounded section for CT mounting. The letter is omitted on designs without this provision."
+        ]
+      },
+      {
+        "heading": "Service conditions",
+        "items": [
+          "Ambient air temperature from -40 °C to +40 °C with DB45 oil.",
+          "Mount vertically."
+        ]
+      }
+    ],
+    "source": "29, 30"
+  },
+  {
+    "page": 34,
+    "title": "High-current bushing ratings",
+    "sections": [
+      {
+        "heading": "Application",
+        "items": [
+          "These bushings carry the low-voltage output of large oil-immersed power transformers in outdoor installations or with enclosed busbars."
+        ]
+      },
+      {
+        "heading": "Electrical and cantilever withstand tests",
+        "columns": [
+          "Ur (kV)",
+          "Max. phase voltage (kV rms)",
+          "60 s AC (kV rms)",
+          "Full wave (kV peak)",
+          "Chopped wave (kV peak)",
+          "Cantilever (N)"
+        ],
+        "rows": [
+          [
+            "40.5",
+            "23.5",
+            "95",
+            "200",
+            "220",
+            "3150"
+          ],
+          [
+            "24",
+            "14",
+            "60",
+            "125",
+            "144",
+            "3150"
+          ]
+        ]
+      },
+      {
+        "heading": "Model code",
+        "items": [
+          "The model code gives the product type, construction and pollution resistance, then rated voltage (kV) / rated current (A) and an additional feature code.",
+          "BR identifies an OIP condenser transformer bushing. The original English legend also lists BRD for a shorter oil-side insulator. The dimensional tables give current in kA and model codes use A.",
+          "L indicates provision for a current transformer (CT). A number after L identifies the length variant of the grounded section for CT mounting. The letter is omitted on designs without this provision.",
+          "W identifies a pollution-resistant design. A number after W identifies a design variant. Standard designs omit W.",
+          "For the outdoor end, suffix 3 denotes heavy pollution with a minimum nominal specific creepage distance of 25 mm/kV. Suffix 4 denotes very heavy pollution at 31 mm/kV."
+        ]
+      },
+      {
+        "heading": "Service conditions",
+        "items": [
+          "Altitude up to 1000 m.",
+          "Ambient air temperature from -40 °C to +40 °C with DB45 oil.",
+          "Mount vertically or horizontally.",
+          "Select a site free from aggressive gases, severe contamination and salt fog."
+        ]
+      }
+    ],
+    "source": "34, 35, 36"
+  },
+  {
+    "page": 39,
+    "title": "OIP condenser wall bushings",
+    "sections": [
+      {
+        "heading": "Series coverage",
+        "items": [
+          "The OIP wall bushing family spans 72.5 to 800 kV. The following selection tables cover tankless designs rated at 126 and 252 kV."
+        ]
+      },
+      {
+        "heading": "Type and construction",
+        "items": [
+          "CR denotes an OIP condenser wall bushing.",
+          "L indicates provision for a current transformer (CT). A number after L identifies the length variant of the grounded section for CT mounting. The letter is omitted on designs without this provision."
+        ]
+      },
+      {
+        "heading": "Outdoor insulation",
+        "items": [
+          "W identifies a pollution-resistant design. A number after W identifies a design variant. Standard designs omit W.",
+          "For the outdoor end, suffix 3 denotes heavy pollution with a minimum nominal specific creepage distance of 25 mm/kV. Suffix 4 denotes very heavy pollution at 31 mm/kV."
+        ]
+      },
+      {
+        "heading": "Service conditions",
+        "items": [
+          "Altitude up to 1000 m.",
+          "Ambient air temperature from -40 °C to +40 °C with DB45 oil.",
+          "Mount horizontally with an inclination of less than 30° from horizontal.",
+          "Select a site free from aggressive gases, severe contamination and salt fog."
+        ]
+      },
+      {
+        "heading": "252 kV wall bushing",
+        "images": [
+          "bushing-252.jpg"
+        ]
+      }
+    ],
+    "source": "39, 41"
+  },
+  {
+    "page": 40,
+    "title": "OIP wall bushing ratings",
+    "sections": [
+      {
+        "heading": "Electrical withstand voltages",
+        "columns": [
+          "Ur (kV)",
+          "Max. phase voltage (kV)",
+          "Dry AC (kV rms)",
+          "Wet AC (kV rms)",
+          "Full wave (kV peak)"
+        ],
+        "rows": [
+          [
+            "126",
+            "73",
+            "230",
+            "230",
+            "550"
+          ],
+          [
+            "252",
+            "146",
+            "460",
+            "460",
+            "1050"
+          ]
+        ]
+      },
+      {
+        "heading": "Test conditions",
+        "items": [
+          "Ur is the rated voltage. The dry and wet power-frequency tests last 60 s. Full wave refers to a lightning impulse.",
+          "The source labels the maximum phase voltage as 1.05 Ur/√3. The tabulated values are reproduced as printed. Confirm the test basis before use."
+        ]
+      },
+      {
+        "heading": "Dielectric losses and partial discharge",
+        "items": [
+          "The maximum permitted increase in dissipation factor from 1.05 Ur/√3 to Ur is 0.1%.",
+          "The maximum dissipation factor at 1.05 Ur/√3 is 0.6%.",
+          "Partial discharge at 1.5 Ur/√3 shall not exceed 10 pC."
+        ]
+      },
+      {
+        "heading": "Cantilever test load (N) by rated current Ir (A)",
+        "columns": [
+          "Ur (kV)",
+          "Ir ≤ 800",
+          "800 < Ir ≤ 1600",
+          "2000 ≤ Ir ≤ 2500"
+        ],
+        "rows": [
+          [
+            "126",
+            "2000",
+            "2000",
+            "2500"
+          ],
+          [
+            "252",
+            "4000",
+            "4000",
+            "5000"
+          ]
+        ]
+      },
+      {
+        "heading": "Model code",
+        "items": [
+          "The model code gives the product type, construction and pollution resistance, then rated voltage (kV) / rated current (A) and an additional feature code."
+        ]
+      }
+    ]
+  }
+]

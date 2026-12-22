@@ -1,0 +1,306 @@
+[
+  {
+    "page": 2,
+    "title": "Ordering information and model codes",
+    "sections": [
+      {
+        "heading": "Information to include with your order",
+        "items": [
+          "For insulating cylinders and contact boxes, give the model and rated voltage.",
+          "For bushings, give the model, busbar opening size and whether heat-shrink tubing is required.",
+          "For insulators and sensors, give the model, mounting hole spacing, tapped hole size and overall height.",
+          "For voltage indicators, give the model and required functions.",
+          "Specify any changes to dimensions or technical requirements when ordering. Custom design and development are available."
+        ]
+      },
+      {
+        "heading": "Drawing key",
+        "columns": ["Mark", "Meaning", "Use on original drawings"],
+        "rows": [
+          ["深", "Depth", "The following number gives the depth."],
+          ["通", "Through", "The hole passes through the part."],
+          ["向", "View", "The letter identifies the viewing direction."],
+          ["螺母", "Nut", "Identifies a threaded nut."],
+          ["屏蔽", "Shield", "Identifies the shielding component."]
+        ]
+      },
+      {
+        "heading": "Insulating components",
+        "columns": ["Prefix", "Product", "Fields following the prefix, in order"],
+        "rows": [
+          ["DXJ", "Post insulator", "Design number, rated voltage (kV), mounting hole code, insulator height (L), material or process"],
+          ["DXG", "Sensor", "Design number, rated voltage (kV), mounting hole code, insulator height (L), material or process"],
+          ["DXC", "Contact box", "Design number, rated voltage (kV), rated current"],
+          ["DXT", "Bushing", "Design number, rated voltage (kV), busbar opening code, material or process"]
+        ]
+      },
+      {
+        "heading": "DXQ voltage indicators",
+        "items": [
+          "DXQ denotes an indoor high-voltage presence indicator. The design code follows the prefix.",
+          "T denotes indication and Q denotes forced interlocking. F indicates an LED and N a neon lamp.",
+          "The interlock supply code is J for AC or Z for DC, at 110 V or 220 V."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 70,
+    "title": "JSN(W) mechanical sequence locks",
+    "sections": [
+      {
+        "heading": "Switchgear interlocks",
+        "images": ["interlocks.png"],
+        "items": [
+          "The photograph shows a range of switchgear locks. JSN(W) locks suit indoor and outdoor high-voltage switchgear with various circuit arrangements and voltage ratings. The catalogue cites JB/T 8455-1996.",
+          "One key controls successive operations in a circuit. The locks detect disconnector and mesh door positions. The cylinders have no pin tumblers. A master key permits operations outside the normal sequence during commissioning or maintenance."
+        ]
+      },
+      {
+        "heading": "Five safeguards",
+        "items": [
+          "The system guards against incorrect switching, operating disconnectors under load, entering a live compartment, earthing live equipment and energising an earthed circuit."
+        ]
+      },
+      {
+        "heading": "Service conditions",
+        "items": [
+          "Maximum temperature is +40°C. The catalogue gives both -10°C and -30°C as outdoor lower limits. Confirm which applies. Cold-climate minima are -25°C indoors and -40°C outdoors.",
+          "Indoor relative humidity averages must not exceed 95% daily or 90% monthly. Corresponding saturated vapour pressure limits are 2.2 kPa and 1.8 kPa.",
+          "Indoor sites must be free of significant pollution. Outdoors, observe the specified pollution class and consider protection against ice, condensation and rain. Agree special conditions with the manufacturer."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 71,
+    "title": "JSN(W) ordering codes",
+    "sections": [
+      {
+        "heading": "Model designation",
+        "items": [
+          "The sequence scheme number precedes JS, which denotes a mechanical sequence lock. The service conditions, lock function code and set number follow.",
+          "The function groups are 1 control lock, 2 mimic panel lock, 3 miniature control switch lock, 4 disconnector lock, 5 cabinet or mesh door lock, 6 earthing lock and 7 key box."
+        ]
+      },
+      {
+        "heading": "Ordering example for cabinets 09-12 and 95",
+        "items": [
+          "29JS4A36 identifies disconnector lock 4A in set 36 of scheme 29JS. Specify the scheme and number of sets when ordering. Use the function code on drawings, such as 5A for a cabinet door lock.",
+          "The example includes control switch lock 1A36, disconnector locks 4A36 and 4836, and mesh door locks 5A36, 5B36, 5C136 and 5C236. Confirm the printed code 4836 before ordering."
+        ]
+      },
+      {
+        "heading": "Mimic panel and control switch locks",
+        "items": [
+          "Both replace the control switch panel and handle. The red tag corresponds to clockwise closing and the green tag to anticlockwise opening.",
+          "The 1D mimic panel lock needs no key. The 1A control switch lock takes a sequence key in the lower opening and retains it in the pre-open position."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 71,
+    "title": "Control and disconnector locks",
+    "sections": [
+      {
+        "heading": "JSN(W) function codes 01-13",
+        "columns": ["No.", "Code", "Lock", "Feature"],
+        "symbols": [
+          "sym-control.png", "sym-control.png", "sym-mimic.png", "sym-mimic.png",
+          "sym-compact.png", "sym-disconnector.png", "sym-disconnector.png",
+          "sym-disconnector.png", "sym-disconnector.png", "sym-disconnector.png",
+          "sym-disconnector.png", "sym-mimic-disconnector.png", "sym-dual-disconnector.png"
+        ],
+        "rows": [
+          ["1", "1A", "Control switch lock", "-"],
+          ["2", "1B", "Control switch lock", "Indicator lamp"],
+          ["3", "1C", "Bypass control switch lock", "Secondary key"],
+          ["4", "1D", "Mimic panel lock", "Keyless, with locking plate"],
+          ["5", "1C", "Miniature control switch lock", "For LW21-16 universal changeover switch, with bypass"],
+          ["6", "4A", "Busbar disconnector lock", "-"],
+          ["7", "4B", "Line disconnector lock", "-"],
+          ["8", "4C", "Bypass disconnector lock", "Non-sequenced, single slot"],
+          ["9", "4D", "Earthing switch lock", "-"],
+          ["10", "4E", "Sequential disconnector lock", "Non-sequenced, single slot"],
+          ["11", "4F", "Direct-pull disconnector lock", "Single or double slot, 90° or 70°"],
+          ["12", "4DIM", "Disconnector mimic lock", "Two cylinders"],
+          ["13", "4CIC", "Dual-cylinder disconnector lock", "Two-key operation"]
+        ]
+      },
+      {
+        "heading": "Code verification",
+        "items": [
+          "The catalogue lists 1C for two locks and describes 4E as both sequential and non-sequenced. Confirm the required lock and function when ordering."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 71,
+    "title": "Door locks, earthing locks and keys",
+    "sections": [
+      {
+        "heading": "JSN(W) function codes 14-25",
+        "columns": ["No.", "Code", "Lock or key", "Feature"],
+        "symbols": [
+          "sym-door.png", "sym-door.png", "sym-door.png", "sym-single-door.png",
+          "sym-single-door.png", "sym-truck.png", "sym-earth.png", "sym-earth.png",
+          "sym-key.png", "", "", ""
+        ],
+        "rows": [
+          ["14", "5A", "Door lock 1", "-"],
+          ["15", "5B", "Door lock 2", "-"],
+          ["16", "5C", "Door lock 3", "-"],
+          ["17", "5D", "Single-slot cabinet door lock", "Non-sequenced, single slot"],
+          ["18", "5CIC", "Dual-cylinder mesh door lock", "Two cylinders"],
+          ["19", "5E", "Earthing truck door lock", "Non-sequenced, single slot"],
+          ["20", "6A", "Earth electrode lock", "-"],
+          ["21", "6B", "Simplified earth electrode lock", "No key required"],
+          ["22", "7A", "Key box", "-"],
+          ["23", "0A", "Sequence key", "-"],
+          ["24", "0B", "Combination key", "-"],
+          ["25", "0C", "Release key", "Two keys used together"]
+        ]
+      }
+    ]
+  },
+  {
+    "page": 72,
+    "title": "JSXGN(G) mechanical interlock",
+    "sections": [
+      {
+        "heading": "Enclosed switchgear",
+        "images": ["jsxgn.png"],
+        "items": [
+          "The improved JSXGN interlock adds an emergency release for XGN-10 enclosed switchgear in various configurations and circuit arrangements.",
+          "It operates GN30-10 rotary disconnectors and GN22-10 disconnectors and can interlock with electromagnetic or spring operating mechanisms."
+        ]
+      },
+      {
+        "heading": "Model designation",
+        "items": [
+          "JS denotes a mechanical interlock, XGN denotes enclosed switchgear and G denotes the improved version.",
+          "The disconnector arrangement code is 1 for upper only, 2 for lower only, 3 for upper and lower, or 4 for upper, lower and bypass.",
+          "Code 0 denotes an earthing blade. Omit this code if there is no earthing blade.",
+          "D denotes an electromagnetic mechanism and T a spring mechanism."
+        ]
+      },
+      {
+        "heading": "Mounting cut-out",
+        "images": ["jsxgn-cutout.png"],
+        "items": ["AGL indicates height above ground level."]
+      }
+    ]
+  },
+  {
+    "page": 73,
+    "title": "DSN-III indoor electromagnetic locks",
+    "sections": [
+      {
+        "heading": "Switchgear door interlocking",
+        "images": ["dsn.png"],
+        "items": [
+          "These locks are designed for indoor equipment rated at 3, 6, 10, 27.5 or 35 kV and 50 Hz.",
+          "Post insulator sensors detect voltage on the high-voltage circuit. The sensors activate the interlock on the front or rear switchgear door or other access point to prevent entry to a live compartment."
+        ]
+      },
+      {
+        "heading": "Service conditions",
+        "items": [
+          "Ambient temperature ranges from -9°C to +40°C. The cold-climate minimum is -25°C. Maximum altitude is 2,500 m.",
+          "Average relative humidity must not exceed 95% daily or 90% monthly.",
+          "The site must be free of flammable, explosive or corrosive substances, smoke, fog and severe vibration. Confirm allowable pollution and any special site conditions with the manufacturer."
+        ]
+      },
+      {
+        "heading": "Model designation",
+        "items": [
+          "DS denotes an electromagnetic lock and N denotes indoor service. III is the design number. M denotes a cabinet door lock, with Z for the left side or Y for the right side."
+        ]
+      }
+    ]
+  },
+  {
+    "page": 73,
+    "title": "DSN-III connections and dimensions",
+    "sections": [
+      {
+        "heading": "Cabinet door locks",
+        "columns": ["Model", "Door position", "Supply", "Bolt travel", "Bolt diameter"],
+        "rows": [
+          ["DSN-III-MZ", "Left", "AC 220 V", "≥10 mm", "10 mm"],
+          ["DSN-III-MY", "Right", "AC 220 V", "≥10 mm", "10 mm"]
+        ]
+      },
+      {
+        "heading": "Terminal arrangement",
+        "images": ["dsn-terminals.png"],
+        "items": [
+          "From left to right, the diagram shows one earth terminal, three terminals for the post insulator sensors and two terminals for the AC 220 V supply."
+        ]
+      },
+      {
+        "heading": "Switchgear door cut-out",
+        "images": ["dsn-cutout.png"],
+        "items": ["D marks the switchgear door. The drawing shows the cut-out and four fixing holes."]
+      }
+    ]
+  },
+  {
+    "page": 74,
+    "title": "JN15 indoor earthing switches",
+    "sections": [
+      {
+        "heading": "JN15-12/31.5 and JN15-24/31.5",
+        "images": ["jn15-12.png", "jn15-24.png"],
+        "items": [
+          "The photographs show the JN15-12/31.5 on the left and the JN15-24/31.5 on the right.",
+          "J denotes an earthing switch and N denotes indoor use. The design number 15 is followed by the rated voltage, 4 s short-time withstand current and phase centre spacing."
+        ]
+      },
+      {
+        "heading": "Electrical ratings",
+        "columns": ["Model", "Rated voltage*", "4 s withstand (kA)", "Peak withstand (kA)", "Peak making (kA)", "Insulation level (kV)", "Resistance per phase (µΩ)"],
+        "rows": [
+          ["JN15-12/31.5", "12", "31.5", "80", "80", "75/42", "≤60"],
+          ["JN15-24/31.5", "24", "31.5", "80", "80", "125/65", "≤60"]
+        ]
+      },
+      {
+        "heading": "Voltage unit",
+        "items": ["* The source table prints KA for rated voltage. The values are reproduced as printed. Confirm the voltage unit with the manufacturer."]
+      }
+    ]
+  },
+  {
+    "page": 74,
+    "title": "JN15 outline dimensions",
+    "sections": [
+      {
+        "heading": "JN15-12/31.5",
+        "images": ["jn15-12-outline.png"],
+        "columns": ["Model", "E", "F", "G", "H", "D"],
+        "rows": [
+          ["JN15-12/31.5-200", "200", "50", "185", "635", "496"],
+          ["JN15-12/31.5-210", "210", "50", "185", "655", "516"],
+          ["JN15-12/31.5-230", "230", "50", "185", "695", "556"],
+          ["JN15-12/31.5-275", "275", "50", "210", "810", "646"]
+        ]
+      },
+      {
+        "heading": "JN15-24/31.5",
+        "images": ["jn15-24-outline.png"],
+        "columns": ["Model", "E", "D", "H"],
+        "rows": [
+          ["JN15-24/250", "250", "596", "735"],
+          ["JN15-24/275", "275", "646", "810"]
+        ]
+      },
+      {
+        "heading": "Dimension tables",
+        "items": ["The source tables do not specify a unit for these dimensions. The model designations follow the individual tables."]
+      }
+    ]
+  }
+]
