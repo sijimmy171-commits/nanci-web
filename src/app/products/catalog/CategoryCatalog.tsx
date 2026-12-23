@@ -1,7 +1,7 @@
 'use client';
 
 import { useSearchParams } from 'next/navigation';
-import Image from 'next/image';
+import CatalogImage from './CatalogImage';
 import Link from 'next/link';
 import { ArrowRight, ArrowUpRight, ChevronLeft, FileText, LayoutGrid, List } from 'lucide-react';
 import type { CatalogSeries as Series } from '@/lib/catalog';
@@ -33,7 +33,7 @@ function SeriesLink({ profile, locale, eager }: { profile: Series; locale: Local
     <Link id={suspension ? profile.key : undefined} href={catalogPath(locale, category, specifications[0])}
       prefetch={false} className="group grid scroll-mt-24 grid-cols-[33%_1fr] wrap-anywhere overflow-hidden border border-gray-200 transition-colors hover:border-bmw-blue sm:block">
       <div className="relative min-h-32 overflow-hidden bg-[#f4f6f8] sm:aspect-[1.76]">
-        {cover.shedPhoto ? <ShedPhoto image={cover} view="card" /> : <Image src={cover.src} alt="" fill loading={eager ? 'eager' : 'lazy'}
+        {cover.shedPhoto ? <ShedPhoto image={cover} view="card" /> : <CatalogImage src={cover.src} alt="" fill loading={eager ? 'eager' : 'lazy'}
           sizes="(min-width: 1024px) 395px, (min-width: 640px) 48vw, 33vw"
           className={`transition-transform duration-500 motion-safe:group-hover:scale-105 ${!fallback ? 'object-contain p-2 mix-blend-multiply sm:p-5' : 'object-cover'}`} />}
         {badge && <span className="absolute bottom-0 left-0 bg-white/90 px-2 py-1 text-[10px] text-gray-600">
@@ -91,7 +91,7 @@ export default function CategoryCatalog({ series, locale, downloads }: {
   return (
     <div className="bg-white text-[#111820]">
       <div className="relative isolate overflow-hidden bg-[#08151e] text-white">
-        <Image src={glass ? '/glass/overview_glass_string.png' : '/home-hero-power-lines.png'} alt="" fill preload sizes="(min-width: 640px) 59vw, 75vw"
+        <CatalogImage src={glass ? '/glass/overview_glass_string.png' : '/home-hero-power-lines.png'} alt="" fill preload sizes="(min-width: 640px) 59vw, 75vw"
           className="absolute -z-20 ml-auto max-w-[75%] object-cover object-[center_52%] sm:max-w-[59%]" />
         <div className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,#08151e_27%,#08151ecc_55%,#08151e22),linear-gradient(#030a10cb,transparent_65%)] sm:bg-[linear-gradient(90deg,#08151e_41%,transparent_80%),linear-gradient(#030a10dc,transparent_70%)]" />
         <div className="mx-auto max-w-7xl px-4 pt-[92px] pb-7 sm:px-6 sm:pt-28 sm:pb-12 lg:px-8">

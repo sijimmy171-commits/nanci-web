@@ -16,8 +16,7 @@ export default function ShedPhoto({ image, view }: {
   const thumbnail = view === 'thumbnail';
   return (
     <span className={`absolute inset-x-0 overflow-hidden ${card ? 'top-0 bottom-5 sm:bottom-0' : thumbnail ? 'inset-y-0' : 'top-10 bottom-3 sm:top-14 sm:bottom-5'}`}>
-      <Image src={image.src} alt={thumbnail || card ? '' : image.caption} fill loading={card ? 'lazy' : 'eager'}
-        sizes={thumbnail ? '140px' : card ? '(min-width: 1024px) 660px, (min-width: 640px) 82vw, 65vw' : '(min-width: 1024px) 960px, 100vw'}
+      <Image src={image.src} alt={thumbnail || card ? '' : image.caption} fill unoptimized loading={card ? 'lazy' : 'eager'}
         className={`object-contain mix-blend-multiply ${framing[image.shedPhoto]} ${card ? 'max-[480px]:[transform:scale(1.2)]' : ''}`} />
     </span>
   );

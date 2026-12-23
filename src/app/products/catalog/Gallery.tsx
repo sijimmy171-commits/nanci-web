@@ -1,11 +1,11 @@
 import { useState } from 'react';
-import Image from 'next/image';
+import CatalogImage from './CatalogImage';
 import { Maximize2 } from 'lucide-react';
-import type { CatalogImage } from '@/lib/catalog';
+import type { CatalogImage as GalleryImage } from '@/lib/catalog';
 import Modal from './Modal';
 import ShedPhoto from './ShedPhoto';
 
-export default function Gallery({ media, name, zh }: { media: CatalogImage[]; name: string; zh: boolean }) {
+export default function Gallery({ media, name, zh }: { media: GalleryImage[]; name: string; zh: boolean }) {
   const [index, setIndex] = useState(0);
   const [enlarged, setEnlarged] = useState(false);
   const { src, caption, reference, drawing, shedPhoto } = media[index];
@@ -18,7 +18,7 @@ export default function Gallery({ media, name, zh }: { media: CatalogImage[]; na
       <button type="button" aria-label={zh ? '放大图片' : 'Enlarge image'} onClick={() => setEnlarged(true)}
         className="group relative flex h-[clamp(164px,24svh,230px)] w-full cursor-zoom-in items-start justify-between overflow-hidden bg-[#f3f6f8] p-3 sm:h-[350px] lg:h-[416px] lg:p-5">
         {shedPhoto ? <ShedPhoto image={media[index]} view="gallery" /> :
-          <Image src={src} alt={alt} fill loading="eager" sizes="(min-width: 1024px) 600px, 92vw"
+          <CatalogImage src={src} alt={alt} fill loading="eager" sizes="(min-width: 1024px) 600px, 92vw"
             className={src === '/glass/overview_glass_string.png' ? 'object-cover' : 'object-contain px-4 pt-11 pb-4 mix-blend-multiply sm:px-7 sm:pt-14 sm:pb-6'} />}
         <span className="relative bg-white/95 px-2 py-1 text-left text-[11px] font-medium text-slate-600">{caption}</span>
         <span className="relative grid size-9 shrink-0 place-items-center bg-white text-gray-700 group-hover:text-bmw-blue"><Maximize2 size={17} /></span>
@@ -30,7 +30,7 @@ export default function Gallery({ media, name, zh }: { media: CatalogImage[]; na
               aria-label={image.shedPhoto ? image.caption : image.caption.split(' · ').at(-1)}
               className="relative h-12 w-[16%] max-w-20 cursor-pointer border border-gray-200 hover:border-gray-400 aria-pressed:border-bmw-blue aria-pressed:ring-1 aria-pressed:ring-bmw-blue sm:h-16">
               {image.shedPhoto ? <ShedPhoto image={image} view="thumbnail" /> :
-                <Image src={image.src} alt="" fill loading="eager" sizes="80px" className="object-contain p-1" />}
+                <CatalogImage src={image.src} alt="" fill loading="eager" sizes="80px" className="object-contain p-1" />}
             </button>
           ))}
         </div>
@@ -40,7 +40,7 @@ export default function Gallery({ media, name, zh }: { media: CatalogImage[]; na
       )}
       {enlarged && (
         <Modal wide title={caption} zh={zh} close={() => setEnlarged(false)}>
-          <div className="relative h-[68dvh]"><Image src={src} alt={alt} fill sizes="90vw" unoptimized className="object-contain p-3" /></div>
+          <div className="relative h-[68dvh]"><CatalogImage src={src} alt={alt} fill unoptimized className="object-contain p-3" /></div>
           {reference && <p className="px-4 pb-4 text-center text-sm text-gray-600">{note}</p>}
         </Modal>
       )}

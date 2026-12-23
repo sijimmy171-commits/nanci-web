@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
-import Image from 'next/image';
+import CatalogImage from './catalog/CatalogImage';
 import { normalize } from './catalog/selection';
 import { filterCatalogCategories } from './product-filters';
 import { SearchField } from './catalog/ModelList';
@@ -38,7 +38,7 @@ export default function ProductList({
           <Link key={key} href={href} aria-label={label} prefetch={false}
             className="group flex flex-col overflow-hidden border border-gray-200 hover:border-bmw-blue sm:block">
             <div className="relative h-[clamp(82px,11svh,124px)] overflow-hidden bg-[#f4f6f8] sm:h-40">
-              <Image src={cover} alt="" fill loading="eager" sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 47vw"
+              <CatalogImage src={cover} alt="" fill loading="eager" sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 47vw"
                 className="object-contain p-2 mix-blend-multiply transition-transform duration-500 motion-safe:group-hover:scale-105 sm:p-4" />
             </div>
             <div className="flex flex-1 flex-col justify-between px-2.5 py-2.5 sm:px-5 sm:py-4">
