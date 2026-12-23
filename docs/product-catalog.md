@@ -42,6 +42,8 @@ npm run test:catalog
 
 环氧扫描页的中英文名称和图片定位见 `scripts/catalog-cn/epoxy.json`。瓷穿墙套管扫描表录入值在 `scripts/import-porcelain.py`。总目录封面单独保存在 `public/catalog/covers`，悬式与环氧来自厂方照片，支柱和变压器来自各自手册第 2 页。穿墙和玻璃复用原册系列图片。
 
+悬式瓷绝缘子的系列卡按伞形与负荷选用厂方原图。双伞 120 kN 复用 `disc.jpg`，双伞和三伞 160 kN 分别使用 `disc-double-160.jpg` 和 `disc-triple-160.jpg`。原文件名依次为「120kN 瓷.jpg」「160kN 瓷.jpg」「160kN 三伞型 瓷.jpg」。详情页保留原工程图为首图，仅当选中记录的额定负荷一致时附上对应伞形的参考照片。照片不用于确认型号、交直流类别、货号或参数。换册时需复核 `src/lib/catalog.ts` 的系列 ID 和额定负荷列。
+
 套管与环氧的技术说明及附表译文在 `scripts/manuals/*-guide.json`，原册插图及版式素材保存在同目录的 `references` 和 `brand` 中。换版时同时核对这些文件。加 `--proof` 可将排版草稿放在 `.codex-temp/pdf`。正式生成时同步更新两个 PDF 与页码表，随后用 `check.py` 从 PDF 读回核对链接、型号、套管参数列、环氧图册索引和额定电流。
 
 ## 询价校验

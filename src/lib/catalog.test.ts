@@ -55,6 +55,26 @@ test('all six categories resolve to the same source row and pictures in English 
   assert.equal(ids.size, 1137);
 });
 
+test('shed photos follow the load within a series and never replace a record drawing', () => {
+  const detail = (id: string) => getCatalogDetail('en', id)!;
+  const photo = (id: string) => detail(id).media.find(image => image.shedPhoto);
+  assert.equal(photo('disc-08-05'), undefined); // Ordinary 120 kN
+  assert.equal(photo('disc-16-01'), undefined); // Double-shed 70 kN with a 120 kN series cover
+  assert.equal(photo('disc-24-03'), undefined); // Tri-shed 120 kN
+  assert.equal(photo('susp-12-01')?.shedPhoto, 'double120');
+  assert.equal(photo('susp-12-04')?.shedPhoto, 'double160');
+  assert.equal(photo('disc-25-01')?.shedPhoto, 'triple160');
+  for (const series of getCatalogSeries('en', 'suspension-disc-insulators')) {
+    for (const spec of series.specifications) {
+      const { media } = detail(spec.id);
+      assert(media[0].drawing, spec.id);
+      for (const image of media.filter(m => m.shedPhoto)) {
+        assert(image.reference && image.caption.includes(spec.facts[0] + ' kN'), spec.id);
+      }
+    }
+  }
+});
+
 test('retired indicators cannot be selected or quoted through a saved link', async () => {
   const form = new FormData();
   form.set('quantity', '20');

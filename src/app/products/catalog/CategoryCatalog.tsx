@@ -9,6 +9,7 @@ import { getProductCategoryLabel } from '@/lib/product-taxonomy';
 import type { Locale } from '@/lib/i18n';
 import { catalogPath, manualName, matchSpecifications, sourceLanguage } from './selection';
 import { ModelList, SearchField } from './ModelList';
+import ShedPhoto from './ShedPhoto';
 import type { DocumentLink } from './documents';
 
 const pageSize = 30;
@@ -21,24 +22,32 @@ function SeriesLink({ profile, locale, eager }: { profile: Series; locale: Local
   const max = Math.max(...distances);
   const examples = [...new Set(specifications.map(spec => spec.model))];
   const fallback = cover.src === '/glass/overview_glass_string.png';
+  const suspension = category === 'suspension-disc-insulators';
+  const badge = cover.shedPhoto ? (
+    <>
+      <span className="sm:hidden">{zh ? '系列实拍参考' : 'Series photo'}</span>
+      <span className="hidden sm:inline">{cover.caption}</span>
+    </>
+  ) : fallback ? (zh ? '通用实图' : 'General photo') : cover.drawing ? (zh ? '系列参考图' : 'Series drawing') : null;
   return (
-    <Link href={catalogPath(locale, category, specifications[0])}
-      prefetch={false} className="group grid grid-cols-[33%_1fr] wrap-anywhere overflow-hidden border border-gray-200 transition-colors hover:border-bmw-blue sm:block">
+    <Link id={suspension ? profile.key : undefined} href={catalogPath(locale, category, specifications[0])}
+      prefetch={false} className="group grid scroll-mt-24 grid-cols-[33%_1fr] wrap-anywhere overflow-hidden border border-gray-200 transition-colors hover:border-bmw-blue sm:block">
       <div className="relative min-h-32 overflow-hidden bg-[#f4f6f8] sm:aspect-[1.76]">
-        <Image src={cover.src} alt="" fill loading={eager ? 'eager' : 'lazy'}
+        {cover.shedPhoto ? <ShedPhoto image={cover} view="card" /> : <Image src={cover.src} alt="" fill loading={eager ? 'eager' : 'lazy'}
           sizes="(min-width: 1024px) 395px, (min-width: 640px) 48vw, 33vw"
-          className={`transition-transform duration-500 motion-safe:group-hover:scale-105 ${!fallback ? 'object-contain p-2 mix-blend-multiply sm:p-5' : 'object-cover'}`} />
-        {(fallback || cover.drawing) && <span className="absolute bottom-0 left-0 bg-white/90 px-2 py-1 text-[10px] text-gray-600">
-          {!fallback ? (zh ? '系列参考图' : 'Series drawing') : (zh ? '通用实图' : 'General photo')}
+          className={`transition-transform duration-500 motion-safe:group-hover:scale-105 ${!fallback ? 'object-contain p-2 mix-blend-multiply sm:p-5' : 'object-cover'}`} />}
+        {badge && <span className="absolute bottom-0 left-0 bg-white/90 px-2 py-1 text-[10px] text-gray-600">
+          {badge}
         </span>}
       </div>
       <div className="p-4 max-[360px]:px-2.5 sm:p-6">
-        <div className="flex items-center gap-2 text-[11px] font-semibold tracking-wide max-[360px]:gap-1 max-[360px]:tracking-normal text-bmw-blue">
-          {standard}<span className="size-0.5 bg-slate-400" />
-          {zh ? `${specifications.length} 项规格` : `${specifications.length} specification${specifications.length === 1 ? '' : 's'}`}
+        <div className={`flex items-center gap-2 text-[11px] font-semibold tracking-wide max-[360px]:gap-1 max-[360px]:tracking-normal text-bmw-blue ${suspension && !zh ? 'max-sm:flex-col max-sm:items-start max-sm:gap-0' : ''}`}>
+          <span>{standard}</span>
+          <span className={`size-0.5 bg-slate-400 ${suspension && !zh ? 'max-sm:hidden' : ''}`} />
+          <span>{zh ? `${specifications.length} 项规格` : `${specifications.length} specification${specifications.length === 1 ? '' : 's'}`}</span>
         </div>
         <div className="mt-2 flex items-center justify-between gap-1">
-          <h2 className="text-base leading-snug font-semibold tracking-tight sm:text-xl">{name}</h2>
+          <h2 className="text-base leading-snug font-semibold tracking-tight max-sm:text-pretty sm:text-xl">{name}</h2>
           <ArrowRight className="size-5 shrink-0 text-bmw-blue transition-transform group-hover:translate-x-1" />
         </div>
         <p className="mt-2 text-xs text-slate-600 sm:text-sm">

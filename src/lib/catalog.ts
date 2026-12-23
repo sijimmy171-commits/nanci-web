@@ -43,7 +43,40 @@ const covers: Record<ProductCategoryKey, string> = {
   'epoxy-resin-insulators': '/catalog/covers/epoxy.png',
 };
 
-export type CatalogImage = { src: string; caption: string; reference: boolean; drawing: boolean };
+// Factory photos identify a shed profile and a load, not a model, standard or AC/DC rating.
+const shedPhotos = {
+  double120: { src: covers['suspension-disc-insulators'], load: '120' },
+  double160: { src: '/catalog/covers/disc-double-160.jpg', load: '160' },
+  triple160: { src: '/catalog/covers/disc-triple-160.jpg', load: '160' },
+};
+type ShedPhoto = keyof typeof shedPhotos;
+const seriesPhotos: Record<string, ShedPhoto[]> = {
+  'disc-group-16': ['double120'],
+  'disc-group-19': ['double160'],
+  'disc-group-21': ['double160'],
+  'disc-group-23': ['triple160'],
+  'disc-group-39': ['double160'],
+  'disc-group-40': ['triple160'],
+  'susp-group-10': ['double120', 'double160'],
+  'susp-group-11': ['double160'],
+  'susp-group-14': ['double160'],
+  'susp-group-15': ['triple160'],
+};
+
+export type CatalogImage = { src: string; caption: string; reference: boolean; drawing: boolean; shedPhoto?: ShedPhoto };
+
+function shedReference(table: SourceTable, locale: Locale, record?: SourceRecord): CatalogImage | undefined {
+  const candidates = seriesPhotos[table.id];
+  if (!candidates) return;
+  const column = table.columns.findIndex(c => c.en === 'Rated M&E Failing Load (kN)');
+  const rows = record ? [record] : table.records;
+  const shedPhoto = candidates.find(key => rows.some(row => row.values[column] === shedPhotos[key].load));
+  if (!shedPhoto) return;
+  const { src, load } = shedPhotos[shedPhoto];
+  const caption = (locale === 'zh' ? '系列实拍参考' : 'Series reference photo') + ' · ' + load + ' kN';
+  return { src, caption, reference: true, drawing: false, shedPhoto };
+}
+
 export type CatalogSpec = {
   id: string; model: string; nameOnly?: boolean; page: number; row: number; aliases: string[];
   facts: string[]; glass?: Specification; modelOptions?: string[]; modelDescriptions?: Record<string, string>;
@@ -102,7 +135,7 @@ function summarize(table: SourceTable, category: OtherCategory, locale: Locale):
   const reference = table.columns.findIndex(column => column.en === 'Reference');
   return {
     category, key: table.id, name: table[lang], standard: table.standard, language: table.language,
-    pdf: table.pdf, cover: describeImage(table.media[0], locale, true),
+    pdf: table.pdf, cover: shedReference(table, locale) ?? describeImage(table.media[0], locale, true),
     fields: table.highlights.map(index => table.columns[index][lang]),
     specifications: table.records.map((record, index) => {
       const values = lang === 'en' && record.enValues ? record.enValues : record.values;
@@ -155,9 +188,11 @@ export function getCatalogDetail(locale: Locale, id: string): CatalogDetail | nu
   const series = summarize(table, category, locale);
   const record = table.records[index];
   const lang = locale === 'zh' ? 'zh' : 'en';
+  const media = (record.media ?? table.media).map(image => describeImage(image, locale, !record.media));
+  const photo = shedReference(table, locale, record);
+  if (photo) media.push(photo);
   return {
-    series, selection: series.specifications[index],
-    media: (record.media ?? table.media).map(image => describeImage(image, locale, !record.media)),
+    series, selection: series.specifications[index], media,
     note: [table.note?.[lang], record.note?.[lang]].filter(Boolean).join(' '),
     parameters: table.columns.map(({ en, zh }, i) => ({
       id: 'field-' + i, en, zh, raw: record.values[i],
