@@ -45,6 +45,7 @@ def check_records(file, pages):
             assert 'SUCI' in text and '�' not in text, n
             if n==len(doc):
                 assert 'insulatorschina@outlook.com' in text
+            assert 'DXQ' not in text and 'voltage indicators' not in text.lower(), (file, n)
             marks = re.findall(r'[\u3400-\u9fff]+',text)
             if marks:
                 assert 'Drawing key' in text and set(marks)=={'深','通','向','螺母','屏蔽'}, (n,marks)
@@ -90,6 +91,6 @@ if __name__=='__main__':
                 assert row['id'] not in seen
                 seen.add(row['id'])
                 books[table['pdf']][index[row['id']]].append((table,row))
-    assert len(books)==2 and len(seen)==466 and seen==set(index)
+    assert len(books)==2 and len(seen)==460 and seen==set(index)
     for url, pages in books.items():
         check_records(ROOT/'public'/url.lstrip('/'),pages)

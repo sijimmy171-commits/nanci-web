@@ -9,7 +9,6 @@
           "For insulating cylinders and contact boxes, give the model and rated voltage.",
           "For bushings, give the model, busbar opening size and whether heat-shrink tubing is required.",
           "For insulators and sensors, give the model, mounting hole spacing, tapped hole size and overall height.",
-          "For voltage indicators, give the model and required functions.",
           "Specify any changes to dimensions or technical requirements when ordering. Custom design and development are available."
         ]
       },
@@ -32,14 +31,6 @@
           ["DXG", "Sensor", "Design number, rated voltage (kV), mounting hole code, insulator height (L), material or process"],
           ["DXC", "Contact box", "Design number, rated voltage (kV), rated current"],
           ["DXT", "Bushing", "Design number, rated voltage (kV), busbar opening code, material or process"]
-        ]
-      },
-      {
-        "heading": "DXQ voltage indicators",
-        "items": [
-          "DXQ denotes an indoor high-voltage presence indicator. The design code follows the prefix.",
-          "T denotes indication and Q denotes forced interlocking. F indicates an LED and N a neon lamp.",
-          "The interlock supply code is J for AC or Z for DC, at 110 V or 220 V."
         ]
       }
     ]

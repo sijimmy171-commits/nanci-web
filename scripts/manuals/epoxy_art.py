@@ -53,11 +53,6 @@ NOTES = {
     (31, 3): [(585, 548, 619, 556, 'View K'), (585, 631, 619, 641, 'View K')],
     (49, 2): [(452, 458, 507, 468, 'Section B-B')],
     (49, 3): [(438, 658, 492, 668, 'Section A-A')],
-    (68, 1): [(472, 261, 518, 270, 'Cutout')],
-    (68, 2): [(496, 406, 541, 415, 'Cutout')],
-    (68, 3): [(521, 553, 565, 562, 'Cutout')],
-    (68, 4): [(580, 692, 638, 705, 'Cutout')],
-    (68, 6): [(506, 975, 556, 987, 'Cutout')],
 }
 
 
@@ -118,11 +113,11 @@ def plate(page, row):
 
 
 def extract_epoxy_art(source):
-    """Write only the art referenced by the 314 in-scope catalog records."""
+    """Write only the art referenced by the in-scope catalog records."""
     source = Path(source)
     PUBLIC.mkdir(exist_ok=True, parents=True)
     rows = [r for g in json.loads(SCANS.read_text()) for r in g['rows'] if r[1] != '避雷器']
-    assert len(rows) == 314
+    assert len(rows) == 308
     with pdf.PdfDocument(source / BOOK) as doc:
         number = None
         for row in rows:

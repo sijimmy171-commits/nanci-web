@@ -21,11 +21,6 @@ function codesOf(spec: CatalogSpec) {
   return [spec.model, ...spec.aliases];
 }
 
-export function exactCode(spec: CatalogSpec, query: string) {
-  const code = normalizeCode(query);
-  return !!code && codesOf(spec).some(value => normalizeCode(value) === code);
-}
-
 // Keep all records sharing an exact code. Only fall back to partial codes
 // and descriptive text when no exact code or reference exists.
 function search<T>(items: T[], query: string, codes: (item: T) => string[], terms: (item: T, index: number) => string) {

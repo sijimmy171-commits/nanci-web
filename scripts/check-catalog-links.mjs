@@ -36,11 +36,9 @@ async function read(path, type) {
 }
 
 async function anchors(path) {
-  // Exclude hydration data and extra CMS cards. A missing model-list link
-  // must not pass just because the same product appears in a separate card.
   const html = (await read(path, 'text/html'))
-    .replace(/<(script|template)\b[^>]*>[\s\S]*?<\/\1>/gi, '')
-    .replace(/<section\b[^>]*\bid="product-profiles"[^>]*>[\s\S]*?<\/section>/gi, '');
+    .replace(/<(script|template)\b[^>]*>[\s\S]*?<\/\1>/gi, '');
+  assert.doesNotMatch(html, /(?:id="|href="#)product-profiles"|Product profiles|DXQ-\d|epoxy-p68-/, path);
   const links = [];
   for (const [, href] of html.matchAll(/<a\b[^>]*\shref="([^"]+)"/gi)) {
     const url = new URL(href.replaceAll('&amp;', '&'), origin + path);

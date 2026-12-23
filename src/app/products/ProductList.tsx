@@ -4,9 +4,7 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { normalize } from './catalog/selection';
-import ProductCards, { filterProductCards } from './ProductCards';
 import { filterCatalogCategories } from './product-filters';
-import type { ProductCard } from '@/lib/product-cards';
 import { SearchField } from './catalog/ModelList';
 import type { CategoryIndex } from '@/lib/catalog';
 import { ArrowRight } from 'lucide-react';
@@ -14,12 +12,10 @@ import type { Locale } from '@/lib/i18n';
 import type { SiteDictionary } from '@/lib/site-content';
 
 export default function ProductList({
-  initialProducts,
   categories,
   locale,
   dictionary,
 }: {
-  initialProducts: ProductCard[];
   categories: CategoryIndex[];
   locale: Locale;
   dictionary: SiteDictionary;
@@ -28,7 +24,6 @@ export default function ProductList({
   const [searchQuery, setSearchQuery] = useState('');
   const query = normalize(searchQuery);
   const results = filterCatalogCategories(categories, searchQuery, locale);
-  const filteredProducts = filterProductCards(initialProducts, searchQuery);
 
   return (
     <div className="mx-auto max-w-7xl px-4 pt-4 pb-14 sm:px-6 sm:pt-7 lg:px-8">
@@ -58,8 +53,7 @@ export default function ProductList({
           </Link>
         ))}
       </div>
-      <ProductCards products={filteredProducts} locale={locale} />
-      {filteredProducts.length === 0 && results.length === 0 && (
+      {results.length === 0 && (
         <div className="py-28 text-center text-sm font-light uppercase tracking-widest text-gray-400">
           {dictionary.products.emptyState}
         </div>

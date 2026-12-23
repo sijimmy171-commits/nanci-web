@@ -282,7 +282,7 @@ def create(kind):
         draw(book,*args)
     book.contact()
     mapping=book.save()
-    assert len(mapping)==(315 if epoxy else 151)
+    assert len(mapping)==(309 if epoxy else 151)
     page_index.update(mapping)
 
 

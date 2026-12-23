@@ -330,9 +330,6 @@ def epoxy():
         if code=='DXC':
             note['zh'] += '询价请注明额定电压。'
             note['en'] += ' Please specify the rated voltage.'
-        if code=='DXQ':
-            note['zh'] += '询价请注明带电显示器所需功能。'
-            note['en'] += ' Please specify the required voltage indicator functions.'
         for model,zh,en,amps,n,i,t,b,xp,xd,y in group.pop('rows'):
             # The site's six product categories exclude complete surge arresters.
             # TJH25-12 on p.47 is an insulating housing and remains selectable.
@@ -373,7 +370,7 @@ def epoxy():
         group.update(id='epoxy-'+group['id'],pdf='/catalog/epoxy/SUCI_Epoxy_Resin_Insulators_download.pdf',language='en',
                      note=note,media=records[0]['media'],columns=cols,highlights=list(range(1,len(cols))),records=records)
         result.append(group)
-    assert len(seen)==314
+    assert len(seen)==308
     extract_epoxy_art(SOURCE)
     write('epoxy',result)
 

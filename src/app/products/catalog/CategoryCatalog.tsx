@@ -9,8 +9,6 @@ import { getProductCategoryLabel } from '@/lib/product-taxonomy';
 import type { Locale } from '@/lib/i18n';
 import { catalogPath, manualName, matchSpecifications, sourceLanguage } from './selection';
 import { ModelList, SearchField } from './ModelList';
-import type { ProductCard } from '@/lib/product-cards';
-import ProductCards, { filterProductCards } from '../ProductCards';
 import type { DocumentLink } from './documents';
 
 const pageSize = 30;
@@ -52,8 +50,8 @@ function SeriesLink({ profile, locale, eager }: { profile: Series; locale: Local
   );
 }
 
-export default function CategoryCatalog({ series, locale, products, downloads }: {
-  series: Series[]; locale: Locale; products: ProductCard[]; downloads: DocumentLink[];
+export default function CategoryCatalog({ series, locale, downloads }: {
+  series: Series[]; locale: Locale; downloads: DocumentLink[];
 }) {
   const zh = locale === 'zh';
   const params = useSearchParams();
@@ -64,7 +62,6 @@ export default function CategoryCatalog({ series, locale, products, downloads }:
   const query = params.get('q') ?? '';
   const byModel = !!query.trim() || params.get('view') === 'models';
   const matches = matchSpecifications(series, query);
-  const filtered = filterProductCards(products, query);
   const pages = Math.ceil(matches.length / pageSize);
   const requestedPage = Number(params.get('page'));
   const page = Number.isInteger(requestedPage) && requestedPage > 0 && requestedPage <= pages ? requestedPage : 1;
@@ -117,9 +114,6 @@ export default function CategoryCatalog({ series, locale, products, downloads }:
           <span role="status">
             {!byModel && (zh ? `${series.length} 个系列 · ` : `${series.length} series · `)}
             {zh ? `${matches.length} 项规格` : `${matches.length} specification${matches.length === 1 ? '' : 's'}`}
-            {filtered.length > 0 && <a href="#product-profiles" className="ml-4 text-bmw-blue hover:underline">
-              {zh ? '产品资料' : 'Product profiles'} ({filtered.length})
-            </a>}
           </span>
           <div className="flex flex-wrap gap-x-5 gap-y-2">
             {manuals.map(({ fileUrl: pdf }) => <a key={pdf} href={pdf} target="_blank" rel="noopener"
@@ -132,9 +126,7 @@ export default function CategoryCatalog({ series, locale, products, downloads }:
           </div>
         </div>
         {byModel ? <>
-          {(matches.length > 0 || !filtered.length) && (
-            <ModelList locale={locale} matches={matches.slice(start, start + pageSize)} />
-          )}
+          <ModelList locale={locale} matches={matches.slice(start, start + pageSize)} />
           {pages > 1 && <nav className="mt-6 flex flex-wrap justify-center gap-2" aria-label={zh ? '型号分页' : 'Model pages'}>
             {Array.from({ length: pages }, (_, i) => i + 1).map(n => (
               <Link key={n} href={modelPage(n)} prefetch={false} aria-current={page === n ? 'page' : undefined}
@@ -148,7 +140,6 @@ export default function CategoryCatalog({ series, locale, products, downloads }:
             {series.map((item, index) => <SeriesLink eager={index < 3} key={item.key} profile={item} locale={locale} />)}
           </div>
         )}
-        <ProductCards products={filtered} locale={locale} />
       </div>
     </div>
   );

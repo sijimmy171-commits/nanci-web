@@ -6,7 +6,7 @@ import manualPages from './catalog-manual-pages.json' with { type: 'json' };
 import { getCatalogDetail, getCatalogIndex, getCatalogSeries } from './catalog.ts';
 
 test('preview explicitly lists seven English editions, with every translated row mapped to its page', () => {
-  assert.equal(Object.keys(manualPages).length, 466);
+  assert.equal(Object.keys(manualPages).length, 460);
   const translated = /^\/catalog\/(transformer|epoxy)\/SUCI_.*_download\.pdf$/;
   for (const [id, page] of Object.entries(manualPages)) {
     const detail = getCatalogDetail('en', id)!;

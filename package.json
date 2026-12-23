@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev --webpack",
-    "preview:review": "env -u DATABASE_URL -u DIRECT_URL GLASS_PREVIEW=1 CATALOG_PREVIEW_PRODUCTS=1 NEXT_TELEMETRY_DISABLED=1 next dev --webpack --hostname 127.0.0.1 --port 3273",
+    "preview:review": "env -u DATABASE_URL -u DIRECT_URL GLASS_PREVIEW=1 NEXT_TELEMETRY_DISABLED=1 next dev --webpack --hostname 127.0.0.1 --port 3273",
     "preview:catalog": "npm run preview:glass",
     "preview:glass": "env -u DATABASE_URL -u DIRECT_URL GLASS_PREVIEW=1 NEXT_TELEMETRY_DISABLED=1 next dev --webpack --hostname 127.0.0.1 --port 3271",
     "build": "prisma generate && next build --webpack",
@@ -14,7 +14,7 @@
     "test:taxonomy": "node --test --experimental-strip-types src/lib/product-taxonomy.test.ts",
     "test:operations": "node --test --experimental-strip-types src/lib/mail-config.test.ts src/lib/upload-ownership.test.ts",
     "migrate:products": "node scripts/migrate-product-categories.mjs",
-    "test:catalog": "node --test --experimental-strip-types src/lib/glass-inquiry.test.ts src/lib/catalog.test.ts src/lib/catalog-documents.test.ts src/lib/product-cards.test.ts",
+    "test:catalog": "node --test --experimental-strip-types src/lib/glass-inquiry.test.ts src/lib/catalog.test.ts src/lib/catalog-documents.test.ts src/lib/product-filters.test.ts",
     "test:inquiries": "env -u DATABASE_URL -u DIRECT_URL GLASS_PREVIEW=1 node --test --experimental-strip-types scripts/check-inquiries.mjs",
     "test:catalog-links": "env -u DATABASE_URL -u DIRECT_URL GLASS_PREVIEW=1 node scripts/check-catalog-links.mjs",
     "test:glass": "node --test --experimental-strip-types src/lib/glass-inquiry.test.ts"

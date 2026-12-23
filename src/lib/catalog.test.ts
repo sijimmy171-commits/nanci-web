@@ -12,7 +12,7 @@ const counts: Record<ProductCategoryKey, number> = {
   'glass-insulators': 92,
   'wall-bushings': 92,
   'transformer-bushings': 89,
-  'epoxy-resin-insulators': 315,
+  'epoxy-resin-insulators': 309,
 };
 
 test('all six categories resolve to the same source row and pictures in English and Chinese', () => {
@@ -52,7 +52,26 @@ test('all six categories resolve to the same source row and pictures in English 
     }
   }
   assert.equal(books.size, 7);
-  assert.equal(ids.size, 1143);
+  assert.equal(ids.size, 1137);
+});
+
+test('retired indicators cannot be selected or quoted through a saved link', async () => {
+  const form = new FormData();
+  form.set('quantity', '20');
+  for (const lang of ['en', 'zh'] as const) {
+    const series = getCatalogSeries(lang, 'epoxy-resin-insulators');
+    assert.equal(series.length, 19);
+    assert.deepEqual(matchSpecifications(series, 'DXQ'), []);
+    for (let i = 1; i <= 6; i++) {
+      const id = `epoxy-p68-${i}`;
+      assert.equal(getCatalogDetail(lang, id), null);
+      assert(!existsSync(`public/catalog/epoxy/${id}.webp`));
+      assert(!existsSync(`public/catalog/epoxy/${id}-drawing.webp`));
+      form.set('specId', id);
+      const result = await routeCatalogInquiry(form, false, async () => assert.fail('Retired item reached sales'));
+      assert.equal(result.success, false);
+    }
+  }
 });
 
 test('model and alternate code search retain distinct records across tables, standards and manuals', () => {

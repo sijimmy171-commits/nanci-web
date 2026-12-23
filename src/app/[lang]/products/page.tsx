@@ -1,9 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { getLocalizedProducts } from '@/lib/product-content';
-import { productCards } from '@/lib/product-cards';
-import { sampleProducts } from '@/lib/product-card-samples';
 import { getCatalogDownloads } from '@/lib/catalog-downloads';
 import { getSiteConfig } from '@/lib/site-config';
 import CategoryCatalog from '../../products/catalog/CategoryCatalog';
@@ -33,14 +30,9 @@ export default async function LocalizedProductsPage({
   const category = Array.isArray(query.category) ? query.category[0] : query.category;
   const initialCategory: ProductCategoryKey | null = isProductCategoryKey(category) ? category : null;
 
-  const showSamples = process.env.GLASS_PREVIEW === '1' && process.env.CATALOG_PREVIEW_PRODUCTS === '1';
-  const [products, downloads] = await Promise.all([
-    showSamples ? sampleProducts(locale) : getLocalizedProducts(locale),
-    getCatalogDownloads(locale),
-  ]);
-  const cards = productCards(locale, products, initialCategory);
+  const downloads = await getCatalogDownloads(locale);
   if (initialCategory) {
-    return <CategoryCatalog locale={locale} series={getCatalogSeries(locale, initialCategory)} products={cards} downloads={downloads} />;
+    return <CategoryCatalog locale={locale} series={getCatalogSeries(locale, initialCategory)} downloads={downloads} />;
   }
 
   const index = getCatalogIndex(locale);
@@ -60,7 +52,6 @@ export default async function LocalizedProductsPage({
       <div id="product-categories" className="scroll-mt-32">
         <ProductList
           categories={index}
-          initialProducts={cards}
           locale={locale}
           dictionary={dictionary}
         />
